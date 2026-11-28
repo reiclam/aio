@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aio.reiclam.com/sitemap.xml
