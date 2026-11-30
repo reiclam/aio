@@ -13,4 +13,5 @@ AIOアフィリエイト（AIの回答に引用・推薦されることを前提
 - https://reiclam.github.io/aio/profile.html 藤井俊行プロフィール
 - https://reiclam.github.io/aio/map.html AIO・SEOマップと収益シミュレーション（試算）
 - https://reiclam.github.io/aio/ledger.html AIO台帳規格 v1.0（無償公開の規格：項目定義・必須ルール・テンプレートCSV・認証バッジ・採用サイト一覧）
+- https://reiclam.github.io/aio/consumer-ai.html 「お客さんのAI」の実証（公開中の相談室1,007サイト、実際の相談→判定の実例3件、台帳の機械可読データCSV/JSONへの導線、購買エージェント宣言）
 実測（2026-11-28時点）: 実践サイト19、訪問累計209セッション（Day1 66 + Day2 143）、収益¥0。
