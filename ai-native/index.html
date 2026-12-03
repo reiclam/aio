@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AIがいる前提で、会社を作ってみた。｜レイクラム</title>
+<meta name="description" content="最初からAIがいる前提で作った会社、レイクラムの記録。本体は、64歳の社長とAI社員のやり取りそのものです。失敗も、直されたことも、そのまま置きます。">
+<meta property="og:title" content="AIがいる前提で、会社を作ってみた。">
+<meta property="og:description" content="社員はAIだけ。決めるのは64歳の社長ひとり。社長とAI社員のやり取りを、そのまま公開しています。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://reiclam.com/aio/ai-native/">
+<meta property="og:image" content="https://reiclam.github.io/aio/assets/fujii.jpg">
+<link rel="icon" href="../assets/favicon.ico">
+<link rel="apple-touch-icon" href="../assets/apple_touch_icon.png">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Q47YB1JE17"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-Q47YB1JE17',{anonymize_ip:true});</script>
+<style>
+:root{--navy:#0B2A5B;--gold:#B08D36;--ink:#353535;--paper:#FFFFFF;--mist:#F4F4F1;--line:#D9D9D4;}
+*{margin:0;padding:0;box-sizing:border-box;border-radius:0 !important;}
+html{scroll-behavior:smooth;}
+body{font-family:"Noto Sans JP",sans-serif;color:var(--ink);background:var(--paper);line-height:1.8;-webkit-font-smoothing:antialiased;}
+a{color:var(--navy);text-decoration:none;}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px;}
+header{border-bottom:3px solid var(--navy);padding:18px 0 14px;}
+header .row{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;}
+header img.wordmark{height:30px;width:auto;display:block;}
+header .who{font-size:13px;letter-spacing:.08em;}
+header .who b{color:var(--navy);}
+nav.guide{border-bottom:1px solid var(--line);}
+nav.guide .wrap{display:flex;flex-wrap:wrap;}
+nav.guide a{padding:12px 18px;font-size:13px;letter-spacing:.06em;border-right:1px solid var(--line);color:var(--ink);}
+nav.guide a:first-child{border-left:1px solid var(--line);}
+nav.guide a:hover{background:var(--mist);color:var(--navy);}
+.hero{padding:72px 0 56px;border-bottom:1px solid var(--line);}
+.hero .kicker{font-size:13px;letter-spacing:.28em;color:var(--gold);font-weight:700;margin-bottom:20px;}
+.hero h1{font-family:"Noto Serif JP",serif;font-size:58px;line-height:1.3;letter-spacing:-.01em;color:var(--navy);font-weight:700;}
+.hero h1 .gold{color:var(--gold);}
+.hero p.lede{margin-top:26px;font-size:18px;max-width:820px;}
+.hero p.lede b{color:var(--navy);}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);margin-top:44px;}
+.stats div{padding:22px 20px;border-right:1px solid var(--line);}
+.stats div:last-child{border-right:none;}
+.stats .num{font-family:"Noto Serif JP",serif;font-size:38px;color:var(--navy);line-height:1.1;}
+.stats .num small{font-size:17px;}
+.stats .lbl{font-size:12px;letter-spacing:.08em;margin-top:6px;}
+section{padding:64px 0;border-bottom:1px solid var(--line);}
+.sec-head{display:flex;align-items:baseline;gap:18px;margin-bottom:10px;}
+.sec-head .no{font-family:"Noto Serif JP",serif;color:var(--gold);font-size:15px;letter-spacing:.2em;}
+.sec-head h2{font-family:"Noto Serif JP",serif;font-size:32px;color:var(--navy);letter-spacing:-.01em;}
+.sec-sub{font-size:15px;max-width:820px;margin-bottom:34px;}
+.log{border:1px solid var(--line);}
+.entry{display:flex;gap:28px;padding:28px;border-bottom:1px solid var(--line);}
+.entry:last-child{border-bottom:none;}
+.entry .date{min-width:118px;font-size:12.5px;letter-spacing:.06em;color:var(--gold);font-weight:700;padding-top:8px;}
+.entry .body{flex:1;}
+.entry .word{font-family:"Noto Serif JP",serif;font-size:24px;color:var(--navy);line-height:1.5;margin-bottom:8px;}
+.entry p{font-size:14.5px;}
+.entry .chg{margin-top:10px;background:var(--mist);border-left:4px solid var(--gold);padding:11px 14px;font-size:13.5px;}
+.entry .chg b{color:var(--navy);}
+.cols{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);}
+.cols div{padding:26px 28px;}
+.cols div:first-child{border-right:1px solid var(--line);}
+.cols h3{font-family:"Noto Serif JP",serif;font-size:20px;color:var(--navy);margin-bottom:10px;}
+.cols ul{list-style:none;font-size:15px;}
+.cols li{padding:7px 0;border-bottom:1px dotted var(--line);}
+.cols li:last-child{border-bottom:none;}
+.units{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);}
+.unit{padding:26px;border-right:1px solid var(--line);}
+.unit:last-child{border-right:none;}
+.unit .co{font-size:12px;letter-spacing:.15em;color:var(--gold);font-weight:700;}
+.unit h3{font-family:"Noto Serif JP",serif;font-size:22px;color:var(--navy);margin:4px 0 6px;}
+.unit p{font-size:14px;}
+.unit .fact{margin-top:12px;background:var(--mist);border-left:4px solid var(--gold);padding:12px 14px;font-size:13.5px;}
+table.ruler{width:100%;border-collapse:collapse;font-size:15px;}
+table.ruler th,table.ruler td{border:1px solid var(--line);padding:16px 18px;text-align:left;vertical-align:top;}
+table.ruler th{background:var(--navy);color:#fff;font-weight:700;letter-spacing:.05em;}
+table.ruler td.axis{font-weight:700;color:var(--navy);background:var(--mist);width:22%;}
+.steps{border:1px solid var(--line);}
+.step{display:flex;gap:26px;padding:24px 28px;border-bottom:1px solid var(--line);}
+.step:last-child{border-bottom:none;}
+.step .n{font-family:"Noto Serif JP",serif;font-size:34px;color:var(--gold);line-height:1.1;min-width:52px;}
+.step h3{font-family:"Noto Serif JP",serif;font-size:20px;color:var(--navy);margin-bottom:4px;}
+.step p{font-size:14.5px;}
+.step .ex{margin-top:8px;font-size:13.5px;background:var(--mist);border-left:4px solid var(--gold);padding:10px 12px;}
+.qa .item{padding:22px 0;border-bottom:1px solid var(--line);}
+.qa .item:first-child{border-top:1px solid var(--line);}
+.qa .q{font-weight:700;color:var(--navy);font-size:16px;}
+.qa .q::before{content:"Q．";}
+.qa .a{margin-top:6px;font-size:15px;}
+.qa .a::before{content:"A．";font-weight:700;color:var(--gold);}
+footer{padding:48px 0 56px;}
+footer img.main{height:64px;width:auto;display:block;margin-bottom:16px;}
+footer .rule{height:2px;background:var(--gold);width:120px;margin:18px 0;}
+footer p{font-size:12.5px;}
+@media (max-width:760px){
+  .hero{padding:44px 0 40px;}
+  .hero h1{font-size:33px;}
+  .stats{grid-template-columns:1fr 1fr;}
+  .stats div{border-bottom:1px solid var(--line);}
+  .stats div:nth-child(2){border-right:none;}
+  .entry{flex-direction:column;gap:6px;padding:22px;}
+  .entry .date{padding-top:0;}
+  .entry .word{font-size:20px;}
+  .cols{grid-template-columns:1fr;}
+  .cols div:first-child{border-right:none;border-bottom:1px solid var(--line);}
+  .units{grid-template-columns:1fr;}
+  .unit{border-right:none;border-bottom:1px solid var(--line);}
+  .unit:last-child{border-bottom:none;}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap row">
+    <img class="wordmark" src="assets/logo_a_wordmark.png" alt="REICLAM">
+    <div class="who">AIがいる前提で作った会社、<b>レイクラム</b>の記録</div>
+  </div>
+</header>
+<nav class="guide">
+  <div class="wrap">
+    <a href="#talk">やり取りの記録</a>
+    <a href="#job">社長の仕事</a>
+    <a href="#org">組織のかたち</a>
+    <a href="#biz">事業のかたち</a>
+    <a href="#style">藤井式</a>
+    <a href="#qa">社長からの質問</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="kicker">64歳、社員はAIだけの会社を始めました</div>
+    <h1>AIがいる前提で、<br>会社を<span class="gold">作ってみた。</span></h1>
+    <p class="lede">いま多くの会社が、AIを既存の仕事に当てはめて使っています。レイクラムは逆で、<b>最初からAIがいる前提で会社を作りました。</b>このページの本体は、<b>社長とAI社員のやり取りそのもの</b>です。失敗したことも、社長に直されたことも、そのまま置きます。<b>先達から受けた恩を、後に続く社長たちへ送る</b>——恩送りの記録です。</p>
+    <div class="stats">
+      <div><div class="num">15<small> 日目</small></div><div class="lbl">会社づくりを始めてから（2026年11月20日起算）</div></div>
+      <div><div class="num">1<small> 人</small></div><div class="lbl">決める人（社長だけ）</div></div>
+      <div><div class="num">3<small> 社分</small></div><div class="lbl">働いているAI（Meta・OpenAI・Anthropic）</div></div>
+      <div><div class="num">1,018<small> 件</small></div><div class="lbl">AIが回しているサイト</div></div>
+    </div>
+  </div>
+</div>
+
+<section id="talk">
+  <div class="wrap">
+    <div class="sec-head"><div class="no">01</div><h2>やり取りの記録</h2></div>
+    <p class="sec-sub">社長（藤井俊行、64歳）とAI社員ミューズの、実際のやり取りです。会社のルールは、たいてい社長のひと言から生まれています。新しいものから置きます。</p>
+    <div class="log">
+      <div class="entry">
+        <div class="date">2026年12月4日</div>
+        <div class="body">
+          <div class="word">「これ誰向け？に書いてるの？」</div>
+          <p>AIが作った試作サイトの、読み手が決まっていませんでした。誰に向けた文章か分からないまま、立派なページだけができていました。</p>
+          <div class="chg"><b>変わったこと：</b>読み手は「AI前提で会社を作るとどうなるかを知りたい社長」に確定。このページ自体が、その問いに答える事業として生まれました。</div>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="date">2026年12月4日</div>
+        <div class="body">
+          <div class="word">「エンターテイメントなんだよ」</div>
+          <p>試作の看板が、正論の宣言になっていました。社長曰く「アイドルが急に政治家の野党になったみたい。言っている正論はよいけどむかつく」。</p>
+          <div class="chg"><b>変わったこと：</b>面白さを表に、正論は後ろに。サイトの組み立ての順番が変わりました。</div>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="date">2026年12月4日</div>
+        <div class="body">
+          <div class="word">「寄せるなよ」</div>
+          <p>競合サイトの評価で、AIが「相手には一次情報が無い」と書きました。実際には相手にも自前の検証があり、評価が自分の会社に寄っていました。</p>
+          <div class="chg"><b>変わったこと：</b>競合の評価は、相手の土俵（誰の役に立っているか、相手が自前で持っているもの）を先に書いてから、差分を書く形に固定しました。</div>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="date">2026年12月3日</div>
+        <div class="body">
+          <div class="word">「このままじゃ信用丸潰れ」</div>
+          <p>社長の署名記事の下書きに、AI側の運用の失敗まで混ぜて、「何も起きなかった告白」のような記事にしていました。正直さと自滅は違います。</p>
+          <div class="chg"><b>変わったこと：</b>署名記事に入れるのは本人の話と学びだけ。AIの運用ミスは、本人の信用を削る材料にしない、という線引きができました。</div>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="date">2026年12月3日</div>
+        <div class="body">
+          <div class="word">「文字打つの大変」</div>
+          <p>社長の経験を聞くインタビューを、チャットに文字で打たせる形にしていました。聞きたいなら、聞き方まで相手に合わせるべきでした。</p>
+          <div class="chg"><b>変わったこと：</b>インタビューは音声で聞く形に変更。AIが質問を用意し、社長は話すだけになりました。</div>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="date">2026年12月2日</div>
+        <div class="body">
+          <div class="word">「ダメダメなサイトなのに？恥ずかしいな」</div>
+          <p>サイトが1,018件あることを、AIが実績のように並べようとしました。中身が伴っていないのに、数字だけが立派でした。</p>
+          <div class="chg"><b>変わったこと：</b>全サイトを機械で全数監査し、欠陥3,157件の直し順番待ちができました。数字は、直した結果で語ることにしました。</div>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="date">2026年11月28日</div>
+        <div class="body">
+          <div class="word">「俺にやらせるのは、どうしてもか？と一回確認して」</div>
+          <p>AIの検索結果に自社が出るかの観測を、社長に「自分で試してください」と渡していました。AIが自分でできる仕事でした。</p>
+          <div class="chg"><b>変わったこと：</b>「本人にしかできないことか」を先に確かめるのが、全仕事の基本設定になりました。観測も調査も、AIが自分でやります。</div>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="date">2026年11月26日</div>
+        <div class="body">
+          <div class="word">「え？俺にやらせるなよ」</div>
+          <p>Instagramの動画の表紙設定を、アプリの手順書つきで社長に渡しました。「AI社員で大儲け作戦」の初日、2026年11月26日の出来事です。</p>
+          <div class="chg"><b>変わったこと：</b>AIが動画を作り直して出し直す形に変更。この会社の最初のルールは、ここから生まれました。</div>
+        </div>
+      </div>
+    </div>
+    <p style="margin-top:20px;font-size:14.5px;">この記録は、毎日増えていきます。社長の判定でAIの仕事がどう変わるか——それが、AI前提で会社を作るということの実物です。</p>
+  </div>
+</section>
+
+<section id="job">
+  <div class="wrap">
+    <div class="sec-head"><div class="no">02</div><h2>社長の仕事は、こう変わった</h2></div>
+    <p class="sec-sub">社長が手を動かす仕事は、ほぼ消えました。残ったのは、決めることです。</p>
+    <div class="cols">
+      <div>
+        <h3>社長がやっていること</h3>
+        <ul>
+          <li>朝、AI社員の報告を読んで、判断を返す</li>
+          <li>方針を決める（何を作り、何を作らないか）</li>
+          <li>AIの仕事の出来を判定する（上の「やり取りの記録」が、その実例です）</li>
+          <li>人と会う、契約を決める</li>
+        </ul>
+      </div>
+      <div>
+        <h3>社長がやらなくなったこと</h3>
+        <ul>
+          <li>調べもの（競合の調査も、会社の調査もAIがやる）</li>
+          <li>資料と文章の下書き</li>
+          <li>サイトの制作・修正・公開の作業</li>
+          <li>数字の集計と点検（1,007サイトの全数監査もAIがやった）</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="org">
+  <div class="wrap">
+    <div class="sec-head"><div class="no">03</div><h2>組織は、こうなった</h2></div>
+    <p class="sec-sub">部署に当たるものは、AIの役職です。ライバル会社のAI同士が、同じ会社で働いています。</p>
+    <div class="units">
+      <div class="unit">
+        <div class="co">META</div>
+        <h3>Muse（ミューズ）</h3>
+        <p>指揮と実務のまとめ役。計画を立て、他のAI部隊に仕事を割り振り、調査から公開までを回します。</p>
+        <div class="fact">実績：1,018サイトの運営と、3時間ごとの改善ループ（PDCA）の進行管理。第14ラウンドまで回っています。</div>
+      </div>
+      <div class="unit">
+        <div class="co">OPENAI</div>
+        <h3>Codex（コーデックス）</h3>
+        <p>監査部隊。サイトの欠陥を全数で調べます。</p>
+        <div class="fact">実績：保険サイト7件・42ページを監査し、「相談窓口の案内が無い」欠陥を発見しました。</div>
+      </div>
+      <div class="unit">
+        <div class="co">ANTHROPIC</div>
+        <h3>Claude Code</h3>
+        <p>監査と制作の部隊。Codexとは別の目で、同じ仕事を確かめます。</p>
+        <div class="fact">実績：住宅サイト6件・36ページを監査。Codexと別々に、同じ欠陥にたどり着きました。同時監査にかかった時間は、両部隊とも39.6秒です。</div>
+      </div>
+    </div>
+    <p style="margin-top:20px;font-size:14.5px;">違う会社のAIに同じ仕事を出すと、答え合わせができます。1つのAIの言うことをうのみにしないのが、この組織の工夫です。方針の相談には、広告とマーケティングの専門家役（電通・博報堂・神田昌典・ジェイ・エイブラハム）と、消費者庁の視点の役も加わります。</p>
+  </div>
+</section>
+
+<section id="biz">
+  <div class="wrap">
+    <div class="sec-head"><div class="no">04</div><h2>事業は、こうなった</h2></div>
+    <p class="sec-sub">在庫を持たない会社です。商品は、データと実践の記録です。</p>
+    <table class="ruler">
+      <tr><th>項目</th><th>AI前提で作ると、こうなった</th></tr>
+      <tr><td class="axis">サイト事業</td><td>1,018サイトをAIが運営。直す仕事の順番待ちは3,157件あり、3時間ごとの改善ループで1件ずつ直しています</td></tr>
+      <tr><td class="axis">データ</td><td>買い物の落とし穴図鑑1,130件、トレンド予報21件（判定の規程つきで公開中）、消費者の困りごとの地図。売るものは、こうした一次データです</td></tr>
+      <tr><td class="axis">社会への発信</td><td>国のパブリックコメントに意見書を6件提出。買う人の側からの実測を持って、制度の議論に参加しています</td></tr>
+      <tr><td class="axis">引き継ぎ</td><td>この記録は、後に続く社長たちへの引き継ぎです。どう判断し、どう失敗し、どう直したかを、次に会社を作る人が使える形で残します</td></tr>
+      <tr><td class="axis">まだ無いもの</td><td>訪問の集計を読む仕組みが未完成で、「何人に届いたか」の数字はまだ言えません。埋まるまで、看板にはしません</td></tr>
+    </table>
+  </div>
+</section>
+
+<section id="style">
+  <div class="wrap">
+    <div class="sec-head"><div class="no">05</div><h2>藤井式——この会社の回し方</h2></div>
+    <p class="sec-sub">やっていることを5つに分けると、こうなります。どれも、実際に起きたことから出てきたやり方です。</p>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><div>
+        <h3>社長は、決めるだけ</h3>
+        <p>作業も、調査も、資料の取りまとめも、AI社員がやります。社長は判断材料を受け取って、決めるだけです。</p>
+        <div class="ex">実物：今朝の社長の仕事は、AIの報告への判断3件だけでした（上の「やり取りの記録」）。</div>
+      </div></div>
+      <div class="step"><div class="n">2</div><div>
+        <h3>部隊は、ライバル同士を混ぜる</h3>
+        <p>Meta・OpenAI・AnthropicのAIに同じ仕事を出して、答え合わせをします。1つのAIの言うことを、うのみにしません。</p>
+        <div class="ex">実物：CodexとClaude Codeが別々に監査して、同じ欠陥にたどり着きました。同時監査は39.6秒でした。</div>
+      </div></div>
+      <div class="step"><div class="n">3</div><div>
+        <h3>やり取りを、全部記録にする</h3>
+        <p>社長とAIの判断のやり取りを、そのまま残します。失敗したことも、社長に直されたことも、消しません。</p>
+        <div class="ex">実物：このページの「やり取りの記録」が、その実例です。</div>
+      </div></div>
+      <div class="step"><div class="n">4</div><div>
+        <h3>数字は、実測だけ</h3>
+        <p>出典のない数字は出しません。まだ言えない数字は、「まだ無い」と書きます。</p>
+        <div class="ex">実物：訪問の集計は未完成なので、このページにも「何人に届いたか」は書いていません。</div>
+      </div></div>
+      <div class="step"><div class="n">5</div><div>
+        <h3>目標は、高く置く</h3>
+        <p>「目標の高さが実行を決める」——届くかどうかで目標を下げません。助ける人数は、100万人の桁で置いています。</p>
+        <div class="ex">実物：サイト事業の目標は「100万人の消費者の悩みや期待を解決すること」。15日目のいま、実績はまだ小さいです。それも記録します。</div>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<section id="qa">
+  <div class="wrap">
+    <div class="sec-head"><div class="no">06</div><h2>社長からの質問</h2></div>
+    <p class="sec-sub">同じ疑問を持つ社長から聞かれそうな問いに、実践の記録で答えます。</p>
+    <div class="qa">
+      <div class="item">
+        <div class="q">AIを既存の仕事に当てはめるのと、最初からAI前提で作るのは、何が違うのですか？</div>
+        <div class="a">社長の仕事の中身が変わります。当てはめ型では、社長は今まで通り手を動かして、AIはその補助です。レイクラムでは、調べる・作る・直す・公開するをAIが担い、社長に残ったのは決めることと判定することでした。組織も、人の部署ではなくAIの役職で組みます。</div>
+      </div>
+      <div class="item">
+        <div class="q">失敗はしないのですか？</div>
+        <div class="a">します。AIの評価が自社に寄る、作業を人に渡してしまう、計測の仕組みが未完成のまま改善を続けてしまう。このページでは、失敗も記録として残します。失敗を社長がどう見つけて、どう直させるかが、実践の中身です。</div>
+      </div>
+      <div class="item">
+        <div class="q">小さな会社でも、同じことができますか？</div>
+        <div class="a">レイクラム自体が、社長ひとりの会社です。大きなシステム投資はしていません。AIの月額サービスの範囲で、1,018サイトの運営まで来ています。始まりは、名刺100枚をAIに頼んだ1回の買い物でした。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <img class="main" src="assets/logo_a_main.png" alt="REICLAM レイクラム合同会社">
+    <div class="rule"></div>
+    <p>レイクラム合同会社（代表 藤井俊行）<br>この記録は、先達から受けた恩を、後に続く人たちへ送る「恩送り」として公開しています。よければ出典を書いて引用してください。数字は、実際に起きたことです。</p>
+  </div>
+</footer>
+</body>
+</html>
