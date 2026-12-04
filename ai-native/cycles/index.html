@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2つの循環ボード｜AIがいる前提で、会社を作ってみた。レイクラム</title>
+<meta name="description" content="レイクラムの会社づくりは、実行の循環と探索の循環で回ります。いま各段階に何があり、何日止まっているかが、全部見えます。止まった案件は、翌日の実行キューに落ちます。">
+<meta property="og:title" content="2つの循環ボード｜レイクラム">
+<meta property="og:description" content="実行の循環と探索の循環。いま各段階にある案件と、止まっている日数が、全部見えます。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://reiclam.com/aio/ai-native/cycles/">
+<meta property="og:image" content="https://reiclam.github.io/aio/assets/fujii.jpg">
+<link rel="icon" href="../../assets/favicon.ico">
+<link rel="apple-touch-icon" href="../../assets/apple_touch_icon.png">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Q47YB1JE17"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-Q47YB1JE17',{anonymize_ip:true});</script>
+<style>
+:root{--navy:#0B2A5B;--gold:#B08D36;--ink:#353535;--paper:#FFFFFF;--mist:#F4F4F1;--line:#D9D9D4;}
+*{margin:0;padding:0;box-sizing:border-box;border-radius:0 !important;}
+html{scroll-behavior:smooth;}
+body{font-family:"Noto Sans JP",sans-serif;color:var(--ink);background:var(--paper);line-height:1.8;-webkit-font-smoothing:antialiased;}
+a{color:var(--navy);text-decoration:none;}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px;}
+header{border-bottom:3px solid var(--navy);padding:18px 0 14px;}
+header .row{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;}
+header img.wordmark{height:30px;width:auto;display:block;}
+header .who{font-size:13px;letter-spacing:.08em;}
+header .who b{color:var(--navy);}
+nav.guide{border-bottom:1px solid var(--line);}
+nav.guide .wrap{display:flex;flex-wrap:wrap;}
+nav.guide a{padding:12px 18px;font-size:13px;letter-spacing:.06em;border-right:1px solid var(--line);color:var(--ink);}
+nav.guide a:first-child{border-left:1px solid var(--line);}
+nav.guide a:hover{background:var(--mist);color:var(--navy);}
+nav.guide a.on{background:var(--navy);color:#fff;}
+.hero{padding:64px 0 48px;border-bottom:1px solid var(--line);}
+.hero .kicker{font-size:13px;letter-spacing:.28em;color:var(--gold);font-weight:700;margin-bottom:20px;}
+.hero h1{font-family:"Noto Serif JP",serif;font-size:46px;line-height:1.35;letter-spacing:-.01em;color:var(--navy);font-weight:700;}
+.hero h1 .gold{color:var(--gold);}
+.hero p.lede{margin-top:24px;font-size:17px;max-width:860px;}
+.hero p.lede b{color:var(--navy);}
+.hero .upd{margin-top:14px;font-size:13px;letter-spacing:.06em;color:var(--gold);font-weight:700;}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);margin-top:40px;}
+.stats div.cell{padding:20px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);}
+.stats .num{font-family:"Noto Serif JP",serif;font-size:40px;color:var(--navy);line-height:1.1;}
+.stats .num small{font-size:16px;}
+.stats .lbl{font-size:12px;letter-spacing:.08em;margin-top:6px;}
+.stats .sub{font-size:11.5px;color:#777;margin-top:2px;line-height:1.5;}
+section{padding:56px 0;border-bottom:1px solid var(--line);}
+.sec-head{display:flex;align-items:baseline;gap:18px;margin-bottom:10px;}
+.sec-head .no{font-family:"Noto Serif JP",serif;color:var(--gold);font-size:15px;letter-spacing:.2em;}
+.sec-head h2{font-family:"Noto Serif JP",serif;font-size:30px;color:var(--navy);letter-spacing:-.01em;}
+.sec-sub{font-size:15px;max-width:860px;margin-bottom:32px;}
+.moves{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);}
+.move{padding:24px 26px;border-bottom:1px solid var(--line);}
+.move:nth-child(odd){border-right:1px solid var(--line);}
+.move .from{font-size:12px;letter-spacing:.05em;color:var(--gold);font-weight:700;margin-bottom:8px;}
+.move p{font-size:15px;}
+.flow{display:flex;align-items:stretch;}
+.stage{flex:1;border:1px solid var(--line);border-right:none;display:flex;flex-direction:column;min-width:0;}
+.stage:last-child{border-right:1px solid var(--line);}
+.stage .shead{background:var(--navy);color:#fff;padding:12px 14px;}
+.stage .shead .sname{font-weight:700;font-size:14.5px;letter-spacing:.03em;line-height:1.45;}
+.stage .shead .scount{font-family:"Noto Serif JP",serif;font-size:22px;line-height:1.2;}
+.stage .shead .scount small{font-size:12px;}
+.stage ul{list-style:none;padding:8px 14px 14px;}
+.stage li{padding:11px 0;border-bottom:1px dotted var(--line);}
+.stage li:last-child{border-bottom:none;}
+.stage .iname{font-size:13.5px;font-weight:700;color:var(--navy);line-height:1.55;}
+.stage .inote{font-size:12px;line-height:1.6;margin-top:3px;}
+.badge{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.04em;padding:1px 8px;margin-top:6px;background:var(--mist);color:var(--ink);border:1px solid var(--line);}
+.badge.hot{background:var(--gold);border-color:var(--gold);color:#fff;}
+.arrow{align-self:center;font-family:"Noto Serif JP",serif;color:var(--gold);font-size:20px;padding:0 2px;flex:0 0 auto;}
+.empty{font-size:12.5px;color:#999;padding:12px 14px;}
+.src{font-size:14px;}
+.src li{margin-left:20px;padding:4px 0;}
+.note-box{background:var(--mist);border-left:4px solid var(--gold);padding:16px 18px;font-size:14px;margin-top:26px;}
+.note-box b{color:var(--navy);}
+footer{padding:48px 0 56px;}
+footer img.main{height:64px;width:auto;display:block;margin-bottom:16px;}
+footer .rule{height:2px;background:var(--gold);width:120px;margin:18px 0;}
+footer p{font-size:12.5px;}
+@media (max-width:900px){
+  .flow{flex-direction:column;}
+  .stage{border-right:1px solid var(--line);border-bottom:none;}
+  .stage:last-child{border-bottom:1px solid var(--line);}
+  .arrow{transform:rotate(90deg);padding:2px 0;}
+}
+@media (max-width:760px){
+  .hero{padding:44px 0 36px;}
+  .hero h1{font-size:30px;}
+  .stats{grid-template-columns:1fr 1fr;}
+  .moves{grid-template-columns:1fr;}
+  .move:nth-child(odd){border-right:none;}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap row">
+    <a href="../"><img class="wordmark" src="../assets/logo_a_wordmark.png" alt="REICLAM"></a>
+    <div class="who">AIがいる前提で作った会社、<b>レイクラム</b>の記録</div>
+  </div>
+</header>
+<nav class="guide">
+  <div class="wrap">
+    <a href="../">奮闘記トップ</a>
+    <a href="../#talk">やり取りの記録</a>
+    <a href="../#org">組織のかたち</a>
+    <a href="../#biz">事業のかたち</a>
+    <a class="on" href="./">2つの循環ボード</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="kicker">2つの循環ボード</div>
+    <h1>2つの循環は、<br>いまここまで<span class="gold">回っています。</span></h1>
+    <p class="lede">レイクラムの仕事は、決めた仕事を回す<b>実行の循環</b>と、次の利益を探す<b>探索の循環</b>で回ります。このボードには、各段階にいま何があり、<b>何日止まっているか</b>まで全部出します。見えるだけでは意味がありません。止まった案件は、翌日の実行キューに落ちて動きます。見えることは、工夫と実行の入口です。</p>
+    <div class="upd" id="updated">読み込み中…</div>
+    <div class="stats" id="stats"></div>
+  </div>
+</div>
+
+<section id="moves-sec">
+  <div class="wrap">
+    <div class="sec-head"><div class="no">01</div><h2>今日の工夫</h2></div>
+    <p class="sec-sub">止まっている案件と実測から生まれた、今日の打ち手です。止まっているのが見えるから、工夫が生まれます。</p>
+    <div class="moves" id="moves"></div>
+  </div>
+</section>
+
+<section id="exec-sec">
+  <div class="wrap">
+    <div class="sec-head"><div class="no">02</div><h2>実行の循環</h2></div>
+    <p class="sec-sub">決めた仕事を回す循環です。AI社員は指示を実行するだけではなく、結果を検証し、学びをCompany Brainへ戻します。</p>
+    <div class="flow" id="flow-exec"></div>
+  </div>
+</section>
+
+<section id="explore-sec">
+  <div class="wrap">
+    <div class="sec-head"><div class="no">03</div><h2>探索の循環</h2></div>
+    <p class="sec-sub">次の利益を探す循環です。AI社員が市場を観察し、事業機会を発見し、仮説を作ります。仮説はAI共同研究会の反証を通り、最後に決めるのは社長です。予算・投資・重要な事業判断の最終決定は、社長が行います。</p>
+    <div class="flow" id="flow-explore"></div>
+  </div>
+</section>
+
+<section id="src-sec">
+  <div class="wrap">
+    <div class="sec-head"><div class="no">04</div><h2>このボードの数字の出典</h2></div>
+    <p class="sec-sub">数字は、実測と記録だけを入れています。見込みの水増しは入れません。</p>
+    <ul class="src" id="sources"></ul>
+    <div class="note-box"><b>更新の仕組み：</b>このボードの正本は、データファイル（board_data.json）1つです。毎朝の日報と戦略見直しがその日の記録で差し替えるだけで、このページが更新されます。各案件には「段階」と「その段階に入った日」を持たせ、止まっている日数は自動で数えます。<b>ボードは眺めるための表示物ではなく、日報と戦略見直しの作業キューの元です。</b></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <img class="main" src="../assets/logo_a_main.png" alt="REICLAM">
+    <p>レイクラム合同会社｜AIがいる前提で作った会社の記録</p>
+    <div class="rule"></div>
+    <p><a href="../">奮闘記トップへ戻る</a></p>
+  </div>
+</footer>
+
+<script type="application/json" id="board-fallback">{"_readme": ["このファイルが「2つの循環ボード」の正本です。ページ（index.html）はこのJSONを読むだけなので、毎朝の日報ジョブ（ai-employee-daily-report）と戦略見直しジョブ（daily-strategy-review）がこのファイルを差し替えるだけで、ボードは更新されます。", "ボードは表示物ではありません。日報・戦略見直しの「作業キューの元」です。止まった案件（滞留日数の大きい案件）は、翌日の実行キューに落として動かします。見えることは、工夫と実行の入口です。", "各案件は stage（今いる段階）と since（その段階に入った日, YYYY-MM-DD）を持ちます。滞留日数はページ側で since から自動計算します。段階が進んだら stage と since を更新してください。終わった案件は消さず、status を完了系にして learn（学習）段階へ移します。", "数字は実測と記録だけを入れます。架空の数字・見込みの水増しは入れません。出典は sources に残します。", "learnedTotal は累計カウンタです（改善の記録の件数＋学習台帳の記録回数）。朝の更新時に実ファイルと突き合わせて直します。"], "items": [{"cycle": "exec", "name": "KIDULTIAの画像は、全部を公式画像に切り替える", "note": "新しい記事からではなく、既存の全記事が対象", "since": "2026-12-05", "stage": "policy", "status": "方針"}, {"cycle": "exec", "name": "改善の記録を、毎日取る", "note": "レイクラム全体の改善を、毎日全件記録する", "since": "2026-12-05", "stage": "policy", "status": "方針"}, {"cycle": "exec", "name": "ミューズ起点の開始を100件作る", "note": "今日と明日の2日間で。言われていない打ち手から始める", "since": "2026-12-05", "stage": "policy", "status": "方針"}, {"cycle": "exec", "name": "学習台帳（Company Brain）の新設", "note": "学びの置き場。あちこちに散らしたルールは、ここに要約が戻って初めて「学んだ」ことにする", "since": "2026-12-05", "stage": "brain", "status": "運用中"}, {"cycle": "exec", "name": "改善の記録の運用開始", "note": "初日に13件を記録。毎朝の日報が前日分を確定させる", "since": "2026-12-05", "stage": "brain", "status": "運用中"}, {"cycle": "exec", "name": "探索の循環を毎朝の戦略見直しに組み込み", "note": "観察から事業機会の仮説を最低1件作り、提案として上げる", "since": "2026-12-05", "stage": "brain", "status": "運用中"}, {"cycle": "exec", "name": "KIDULTIA 既存記事の全件画像バックフィル", "note": "全ページを棚卸しし、公式プレスリリース画像へ切替。見つからないものは理由つきでリスト化", "since": "2026-12-05", "stage": "do", "status": "実行中"}, {"cycle": "exec", "name": "サイト改善PDCAループ（3時間ごと）", "note": "R21（reform-kitchen）まで完了。次の対象は gaiheki-tosou", "since": "2026-12-02", "stage": "do", "status": "実行中"}, {"cycle": "exec", "name": "KIDULTIA画像バッチ1（5ページ切替＋3ページ表記統一）", "note": "本番ページで画像とクレジットの表示を確認済み", "since": "2026-12-05", "stage": "verify", "status": "検証済み"}, {"cycle": "exec", "name": "GA4読み取り経路（全12プロパティ）", "note": "鍵なし方式で、2026-12-04分の実測を取得できた", "since": "2026-12-05", "stage": "verify", "status": "検証済み"}, {"cycle": "exec", "name": "@Press・ドリームニュースのメディア登録", "note": "申し込み完了、両方とも審査待ち。ドリームニュースは3営業日以内に結果メール予定", "since": "2026-12-05", "stage": "verify", "status": "検証待ち"}, {"cycle": "exec", "name": "BANDAI SPIRITSへの確認用原稿の共有", "note": "公式画像入りの確認用原稿を、12月11日までに先方へ共有する約束", "since": "2026-12-05", "stage": "verify", "status": "検証待ち"}, {"cycle": "exec", "name": "学習台帳 第1回を記録", "note": "「今夜の改善11件は全件が社長起点、ミューズ起点は0件」という観察と、行動の変更3件", "since": "2026-12-05", "stage": "learn", "status": "記録済み"}, {"cycle": "exec", "name": "怠慢監査を日報に常設", "note": "未実行の既知の打ち手を、毎日全件リスト化して出し続ける", "since": "2026-12-05", "stage": "learn", "status": "仕組み化"}, {"cycle": "explore", "name": "GA4 全12プロパティの初回読み取り", "note": "2026-12-04分：合計93セッション。訪問ゼロは ふるさと納税の計算室／コーポレート／AI防犯部 の3つ", "since": "2026-12-05", "stage": "observe", "status": "記録済み"}, {"cycle": "explore", "name": "KIDULTIAの訪問者分析", "note": "11月28日〜12月4日で約93セッション。来ているのは買う側で、売り手はほぼゼロ", "since": "2026-12-05", "stage": "observe", "status": "記録済み"}, {"cycle": "explore", "name": "「来なかった面」の地図化", "note": "訪問ゼロは失敗ではなく観測結果。その面では人は相談しないのか、入口の言葉が違うのかを切り分ける", "since": "2026-12-05", "stage": "discover", "status": "実行中"}, {"cycle": "explore", "name": "ミューズ起点の打ち手100件の洗い出し", "note": "誰にも言われていない打ち手を100件。藤井さんの判断が要るものは2割以下に抑え、残りはそのまま実行へ", "since": "2026-12-05", "stage": "discover", "status": "実行中"}, {"cycle": "explore", "name": "データ事業の商品5つ・買い手リスト14件", "note": "商品は購買摩擦・納得データほか5つ。買い手の購買意向は、まだ未確認の仮説", "since": "2026-12-04", "stage": "hypothesis", "status": "仮説"}, {"cycle": "explore", "name": "毎朝の仮説への反証（固定質問2つ）", "note": "「ぬるくないのか？」「他にもできることはないのか？」を通っていない仮説は、提案にしない", "since": "2026-12-05", "stage": "refute", "status": "運用中"}, {"cycle": "explore", "name": "GA4の鍵方式を反証し、不採用に決定", "note": "研究会の反証を受け、鍵ファイルを持たない方式で読み取り経路を完成させた", "since": "2026-12-05", "stage": "refute", "status": "完了"}, {"cycle": "explore", "name": "PR TIMES 第1弾の出し方（3択）", "note": "A 12月22日 トレンド予報の全公開／B 12月22日 落とし穴図鑑／C 1月第1週 困りごと地図", "since": "2026-12-03", "stage": "decide", "status": "判断待ち"}, {"cycle": "explore", "name": "データ事業の買い手リスト 3位", "note": "候補はイオン／ドン・キホーテ／セリア。1位・2位は決定済み", "since": "2026-12-03", "stage": "decide", "status": "判断待ち"}, {"cycle": "explore", "name": "本編デッキの作り直し可否", "note": "数字は1,018サイト等へ更新済み。今夜作り直すか、講演10本だけにするか", "since": "2026-12-04", "stage": "decide", "status": "判断待ち"}, {"cycle": "explore", "name": "ちいかわ第2弾の仕掛け条件", "note": "12月18日14時発売。ポーチ2,640円＋エコバッグ1,540円、上限5,500円の条件を提示済み", "since": "2026-12-05", "stage": "decide", "status": "判断待ち"}, {"cycle": "explore", "name": "AIに買わせてみた EX-002（HDMIケーブル）", "note": "エレコム製1m・3,480円をYahoo!ショッピングで購入手続き中", "since": "2026-12-04", "stage": "experiment", "status": "実験中"}, {"cycle": "explore", "name": "トレンド予報（登録22件）", "note": "120日以内のテレビ報道で答え合わせ。最初の判定は2027年4月", "since": "2026-12-04", "stage": "experiment", "status": "実験中"}, {"cycle": "explore", "name": "ちいかわ第1弾の争奪観測", "note": "発売2日で通販分は全点完売し、エージェントでも買えなかった。この失敗自体を観測第1号として記録", "since": "2026-12-05", "stage": "experiment", "status": "結果記録"}, {"cycle": "explore", "name": "学習台帳 第1回（探索側の学習）", "note": "観察→反証→行動の変更までを記録し、Company Brainへ戻した", "since": "2026-12-05", "stage": "learn", "status": "記録済み"}], "learnedNote": "改善の記録13件＋学習台帳1回", "learnedTotal": 14, "moves": [{"from": "止まっている案件：GA4 全12プロパティの初回読み取り", "text": "ふるさと納税の計算室が、12月の最盛期に訪問ゼロ（GA4・12月4日実測）。中身の問題ではなく入口の問題として扱い、AIへの定点観測と検索流入の点検を、翌日の実行キューに入れる。"}, {"from": "止まっている案件：PR TIMES 第1弾の出し方／データ事業の買い手リスト3位", "text": "判断待ちが2件、12月3日から止まっている。次に社長へ出すときは、推奨を明示し、証拠リンクを付けた形に作り替えて再提示する。"}, {"from": "止まっている案件：GA4 全12プロパティの初回読み取り", "text": "コーポレートとAI防犯部も訪問ゼロ。「来なかった」のか「測れなかった」のかを分けるため、計測タグの確認と入口の言葉の点検をキューに入れる。"}, {"from": "止まっている案件：KIDULTIA 既存記事の全件画像バックフィル", "text": "KIDULTIAの画像は、PR TIMESのメディア登録が完了し、公式素材を正規に取れるようになった。バックフィルの調達先をPR TIMESの素材に寄せて、全件切替を進める。"}], "sources": ["改善の記録 2026-12-05（全13件）", "GA4実測 2026-12-04分（全12プロパティ、読み取り経路の初回取得）", "KIDULTIA訪問者分析（2026-11-28〜12-04）", "Company Brain 学習台帳 第1回（2026-12-05）", "サイト改善PDCAループの実施記録（R21まで完了）"], "stages": {"exec": [{"key": "policy", "label": "社長の方針"}, {"key": "brain", "label": "Company Brain"}, {"key": "do", "label": "AI社員が実行"}, {"key": "verify", "label": "結果を検証"}, {"key": "learn", "label": "学習・再利用"}], "explore": [{"key": "observe", "label": "市場を観察"}, {"key": "discover", "label": "事業機会を発見"}, {"key": "hypothesis", "label": "仮説・収益予測"}, {"key": "refute", "label": "AI共同研究会が反証"}, {"key": "decide", "label": "社長が判断"}, {"key": "experiment", "label": "小さく市場実験"}, {"key": "learn", "label": "結果を学習"}]}, "updated": "2026-12-05"}</script>
+<script>
+(function(){
+  function daysSince(since){
+    var t=new Date(); t.setHours(0,0,0,0);
+    var s=new Date(since+"T00:00:00"); s.setHours(0,0,0,0);
+    return Math.round((t-s)/86400000);
+  }
+  function fmtDate(iso){
+    var d=new Date(iso+"T00:00:00");
+    return d.getFullYear()+"年"+(d.getMonth()+1)+"月"+d.getDate()+"日";
+  }
+  function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+  function render(data){
+    document.getElementById("updated").textContent="最終更新："+fmtDate(data.updated)+" 時点";
+    var items=data.items||[];
+    function count(fn){return items.filter(fn).length;}
+    var stats=[
+      {num:count(function(i){return i.status==="実行中";}),unit:"件",lbl:"実行中",sub:"いまAI社員が動かしている案件"},
+      {num:count(function(i){return i.status==="検証待ち";}),unit:"件",lbl:"検証待ち",sub:"結果の確認を待っている案件"},
+      {num:count(function(i){return i.cycle==="explore"&&i.stage==="hypothesis";}),unit:"件",lbl:"事業機会の仮説",sub:"収益予測まで作った仮説"},
+      {num:count(function(i){return i.cycle==="explore"&&i.stage==="refute"&&i.status!=="完了";}),unit:"件",lbl:"研究会の反証中",sub:"「ぬるくないのか？」で検証中"},
+      {num:count(function(i){return i.cycle==="explore"&&i.stage==="decide";}),unit:"件",lbl:"社長判断待ち",sub:"最終決定は社長が行います"},
+      {num:count(function(i){return i.cycle==="explore"&&i.stage==="experiment"&&i.status==="実験中";}),unit:"件",lbl:"市場実験中",sub:"小さく試して、結果を見る"},
+      {num:data.learnedTotal,unit:"件",lbl:"学習済み（累計）",sub:esc(data.learnedNote||"")}
+    ];
+    document.getElementById("stats").innerHTML=stats.map(function(s){
+      return '<div class="cell"><div class="num">'+s.num+'<small> '+s.unit+'</small></div><div class="lbl">'+s.lbl+'</div><div class="sub">'+s.sub+'</div></div>';
+    }).join("");
+    document.getElementById("moves").innerHTML=(data.moves||[]).map(function(m){
+      return '<div class="move"><div class="from">'+esc(m.from)+'</div><p>'+esc(m.text)+'</p></div>';
+    }).join("");
+    function flow(cycle,elId){
+      var stages=(data.stages&&data.stages[cycle])||[];
+      var html="";
+      stages.forEach(function(st,idx){
+        var list=items.filter(function(i){return i.cycle===cycle&&i.stage===st.key;});
+        html+='<div class="stage"><div class="shead"><div class="sname">'+esc(st.label)+'</div><div class="scount">'+list.length+'<small> 件</small></div></div>';
+        if(list.length===0){html+='<div class="empty">いま案件はありません</div>';}
+        else{
+          html+="<ul>"+list.map(function(i){
+            var d=daysSince(i.since);
+            var badge,cls="";
+            if(d<=0){badge="今日から";}
+            else if(d===1){badge="1日止まっている";}
+            else{badge=d+"日止まっている";cls=" hot";}
+            return '<li><div class="iname">'+esc(i.name)+'</div>'+(i.note?'<div class="inote">'+esc(i.note)+'</div>':"")+'<span class="badge'+cls+'">'+esc(i.status)+"｜"+badge+'</span></li>';
+          }).join("")+"</ul>";
+        }
+        html+="</div>";
+        if(idx<stages.length-1){html+='<div class="arrow">→</div>';}
+      });
+      document.getElementById(elId).innerHTML=html;
+    }
+    flow("exec","flow-exec");
+    flow("explore","flow-explore");
+    document.getElementById("sources").innerHTML=(data.sources||[]).map(function(s){return "<li>"+esc(s)+"</li>";}).join("");
+  }
+  var fallback=null;
+  try{fallback=JSON.parse(document.getElementById("board-fallback").textContent);}catch(e){}
+  if(fallback){render(fallback);}
+  fetch("board_data.json",{cache:"no-store"}).then(function(r){return r.json();}).then(function(d){render(d);}).catch(function(){});
+})();
+</script>
+</body>
+</html>
