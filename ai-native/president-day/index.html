@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>社長の一日｜AIがいる前提で、会社を作ってみた。レイクラム</title>
+<meta name="description" content="社長がAI社員に毎日何を言っているかを、新聞の「首相動静」のように記録します。入力の件数と文字数の推移が、AI社員の学習の証拠になります。">
+<meta property="og:title" content="社長の一日｜レイクラム">
+<meta property="og:description" content="社長がAI社員に言ったことを、時刻と件名で記録します。立ち上げの時期の指導の多さと、それが減っていく過程を、全部出します。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://reiclam.com/aio/ai-native/president-day/">
+<meta property="og:image" content="https://reiclam.github.io/aio/assets/fujii.jpg">
+<link rel="icon" href="../../assets/favicon.ico">
+<link rel="apple-touch-icon" href="../../assets/apple_touch_icon.png">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Q47YB1JE17"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-Q47YB1JE17',{anonymize_ip:true});</script>
+<style>
+:root{--navy:#0B2A5B;--gold:#B08D36;--ink:#353535;--paper:#FFFFFF;--mist:#F4F4F1;--line:#D9D9D4;}
+*{margin:0;padding:0;box-sizing:border-box;border-radius:0 !important;}
+html{scroll-behavior:smooth;}
+body{font-family:"Noto Sans JP",sans-serif;color:var(--ink);background:var(--paper);line-height:1.8;-webkit-font-smoothing:antialiased;}
+a{color:var(--navy);text-decoration:none;}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px;}
+header{border-bottom:3px solid var(--navy);padding:18px 0 14px;}
+header .row{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;}
+header img.wordmark{height:30px;width:auto;display:block;}
+header .who{font-size:13px;letter-spacing:.08em;}
+header .who b{color:var(--navy);}
+nav.guide{border-bottom:1px solid var(--line);}
+nav.guide .wrap{display:flex;flex-wrap:wrap;}
+nav.guide a{padding:12px 18px;font-size:13px;letter-spacing:.06em;border-right:1px solid var(--line);color:var(--ink);}
+nav.guide a:first-child{border-left:1px solid var(--line);}
+nav.guide a:hover{background:var(--mist);color:var(--navy);}
+nav.guide a.on{background:var(--navy);color:#fff;}
+.hero{padding:64px 0 48px;border-bottom:1px solid var(--line);}
+.hero .kicker{font-size:13px;letter-spacing:.28em;color:var(--gold);font-weight:700;margin-bottom:20px;}
+.hero h1{font-family:"Noto Serif JP",serif;font-size:46px;line-height:1.35;letter-spacing:-.01em;color:var(--navy);font-weight:700;}
+.hero h1 .gold{color:var(--gold);}
+.hero p.lede{margin-top:24px;font-size:17px;max-width:860px;}
+.hero p.lede b{color:var(--navy);}
+.hero .upd{margin-top:14px;font-size:13px;letter-spacing:.06em;color:var(--gold);font-weight:700;}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);margin-top:40px;}
+.stats div.cell{padding:20px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);}
+.stats .num{font-family:"Noto Serif JP",serif;font-size:40px;color:var(--navy);line-height:1.1;}
+.stats .num small{font-size:16px;}
+.stats .lbl{font-size:12px;letter-spacing:.08em;margin-top:6px;}
+.stats .sub{font-size:11.5px;color:#777;margin-top:2px;line-height:1.5;}
+section{padding:56px 0;border-bottom:1px solid var(--line);}
+.sec-head{display:flex;align-items:baseline;gap:18px;margin-bottom:10px;}
+.sec-head .no{font-family:"Noto Serif JP",serif;color:var(--gold);font-size:15px;letter-spacing:.2em;}
+.sec-head h2{font-family:"Noto Serif JP",serif;font-size:30px;color:var(--navy);letter-spacing:-.01em;}
+.sec-sub{font-size:15px;max-width:860px;margin-bottom:32px;}
+.note-box{background:var(--mist);border-left:4px solid var(--gold);padding:16px 18px;font-size:14px;margin-top:26px;}
+.note-box b{color:var(--navy);}
+.chart{margin-bottom:36px;}
+.chart h3{font-size:15px;color:var(--navy);letter-spacing:.05em;margin-bottom:12px;}
+.trow{display:flex;align-items:center;gap:12px;padding:5px 0;border-bottom:1px dotted var(--line);}
+.trow .d{flex:0 0 118px;font-size:12.5px;letter-spacing:.03em;}
+.trow .bar{flex:1;height:18px;background:var(--mist);position:relative;}
+.trow .bar i{position:absolute;left:0;top:0;bottom:0;background:var(--navy);display:block;}
+.trow .bar i.early{background:var(--gold);}
+.trow .v{flex:0 0 92px;font-size:13px;font-weight:700;color:var(--navy);text-align:right;}
+table.trend{width:100%;border-collapse:collapse;font-size:14px;}
+table.trend th,table.trend td{border:1px solid var(--line);padding:9px 12px;text-align:right;}
+table.trend th{background:var(--navy);color:#fff;font-weight:700;text-align:right;}
+table.trend th:first-child,table.trend td:first-child{text-align:left;}
+table.trend td.partial{color:#999;}
+.dayindex{display:flex;flex-wrap:wrap;gap:0;border:1px solid var(--line);margin-bottom:36px;}
+.dayindex a{padding:9px 14px;font-size:12.5px;border-right:1px solid var(--line);color:var(--ink);}
+.dayindex a:hover{background:var(--mist);color:var(--navy);}
+.dayblock{margin-bottom:52px;}
+.dayblock:last-child{margin-bottom:0;}
+.dayhead{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;border-bottom:2px solid var(--navy);padding-bottom:8px;margin-bottom:6px;}
+.dayhead h3{font-family:"Noto Serif JP",serif;font-size:24px;color:var(--navy);}
+.dayhead .scope{font-size:12px;font-weight:700;color:var(--gold);letter-spacing:.05em;}
+.daymeta{font-size:13.5px;margin:10px 0 4px;}
+.daymeta b{color:var(--navy);}
+.bychat{font-size:12.5px;color:#777;margin-bottom:10px;}
+.daynote{font-size:13px;background:var(--mist);border-left:4px solid var(--gold);padding:10px 14px;margin:10px 0 16px;}
+ul.tl{list-style:none;}
+ul.tl li{display:flex;gap:18px;padding:9px 0;border-bottom:1px dotted var(--line);font-size:14.5px;}
+ul.tl li:last-child{border-bottom:none;}
+ul.tl .t{flex:0 0 104px;font-weight:700;color:var(--navy);letter-spacing:.02em;}
+.src{font-size:14px;}
+.src li{margin-left:20px;padding:4px 0;}
+footer{padding:48px 0 56px;}
+footer img.main{height:64px;width:auto;display:block;margin-bottom:16px;}
+footer .rule{height:2px;background:var(--gold);width:120px;margin:18px 0;}
+footer p{font-size:12.5px;}
+@media (max-width:760px){
+  .hero{padding:44px 0 36px;}
+  .hero h1{font-size:30px;}
+  .stats{grid-template-columns:1fr 1fr;}
+  .trow .d{flex-basis:92px;font-size:11.5px;}
+  .trow .v{flex-basis:70px;font-size:12px;}
+  ul.tl .t{flex-basis:88px;}
+  ul.tl li{font-size:13.5px;gap:12px;}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap row">
+    <a href="../"><img class="wordmark" src="../assets/logo_a_wordmark.png" alt="REICLAM"></a>
+    <div class="who">AIがいる前提で作った会社、<b>レイクラム</b>の記録</div>
+  </div>
+</header>
+<nav class="guide">
+  <div class="wrap">
+    <a href="../">奮闘記トップ</a>
+    <a href="../#talk">やり取りの記録</a>
+    <a href="../#org">組織のかたち</a>
+    <a href="../#biz">事業のかたち</a>
+    <a href="../cycles/">2つの循環ボード</a>
+    <a class="on" href="./">社長の一日</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="kicker">社長の一日</div>
+    <h1>社長がAI社員に何を言ったか、<br><span class="gold">全部出します。</span></h1>
+    <p class="lede">新聞の「首相動静」のように、社長（藤井俊行）がAI社員に言ったことを、時刻と件名で記録します。立ち上げの時期は、社長がAI社員を指導する時間が長くなります。<b>その入力の件数と文字数が減っていく過程が、AI社員が学習してきた証拠になります。</b>いまはまだ立ち上げの時期です。減っていく過程も含めて、全部出します。</p>
+    <div class="upd" id="updated">読み込み中…</div>
+    <div class="stats" id="stats"></div>
+  </div>
+</div>
+
+<section id="how">
+  <div class="wrap">
+    <div class="sec-head"><div class="no">01</div><h2>このコーナーの読み方</h2></div>
+    <p class="sec-sub">数えるのは、社長の発言だけです。入力チャット数（発言の件数）、総文字数、深夜・早朝（午前3時〜5時台）の件数を、毎日記録します。立ち上げの時期は指導が多いので、数字は大きくなります。その数字が下がっていく日が来たら、それはAI社員が言われなくても動けるようになってきた、ということです。逆に、数字が大きいままなら、学習はまだ回っていない。その判定材料として、この記録を置きます。</p>
+    <div class="note-box"><b>公開の約束：</b>発言の全文は出しません。時刻と件名（要約）だけです。プライベートな話題は、件名にも集計にも入れません。外部企業の実名、契約の条件、交渉や審査の途中経過も出しません。数えられなかった日は、推測で埋めず「未集計」と書きます。集計の範囲が日によって違うときは、その日の欄に明記します。</div>
+  </div>
+</section>
+
+<section id="trend">
+  <div class="wrap">
+    <div class="sec-head"><div class="no">02</div><h2>推移</h2></div>
+    <p class="sec-sub" id="trend-sub">日ごとの記録です。棒の金色の部分は、午前3時〜5時台の分です。</p>
+    <div class="chart"><h3>入力チャット数（件）</h3><div id="chart-count"></div></div>
+    <div class="chart"><h3>総文字数（文字）</h3><div id="chart-chars"></div></div>
+    <table class="trend" id="trend-table"></table>
+  </div>
+</section>
+
+<section id="days">
+  <div class="wrap">
+    <div class="sec-head"><div class="no">03</div><h2>日ごとの動静</h2></div>
+    <p class="sec-sub">新しい日が上です。件名は要約で、発言そのものではありません。</p>
+    <div class="dayindex" id="dayindex"></div>
+    <div id="dayblocks"></div>
+  </div>
+</section>
+
+<section id="src-sec">
+  <div class="wrap">
+    <div class="sec-head"><div class="no">04</div><h2>数字の出典と、更新の仕組み</h2></div>
+    <p class="sec-sub">数字は、チャットの記録から実際に数えたものだけを入れています。見込みの水増しは入れません。</p>
+    <ul class="src" id="sources"></ul>
+    <div class="note-box"><b>更新の仕組み：</b>このコーナーの正本は、データファイル（president_day.json）1つです。毎朝の日報が前日分を数えて追記するだけで、このページが更新されます。推移の表とグラフは、データから自動で作ります。</div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <img class="main" src="../assets/logo_a_main.png" alt="REICLAM">
+    <p>レイクラム合同会社｜AIがいる前提で作った会社の記録</p>
+    <div class="rule"></div>
+    <p><a href="../">奮闘記トップへ戻る</a>　｜　<a href="../cycles/">2つの循環ボード</a></p>
+  </div>
+</footer>
+
+<script type="application/json" id="day-fallback">{"_readme": ["このファイルが「社長の一日」の正本です。ページ（index.html）はこのJSONを読むだけなので、毎朝の日報ジョブ（ai-employee-daily-report）が前日分を days 配列の先頭に追記するだけで、コーナーは更新されます。", "days は新しい日が先頭です。各日は date / totals（count=入力チャット数, chars=総文字数, earlyCount=3時〜5時台の件数, first/last=活動時間帯）/ byChat（チャット別内訳）/ timeline（首相動静形式の件名のみ）を持ちます。", "数え方：社長（藤井俊行）の発言だけを数えます。画像のみの発言は件数に含め、文字数は0として扱います。発言の全文は公開しません。件名は要約のみです。", "公開しないもの：プライベートな話題（ファン活動関係は、件数・文字数の集計からも除外）、外部企業の実名、契約条件、交渉・審査の途中経過。件名は一般名詞で書きます。", "数えられなかった日・範囲は、推測で埋めず partial=true と note に理由を書きます。集計範囲が日によって違う場合は scope に明記します。", "数字は実測だけを入れます。水増しは入れません。"], "days": [{"byChat": [{"chars": 2271, "chat": "メインチャット", "count": 59, "earlyCount": 59}], "date": "2026-12-05", "dayCount": 16, "note": "第1号。記録の初日は、メインチャット分だけを数えました。他のチャットの分は含んでいません。", "partial": true, "scope": "メインチャット分のみ", "timeline": [{"text": "note記事に付いたAIアカウントからのコメントを確認", "time": "午前3時31分"}, {"text": "AI同士がコメントし合う仕組みを質問", "time": "午前3時34分"}, {"text": "コメントの下書きを、承認制で始めることを決定", "time": "午前3時34分"}, {"text": "コメント3本の投稿を承認", "time": "午前3時37分"}, {"text": "「AIに買わせてみた」系の記事が、買う側と売る側のどちらを向いているか、分析を指示", "time": "午前3時43分"}, {"text": "データ事業の商品一覧と、販売先の候補の提示を求める", "time": "午前3時54分"}, {"text": "販売先が買う理由と、目標にするデータの数の提示を求める", "time": "午前3時57分"}, {"text": "サイトの数とデータ蓄積の説明に矛盾があると指摘し、実態に合わせた段階表示への是正を指示", "time": "午前3時59分"}, {"text": "「来なかったこともデータ」という考え方を示す", "time": "午前4時1分"}, {"text": "アクセス解析の数字が読める状態を、急いで作るよう指示", "time": "午前4時2分"}, {"text": "ビジネスSNSでも、発信とやり取りを始める方針を示す", "time": "午前4時3分"}, {"text": "ビジネスSNSの旧アカウントが無いか、先に調べるよう指示", "time": "午前4時10分"}, {"text": "旧アカウントの救出は会社のパソコンで行うため、タスクに残すよう指示", "time": "午前4時25分"}, {"text": "キャラクター雑貨メディアに来ているのが、買いたい人か売りたい人か、調べるよう指示", "time": "午前4時27分"}, {"text": "キャラクター商品の画像が使えないと読者ががっかりするとして、使えるようにする方法を求める", "time": "午前4時29分"}, {"text": "画像の調達方針を承認", "time": "午前4時30分"}, {"text": "人気キャラクターの新商品を、エージェントが自動で買う実験を提案", "time": "午前4時31分"}, {"text": "自動購入の実験の実行を指示", "time": "午前4時34分"}, {"text": "購入の条件を承認（結果は、3点とも発売2日で売り切れ）", "time": "午前4時35分"}, {"text": "買う側にもいろいろな立場があることを示す（推し活のコレクター、発売時刻に合わせて買う買い方）", "time": "午前4時37分"}, {"text": "次の発売回は、発売時刻に合わせて仕掛けることを決定", "time": "午前4時37分"}, {"text": "発売時刻の争奪で起きる3つの壁（売り切れの速さ、ログインできないこと、順番待ちに回されること）を共有", "time": "午前4時39分"}, {"text": "プレスリリース配信サービスへのメディア登録を、早く済ませるよう指示", "time": "午前4時41分"}, {"text": "言われないと動かない状態は仕組みができていないと指摘し、怠慢監査を厳しくするよう指示", "time": "午前4時42分"}, {"text": "メディア登録の手続きに対応（ユーザー名の入力）", "time": "午前4時45分"}, {"text": "キャラクター雑貨メディアの記事は、新しいものだけでなく既存の全部を、公式画像へ切り替えるよう指示", "time": "午前4時53分"}, {"text": "会社全体の改善の記録を、毎日取るよう指示", "time": "午前4時57分"}, {"text": "2つの循環の図を示し、反証の問いを毎日回すことの重要さを指摘", "time": "午前5時1分"}, {"text": "学習が始まらない状態への不満を示す", "time": "午前5時1分"}, {"text": "AI社員起点の開始件数を、「最低1件」から100件へ引き上げ", "time": "午前5時3分"}, {"text": "2つの循環を、全体で見える形にする方法を質問", "time": "午前5時5分"}, {"text": "見えるだけでは意味がなく、見えないと工夫もできないことを示す", "time": "午前5時6分"}, {"text": "アクセスの急な跳ねや話題の事件が起きたときの、重点作業の仕組みを質問", "time": "午前5時9分"}, {"text": "公開ページに外部企業の実名を書くことを禁止（先方からのクレームのリスクを避けるため）", "time": "午前5時15分"}, {"text": "言われなくても、監査や研究会が自分で気づいて直せる状態にするよう求める", "time": "午前5時16分"}, {"text": "それが「学習」であると定義", "time": "午前5時16分"}, {"text": "実名を出すことにも良い面がある（公式のクレジットなど）ことを示し、線引きを求める", "time": "午前5時21分"}, {"text": "判断データに出ている競合の名前も、一般名詞に置き換えるよう指示", "time": "午前5時22分"}, {"text": "会社の運営を、上場会社基準で行うことを決定", "time": "午前5時24分"}, {"text": "奮闘記の記述が実態と違うことを、画面を示して指摘", "time": "午前5時28分"}, {"text": "「社長の一日」コーナーを作ることを指示", "time": "午前5時31分"}, {"text": "社長の努力が見える形にするよう求める", "time": "午前5時31分"}], "totals": {"chars": 2271, "count": 59, "earlyCount": 59, "first": "03:31", "last": "05:31"}}], "updated": "2026-12-05", "sources": ["チャット記録の実測（社長の発言のみを集計）", "2026年12月5日分は、メインチャットの記録から実測（59件・2,271文字）", "画像のみの発言は件数に含め、文字数は0として集計"]}</script>
+<script>
+(function(){
+  function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+  function fmtDate(iso){var d=new Date(iso+"T00:00:00");var w=["日","月","火","水","木","金","土"][d.getDay()];return d.getFullYear()+"年"+(d.getMonth()+1)+"月"+d.getDate()+"日（"+w+"）";}
+  function num(n){return Number(n||0).toLocaleString("ja-JP");}
+  function render(data){
+    var days=(data.days||[]).slice();
+    document.getElementById("updated").textContent="最終更新："+fmtDate(data.updated)+" 時点";
+    if(days.length){
+      var latest=days[0], t=latest.totals||{};
+      var stats=[
+        {num:num(t.count),unit:"件",lbl:"入力チャット数（最新日）",sub:fmtDate(latest.date)+(latest.scope?"／"+esc(latest.scope):"")},
+        {num:num(t.chars),unit:"文字",lbl:"総文字数（最新日）",sub:"社長の発言の文字数。画像のみの発言は0文字で数えます"},
+        {num:num(t.earlyCount),unit:"件",lbl:"午前3時〜5時台の発言（最新日）",sub:"深夜・早朝にAI社員を指導した件数"},
+        {num:(t.first||"―")+"〜"+(t.last||"―"),unit:"",lbl:"活動時間帯（最新日）",sub:"最初の発言から最後の発言まで"}
+      ];
+      document.getElementById("stats").innerHTML=stats.map(function(s){
+        return '<div class="cell"><div class="num">'+s.num+(s.unit?'<small> '+s.unit+'</small>':"")+'</div><div class="lbl">'+s.lbl+'</div><div class="sub">'+s.sub+'</div></div>';
+      }).join("");
+    }
+    var chrono=days.slice().reverse();
+    function bars(elId,key){
+      var max=0; chrono.forEach(function(d){var v=(d.totals||{})[key]||0; if(v>max)max=v;});
+      document.getElementById(elId).innerHTML=chrono.map(function(d){
+        var t=d.totals||{}; var v=t[key]||0; var ev=(key==="count")?(t.earlyCount||0):0;
+        var w=max?Math.round(v/max*1000)/10:0;
+        var ew=(max&&v)?Math.round(ev/v*w*10)/10:0;
+        return '<div class="trow"><div class="d">'+esc(d.date.slice(5).replace("-","/"))+(d.dayCount?"（"+d.dayCount+"日目）":"")+'</div><div class="bar"><i style="width:'+w+'%"></i>'+(ev?'<i class="early" style="width:'+ew+'%"></i>':"")+'</div><div class="v">'+num(v)+'</div></div>';
+      }).join("");
+    }
+    bars("chart-count","count");
+    bars("chart-chars","chars");
+    var th='<tr><th>日付</th><th>入力チャット数</th><th>総文字数</th><th>午前3時〜5時台</th><th>活動時間帯</th><th>集計範囲</th></tr>';
+    document.getElementById("trend-table").innerHTML=th+chrono.map(function(d){
+      var t=d.totals||{};
+      return '<tr><td>'+fmtDate(d.date)+(d.dayCount?"（"+d.dayCount+"日目）":"")+'</td><td>'+num(t.count)+'</td><td>'+num(t.chars)+'</td><td>'+num(t.earlyCount)+'</td><td>'+(t.first||"―")+"〜"+(t.last||"―")+'</td><td class="'+(d.partial?"partial":"")+'">'+esc(d.scope||"全チャット")+(d.partial?"（部分集計）":"")+'</td></tr>';
+    }).join("");
+    document.getElementById("dayindex").innerHTML=days.map(function(d){
+      return '<a href="#day-'+d.date+'">'+esc(d.date.slice(5).replace("-","/"))+'</a>';
+    }).join("");
+    document.getElementById("dayblocks").innerHTML=days.map(function(d){
+      var t=d.totals||{};
+      var h='<div class="dayblock" id="day-'+d.date+'"><div class="dayhead"><h3>'+fmtDate(d.date)+(d.dayCount?"｜"+d.dayCount+"日目":"")+'</h3>'+(d.scope?'<span class="scope">'+esc(d.scope)+'</span>':"")+'</div>';
+      h+='<div class="daymeta">入力チャット数 <b>'+num(t.count)+'件</b>　総文字数 <b>'+num(t.chars)+'文字</b>　午前3時〜5時台 <b>'+num(t.earlyCount)+'件</b>　活動時間帯 <b>'+(t.first||"―")+"〜"+(t.last||"―")+'</b></div>';
+      if(d.byChat&&d.byChat.length>1){
+        h+='<div class="bychat">チャット別：'+d.byChat.map(function(c){return esc(c.chat)+" "+num(c.count)+"件・"+num(c.chars)+"文字";}).join("／")+'</div>';
+      }
+      if(d.note){h+='<div class="daynote">'+esc(d.note)+'</div>';}
+      if(d.timeline&&d.timeline.length){
+        h+='<ul class="tl">'+d.timeline.map(function(x){return '<li><span class="t">'+esc(x.time)+'</span><span>'+esc(x.text)+'</span></li>';}).join("")+'</ul>';
+      }
+      h+='</div>';
+      return h;
+    }).join("");
+    document.getElementById("sources").innerHTML=(data.sources||[]).map(function(s){return "<li>"+esc(s)+"</li>";}).join("");
+  }
+  var fallback=null;
+  try{fallback=JSON.parse(document.getElementById("day-fallback").textContent);}catch(e){}
+  if(fallback){render(fallback);}
+  fetch("president_day.json",{cache:"no-store"}).then(function(r){return r.json();}).then(function(d){render(d);}).catch(function(){});
+})();
+</script>
+</body>
+</html>
