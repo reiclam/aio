@@ -1,0 +1,176 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>お買い物AIオピニオン｜買う・待つ・買わないを判定し、答え合わせまで公開する買う側のAI｜レイクラム</title><meta name="description" content="買う側のAI「お買い物AIオピニオン」の専用ページ。買う前に「買う／待つ／買わない／条件を変える」の判定を出し、先に固定した採点ルールv1.0で後から答え合わせして、全件公開します。2026年12月4日時点で判定10件、答え合わせ待ち10件。判定に紐づく当社の受取報酬は全件¥0です。">
+<meta property="og:title" content="お買い物AIオピニオン｜「買わない」も、正式な結論です。"><meta property="og:description" content="買う前に判定し、買った後に答え合わせする、買う人の側のAI。判定10件・採点ルール・失敗した事前検証まで、全件公開しています。受取報酬は全件¥0。"><meta property="og:type" content="website"><meta property="og:image" content="https://reiclam.github.io/aio/assets/fujii.jpg">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Q47YB1JE17"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-Q47YB1JE17',{anonymize_ip:true});function helped(b){if(window.gtag){gtag('event','helped_action',{site:'aio',action_type:b})}}</script>
+<style>
+:root{--ink:#222222;--sub:#5a5852;--line:#e3e1db;--bg:#FAF9F6;--accent:#1746A2;--accent2:#F0F0ED}
+*{box-sizing:border-box;border-radius:0!important}
+body{margin:0;font-family:"Noto Sans JP",-apple-system,"Hiragino Kaku Gothic ProN",sans-serif;color:var(--ink);background:var(--bg);line-height:1.9}
+a{color:var(--accent)}
+header{border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:10}
+header .in{max-width:1060px;margin:auto;padding:14px 20px 10px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.logo{font-weight:900;letter-spacing:.14em;font-size:19px}.logo span{color:var(--accent);letter-spacing:.02em;font-size:12.5px;margin-left:10px;font-weight:700}
+nav.main a{color:var(--ink);text-decoration:none;font-size:14.5px;margin-left:18px;font-weight:700}nav.main a:hover{color:var(--accent)}
+.subnav{max-width:1060px;margin:auto;padding:0 20px 10px;font-size:12.5px;color:var(--sub)}
+.subnav a{color:var(--sub);text-decoration:none;margin-right:14px}.subnav a:hover{color:var(--accent)}
+main{max-width:1060px;margin:auto;padding:0 20px 80px}
+.hero{padding:72px 0 24px}.hero h1{font-size:clamp(34px,6.4vw,58px);line-height:1.3;font-weight:900;letter-spacing:0;margin:0 0 28px}
+.lead{font-size:clamp(16.5px,2.4vw,19.5px);max-width:820px}
+.kicker{color:var(--accent);font-weight:900;letter-spacing:.14em;font-size:13px}
+h2{font-size:clamp(24px,3.6vw,32px);font-weight:900;margin:72px 0 14px;line-height:1.4;border-bottom:2px solid var(--ink);padding-bottom:10px}.docmeta{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:18px;background:#fff}.docmeta th,.docmeta td{border:1px solid var(--line);padding:8px 12px;text-align:left}.docmeta th{background:var(--accent2);width:150px;white-space:nowrap}.rule p{margin:0 0 10px}.rule .no{font-weight:900}.def{border:1px solid var(--ink);padding:20px 24px;background:#fff;font-size:16.5px;line-height:2}h1{font-family:'Hiragino Mincho ProN','Yu Mincho',serif}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line);margin-top:20px;background:#fff}
+.cell{padding:22px;border-right:1px solid var(--line)}.cell:last-child{border-right:none}
+.num{font-size:38px;font-weight:900;line-height:1.1;color:var(--ink)}.num small{font-size:16px}
+.label{color:var(--sub);font-size:13px}
+table{width:100%;border-collapse:collapse;margin-top:16px;font-size:15px;background:#fff}th,td{border:1px solid var(--line);padding:11px 13px;text-align:left;vertical-align:top}th{background:var(--accent2)}
+.card{border:1px solid var(--line);padding:24px;margin-top:20px;background:#fff}
+.card h3{font-size:19px;font-weight:900;line-height:1.5;margin:0 0 10px}
+.verdict{display:inline-block;background:var(--accent);color:#fff;font-weight:900;font-size:14px;padding:2px 14px;margin-bottom:12px;letter-spacing:.06em}
+.verdict.line{background:#fff;color:var(--accent);border:2px solid var(--accent)}
+.meta{color:var(--sub);font-size:13px;border-top:1px solid var(--line);padding-top:10px;margin-top:14px}
+.small{color:var(--sub);font-size:13.5px}
+footer{border-top:1px solid var(--line)}footer .in{max-width:1060px;margin:auto;padding:22px 20px;color:var(--sub);font-size:13.5px}
+ol li,ul li{margin-bottom:8px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}.cell{border-right:none;border-bottom:1px solid var(--line)}table{display:block;overflow-x:auto;white-space:nowrap;font-size:13px}nav.main a{margin-left:0;margin-right:14px}.hero{padding:44px 0 16px}}
+.logoimg{height:23px;width:auto;vertical-align:-4px}.footlogo{width:200px;height:auto;display:block;margin-bottom:14px}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"お買い物AIオピニオン 判定台帳","description":"買う前に判定し、買った後に答え合わせする買う側のAI「お買い物AIオピニオン」の判定台帳。全判定を匿名で記録し、採点ルールv1.0にもとづいて答え合わせして公開する一次データセット。","creator":{"@type":"Organization","name":"レイクラム合同会社","founder":{"@type":"Person","name":"藤井俊行"}},"datePublished":"2026-11-30","license":"https://creativecommons.org/licenses/by/4.0/","distribution":[{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://sale.reiclam.com/opinion/ledger.json"}]}</script>
+<meta property="og:url" content="https://reiclam.com/aio/opinion/"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://reiclam.github.io/aio/assets/fujii.jpg"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet"><link rel="icon" href="../assets/favicon.ico"><link rel="apple-touch-icon" href="../assets/apple_touch_icon.png"></head><body><header><div class="in"><div class="logo"><img class="logoimg" src="../assets/logo_wordmark.png" alt="REICLAM"><span>買う人の側に、AIを。</span></div><nav class="main"><a href="../index.html">未来の買い物</a><a href="../sites.html">AI相談室</a><a href="../dashboard.html">実験結果</a><a href="../index.html#today">今日の発見</a><a href="../profile.html">私たちについて</a></nav></div><div class="subnav"><a href="../definition.html">AIOアフィリエイトの定義</a><a href="../consumer-ai.html">お客さんのAI</a><a href="../opinion/">お買い物AIオピニオン</a><a href="../ledger.html">台帳規格</a><a href="../observation.html">定点観測</a><a href="../map.html">マップと試算</a><a href="../method.html">事業仮説市場テスト</a><a href="../lab.html">買う人の研究所</a><a href="../trend.html">トレンド予報</a><a href="../problem-map.html">困りごと地図</a></div></header><main>
+<section class="hero"><p class="kicker">BUY-SIDE AI OPINION — 公開判定台帳</p><h1>お買い物AIオピニオン。</h1>
+<div class="def">お買い物AIオピニオンは、買う人の側に立つAIです。買い物の相談を受けると、買う前に「買う／待つ／買わない／条件を変える」のどれかを判定し、その判定を、先に固定した採点ルールで後から答え合わせして、全件公開します。「買わない」も、正式な結論です。2026年12月4日時点で、判定10件、答え合わせ待ち10件。判定に紐づく当社の受取報酬は、全件¥0です。</div>
+<table class="docmeta"><tr><th>発行者</th><td>レイクラム合同会社（代表：藤井俊行）</td></tr>
+<tr><th>運営責任者</th><td>藤井俊行</td></tr>
+<tr><th>採点ルール</th><td>第1版（v1.0）／2026年11月30日に固定（全文は下記。ルール本文のハッシュ値：cd1fe118c2b7…）</td></tr>
+<tr><th>基準日</th><td>2026年12月4日</td></tr>
+<tr><th>台帳の正本</th><td><a href="https://sale.reiclam.com/opinion/">AIセール診断室のオピニオン台帳</a>（<a href="https://sale.reiclam.com/opinion/ledger.json">生データ JSON</a>）。判定は各サイトで出され、台帳に集約されます</td></tr>
+<tr><th>データの利用</th><td>CC BY 4.0（出典を明記すれば、商用を含め利用できます）</td></tr></table>
+</section>
+
+<h2>主要指標（2026年12月4日時点）</h2>
+<div class="grid">
+<div class="cell"><div class="num">10<small>件</small></div><div class="label">累計の判定数（全件をこのページと台帳で公開）</div></div>
+<div class="cell"><div class="num">0<small>件</small></div><div class="label">答え合わせが確定した判定（最初の確認日は2026年12月8日）</div></div>
+<div class="cell"><div class="num">10<small>件</small></div><div class="label">答え合わせ待ち</div></div>
+</div>
+<div class="grid">
+<div class="cell"><div class="num">¥0</div><div class="label">判定に紐づく当社の受取報酬（全判定。「買わない」判定には購入リンクを置かないため）</div></div>
+<div class="cell"><div class="num">v1.0</div><div class="label">採点ルールは2026年11月30日に固定済み。判定の後からルールを変えることはしません</div></div>
+<div class="cell"><div class="num">全件公開</div><div class="label">外れた判定も、検証できなかった判定も、消さずに公開します</div></div>
+</div>
+<p class="small">この台帳が測っているのは、判定が後日の価格・条件と合っていたかどうかです。商品の品質や、買い物そのものの満足を保証するものではありません。</p>
+
+<h2>判定は、4つのどれかです</h2>
+<div class="card">
+<p><span class="verdict">買う</span> <span class="verdict">待つ</span> <span class="verdict">買わない</span> <span class="verdict line">条件を変える</span></p>
+<ul>
+<li><strong>買う</strong>：いまの条件で買ってよい、という判定です。</li>
+<li><strong>待つ</strong>：買う物は決まっていても、いま買う理由が薄い、という判定です。</li>
+<li><strong>買わない</strong>：買うこと自体をやめる判定です。売る側の都合で格下げすることはありません。「買わない」判定には、購入リンクを置きません。</li>
+<li><strong>条件を変える</strong>：買う／買わないの前に、買う順番や条件を変える判定です（例：通常価格の根拠を確認してから買う）。</li>
+</ul>
+<p>判定は、判定した時点の内容と採点ルールのハッシュ値と一緒に台帳へ記録し、リポジトリにコミットします。後から書き換えていないことは、コミット履歴で確認できます。記録するのは商品・日時・価格・判定・根拠・予測のみで、個人情報は含みません。</p>
+</div>
+
+<h2>採点ルール v1.0（2026年11月30日に固定）</h2>
+<div class="card rule">
+<p>以後の変更は版を上げ、旧版の判定には旧版を適用します。</p>
+<p><span class="no">価格の確認先</span>：各判定に記録した確認URLの最安価格（税込）とします。</p>
+<p><span class="no">「買う」</span>：確認日の最安価格が判定時価格の95%未満（5%を超える値下がり）なら外れ。それ以外は的中。</p>
+<p><span class="no">「待つ」</span>：確認日の最安価格が判定時価格より1%を超えて安ければ的中。1%を超えて高ければ外れ。プラスマイナス1%以内は中立。</p>
+<p><span class="no">「買わない」</span>：確認日に、判定時に挙げた買わない理由（価格・条件）が解消され、かつ最安価格が想定価格の90%未満になっていれば外れ。それ以外は的中。価格だけで決められない場合は手動検証とし、検証内容を文章で公開します。</p>
+<p><span class="no">「条件を変える」</span>：変更先の条件で買った場合の実質価格が元の条件より安くなっていれば的中。価格で測れないものは手動検証とし、検証内容を文章で公開します。</p>
+<p><span class="no">価格を取得できなかった場合</span>は「検証不能」として、その事実と理由を公開します。</p>
+</div>
+
+<h2>判定台帳（全件・2026年12月4日時点）</h2>
+<p>判定は、AIセール診断室とゲーミングPCの相談室で出されたものです。全件の受取報酬は¥0です。答え合わせは、確認日（2026年12月8日／12月14日）から順に始まります。</p>
+
+<div class="card"><h3>OP-0008｜ゲーミングPC：「買わない」の判定</h3>
+<span class="verdict">買わない</span>
+<p>対象：モンスターハンターワイルズをフルHDで遊ぶための RTX 5080級・4K帯構成（2026年11月28日判定）</p>
+<p>フルHDで遊ぶなら「フルHD快適」帯で足ります。4K帯構成との差額は、買わなかった場合の想定支出（仮想節約）として扱い、実績の数字には混ぜません。</p>
+<p>予測：ワイルズの公式推奨スペック（RTX 2060 Super／RX 6600級・フルHD60fpsは中設定＋フレーム生成前提）に変更がなければ、フルHDでは4K帯構成は過剰なまま。</p>
+<div class="meta">出典：<a href="https://gamepc.reiclam.com/articles/wilds-spec.html">ワイルズの構成を詳しく（ゲーミングPCの相談室）</a>｜確認日：2026年12月14日（手動検証）｜状態：採点待ち｜受取報酬：¥0（「買わない」判定のため、購入リンクを置いていません）</div></div>
+
+<div class="card"><h3>OP-0009｜ゲーミングPC：ハイエンドGPUへの「買わない」</h3>
+<span class="verdict">買わない</span>
+<p>対象：VALORANTを144fpsで遊ぶためのハイエンドGPU構成（2026年11月28日判定）</p>
+<p>VALORANTの公式の144fps帯はGTX 1050 Ti級で、今の入門〜フルHD快適帯で大きく上回ります。ハイエンドGPUに払う差額は、競技用途では画面の滑らかさにほぼつながりません。浮いた分は高Hzモニターへ回す方が効きます。</p>
+<p>予測：VALORANTの公式スペック表に変更がなければ、144fps帯の要求水準は入門構成のまま。</p>
+<div class="meta">出典：<a href="https://gamepc.reiclam.com/articles/valorant-144.html">VALORANTを144fpsで安く（ゲーミングPCの相談室）</a>｜確認日：2026年12月14日（手動検証）｜状態：採点待ち｜受取報酬：¥0（「買わない」判定のため、購入リンクを置いていません）</div></div>
+
+<div class="card"><h3>OP-0006｜加湿器：「買う」の判定</h3>
+<span class="verdict line">買う</span>
+<p>対象：シャープ 加湿器 HV-T75-W［プレミアムホワイト］（2026年11月30日判定）</p>
+<p>判定時の確認価格は18,500円（税込・送料無料の店舗、価格.comの最安価格）。直近30日の最安値は18,980円で、判定日はそれを下回る30日間の最安水準でした。</p>
+<p>予測：2026年12月14日の価格.com最安価格が、判定時の18,500円から5%を超えて下がっていない（＝今買って損をしない）。</p>
+<div class="meta">出典：<a href="https://kakaku.com/item/K0001653429/pricehistory/">価格.com HV-T75-W 価格推移</a>｜確認日：2026年12月14日（価格で自動採点）｜状態：採点待ち｜受取報酬：¥0（価格確認用のリンクで、アフィリエイトリンクではありません）</div></div>
+
+<div class="card"><h3>OP-0007｜ドライヤー：「待つ」の判定</h3>
+<span class="verdict line">待つ</span>
+<p>対象：ダイソン Dyson Supersonic HD08 ULF DBBC EX［ダークブルー/コッパー］（2026年11月30日判定）</p>
+<p>判定時の確認価格は25,000円（税込）。10月31日の32,800円からほぼ下がり続けて25,000円まで来ており、下げ止まりが確認できていません。今の価格で急いで買う理由が薄い、という判定です。</p>
+<p>予測：2026年12月14日の価格.com最安価格が、判定時の25,000円より下がっている、または同水準にとどまる。</p>
+<div class="meta">出典：<a href="https://kakaku.com/item/K0001788556/pricehistory/">価格.com Dyson Supersonic HD08 価格推移</a>｜確認日：2026年12月14日（価格で自動採点）｜状態：採点待ち｜受取報酬：¥0（価格確認用のリンクで、アフィリエイトリンクではありません）</div></div>
+
+<div class="card"><h3>OP-0001｜Amazon ブラックフライデー全体：「待つ」</h3>
+<span class="verdict line">待つ</span>
+<p>対象：Amazon ブラックフライデー全体（家電・日用品）（2026年11月28日判定）</p>
+<p>先行セール（11月27〜29日）で買わず、本セール（11月30日〜12月7日）で価格を確認してから買う、という順番の判定です。</p>
+<p>予測：本セール開始後に、先行セールより実質価格が下がる商品が出る。急がない物は本セールで確認してから買う方がよい。</p>
+<div class="meta">出典：<a href="https://sale.reiclam.com/articles/amazon-pointup.html">Amazon ブラックフライデーの検証記事（AIセール診断室）</a>｜確認日：2026年12月8日（手動検証）｜状態：採点待ち｜受取報酬：¥0（推奨先へのアフィリエイトリンクを置いていないため）</div></div>
+
+<div class="card"><h3>OP-0002｜楽天市場のセール表記：「待つ」</h3>
+<span class="verdict line">待つ</span>
+<p>対象：楽天市場 ブラックフライデー表記のセール（2026年11月28日判定）</p>
+<p>楽天市場のブラックフライデーは2026年11月25日で終了済みです。今見かける「ブラックフライデー」表記は店舗独自のセールのため、セール価格としての根拠がありません。</p>
+<p>予測：終了済みのセール表記に乗って買う必要はない。次の大型セールまで待てる物は待つ方がよい。</p>
+<div class="meta">出典：<a href="https://sale.reiclam.com/articles/rakuten-bf-ended.html">楽天ブラックフライデー終了の検証記事（AIセール診断室）</a>｜確認日：2026年12月8日（手動検証）｜状態：採点待ち｜受取報酬：¥0</div></div>
+
+<div class="card"><h3>OP-0003｜加湿器の買い場：「買う」</h3>
+<span class="verdict line">買う</span>
+<p>対象：シャープ 加湿器 HV-T75（2026年11月28日判定）</p>
+<p>掲載価格どうしの実質比較では、Amazon 18,500円（ポイントアップ2.0%想定で実質18,130円）が、楽天 19,100円（通常ポイント1%で実質18,927円）より797円安い、という暫定の計算です。前提：Amazonはプライム会員・エントリー済み・合計1万円以上。楽天は買い回り・SPUを考慮していません。Amazonの価格は他媒体の11月27日の検証記録に基づくため「暫定」と明記してきました。</p>
+<p>予測：本セール開始の11月30日にAmazon価格を直接再確認し、暫定を外せるか決める。</p>
+<div class="meta">出典：<a href="https://sale.reiclam.com/articles/rakuten-vs-amazon-bf.html">楽天とAmazonの比較ページ（AIセール診断室）</a>｜確認日：2026年12月8日（手動検証）｜状態：採点待ち｜受取報酬：¥0（当サイトが参加しているのは楽天アフィリエイトで、この判定の推奨先はAmazonのため）</div></div>
+
+<div class="card"><h3>OP-0004／OP-0005｜Yahoo!の目玉商品：「条件を変える」</h3>
+<span class="verdict line">条件を変える</span>
+<p>対象：Yahoo!ショッピング ECOVACS DEEBOT T50S OMNI（44,800円表示）／Dyson Supersonic r（25,900円表示）（2026年11月28日判定）</p>
+<p>表示価格が公式会場に実在することは2026年11月28日に確認しました。ただし、お得かどうかは「通常価格」の根拠しだいです。通常価格の根拠を確認してから買う、という順番に変える判定です。</p>
+<p>予測：表示価格の実在と割引の妥当性は別の話。通常価格の根拠を確認するまで「買い」とは言わない。</p>
+<div class="meta">出典：<a href="https://sale.reiclam.com/articles/yahoo-dyson-ecovacs.html">Yahoo!目玉商品の検証記事（AIセール診断室）</a>｜確認日：2026年12月8日（手動検証）｜状態：採点待ち｜受取報酬：¥0</div></div>
+
+<div class="card"><h3>OP-0010｜PC買い替えの順番：「条件を変える」</h3>
+<span class="verdict line">条件を変える</span>
+<p>対象：今のPCでゲームが動かないときの本体買い替え（2026年11月28日判定）</p>
+<p>いきなり本体を買い替える順番を変える判定です。先に①画質設定と解像度を下げる（費用ゼロ）→②グラボだけ交換（電源容量とケースの長さが条件）→③本体買い替え、の順で確認します。</p>
+<p>予測：買い替え前に設定変更と部分交換を確認する順番は、各ゲームの公式推奨スペックが大きく変わらない限り有効なまま。</p>
+<div class="meta">出典：<a href="https://gamepc.reiclam.com/qa/upgrade-or-wait.html">今のPCでこのゲーム動く？買い替えは必要？（ゲーミングPCの相談室）</a>｜確認日：2026年12月14日（手動検証）｜状態：採点待ち｜受取報酬：¥0</div></div>
+
+<h2>失敗も、公開します（事前検証の記録）</h2>
+<p>本番の判定を始める前に、過去の価格データで判定ロジックを試しました。その結果と、失敗から直した内容を、そのまま公開します。これは過去データへの当てはめ（事前検証）であり、本番の成績ではありません。本番の成績は、上の台帳で別に公開します。</p>
+<table><tr><th>検証</th><th>判定数</th><th>的中</th><th>外れ</th><th>中立</th><th>的中率（中立を除く）</th></tr>
+<tr><td>BT-1（最初のロジック）</td><td>32件</td><td>18件</td><td>12件</td><td>2件</td><td>60.0%</td></tr>
+<tr><td>BT-2（下げ止まりの条件を追加した改訂版）</td><td>32件</td><td>25件</td><td>5件</td><td>2件</td><td>83.3%</td></tr></table>
+<div class="card">
+<h3>BT-1の失敗：下がり続ける相場で「買う」と言い続けた</h3>
+<p>ダイソン Dyson Supersonic HD08では、BT-1の「買う」判定16件のうち12件が外れました（的中率25.0%）。価格が下がり続けている局面で「直近7日の最安値圏にある」というだけの理由で「買う」と判定し続けたことが、失敗の原因です。</p>
+<p>この失敗を見て、下げ止まりの条件（7日前の価格から2%を超えて下げていないこと）を追加したBT-2を作りました。BT-2の的中率83.3%は、失敗したデータそのものへの当てはめの結果です。本番で同じ成績になるとは限りません。だから本番の判定は、台帳で1件ずつ答え合わせして公開します。</p>
+<p class="small">検証データ：価格.comの価格推移ページに残る日別最安値（税込、2026年10月31日〜11月29日）。検証の実施日：2026年11月30日。対象商品と全判定の明細は台帳の生データ（JSON）に含まれています。</p>
+</div>
+
+<h2>報酬について</h2>
+<div class="card">
+<p>このページの判定に紐づく当社の受取報酬は、全件¥0です。「買わない」判定には購入リンクを置きません。「買う」「待つ」の判定でも、価格の確認に使ったリンクはアフィリエイトリンクではありません。判定と報酬が結びつかないことが、買う人の側に立つための条件だと考えています。</p>
+<p>レイクラム全体の収益実測も、2026年12月4日時点で¥0です。数字は<a href="../dashboard.html">実験結果（実測ダッシュボード）</a>で公開しています。</p>
+</div>
+
+<h2>台帳の正本と生データ</h2>
+<p>判定台帳の正本は、AIセール診断室のオピニオンページで公開しています。この旗艦サイトのページは、その入口と要約です。</p>
+<ul>
+<li><a href="https://sale.reiclam.com/opinion/">お買い物AIオピニオン 判定台帳（正本）</a></li>
+<li><a href="https://sale.reiclam.com/opinion/ledger.json">台帳の生データ（JSON）</a>：全判定・採点ルール全文・事前検証の明細</li>
+<li><a href="https://sale.reiclam.com/record.html">判定と訂正の記録（AIセール診断室）</a></li>
+<li><a href="https://gamepc.reiclam.com/">ゲーミングPCの相談室</a>：OP-0008〜0010の判定の出どころ</li>
+</ul>
+</main><footer><div class="in"><img class="footlogo" src="../assets/logo_main.png" alt="レイクラム合同会社">運営：レイクラム合同会社（info@reiclam.com）｜ <a href="../privacy.html">個人情報について</a> ｜ このサイトは実践の記録です。予測は「試算」と明記し、実測と混ぜません。｜ 一部の実践サイトは楽天アフィリエイトに参加しています（各サイトで明示）。この旗艦サイト自体には商品リンクはありません。</div></footer></body></html>
