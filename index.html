@@ -1,112 +1,138 @@
 <!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>REICLAM — REINVENTING SHOPPING｜買う人の側に、AIを。</title><meta name="description" content="買う人の側に、AIを。レイクラムは、AIで買い物がどこまで便利になるのかを、1,000のAI相談室で実験し、結果を数字で公開している会社です。">
+<title>REICLAM — 買う人のための、週刊誌。｜買う人の側に、AIを。</title><meta name="description" content="買う人の側に、AIを。レイクラムは、AIで買い物がどこまで便利になるのかを、1,018のAI相談室で実験し、結果を数字で公開している会社です。">
 <meta property="og:title" content="AIで、買い物はどこまで便利になるのか。｜REICLAM"><meta property="og:description" content="買う人の側に、AIを。未来の買い物の答えを、一つずつ作っています。実験の結果は、数字で全部公開します。"><meta property="og:type" content="website"><meta property="og:image" content="https://reiclam.github.io/aio/assets/fujii.jpg">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q47YB1JE17"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-Q47YB1JE17',{anonymize_ip:true});function helped(b){if(window.gtag){gtag('event','helped_action',{site:'aio',action_type:b})}}</script>
 <style>
-:root{--ink:#111;--sub:#55534e;--line:#e7e5e0;--bg:#fff;--accent:#1746A2;--accent2:#eef3fb;--blue:#2E6BFF;--dark:#000;--dsub:#a1a1a6;--lline:#26262b}
-*{box-sizing:border-box;border-radius:0!important}
-body{margin:0;font-family:"Noto Sans JP",-apple-system,"Hiragino Kaku Gothic ProN",sans-serif;color:var(--ink);background:var(--bg);line-height:1.9}
-a{color:var(--accent)}
-header{position:absolute;top:0;left:0;right:0;z-index:20;background:transparent;border-bottom:1px solid rgba(255,255,255,.14)}
-header .in{max-width:1200px;margin:auto;padding:16px 24px 12px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
-.logo{font-weight:900;letter-spacing:.16em;font-size:19px;color:#fff}.logo span{color:var(--blue);letter-spacing:.02em;font-size:12.5px;margin-left:10px;font-weight:700}
-nav.main a{color:#fff;text-decoration:none;font-size:14.5px;margin-left:18px;font-weight:700}nav.main a:hover{color:var(--blue)}
-.subnav{max-width:1200px;margin:auto;padding:0 24px 12px;font-size:12.5px}
-.subnav a{color:var(--dsub);text-decoration:none;margin-right:14px}.subnav a:hover{color:#fff}
-main{max-width:none;margin:0;padding:0}
-.wrap{max-width:1200px;margin:auto;padding:0 24px}
-.hero{background:#000;color:#fff;min-height:100vh;display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden;padding:150px 0 0}
-.hero .kv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%;opacity:.92}
-.hero .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.88) 0%,rgba(0,0,0,.55) 46%,rgba(0,0,0,.05) 75%)}
-.hero .inner{position:relative;max-width:1200px;margin:auto;width:100%;padding:0 24px 64px}
-.hero .kick{color:var(--blue);font-weight:900;letter-spacing:.34em;font-size:13px;margin:0 0 22px}
-.hero h1{font-size:clamp(46px,8.6vw,104px);line-height:1.16;font-weight:900;margin:0 0 26px;letter-spacing:.01em}
-.hero .mission{font-size:clamp(21px,3.4vw,30px);font-weight:900;color:#fff;margin:0 0 8px}
-.hero .mission b{color:var(--blue)}
-.hero .lines{color:#d6d6da;font-size:clamp(15px,2vw,18px);line-height:2.05;margin:14px 0 30px}
-.btnw{display:inline-block;background:#fff;color:#000;padding:16px 32px;font-weight:900;text-decoration:none;margin:0 10px 10px 0;font-size:15.5px}
-.btno{display:inline-block;background:transparent;color:#fff;border:2px solid #fff;padding:14px 30px;font-weight:900;text-decoration:none;font-size:15.5px}
-.hero .en{color:var(--dsub);font-size:12.5px;letter-spacing:.18em;margin-top:34px}
-section{padding:110px 0}
-.sec-kick{color:var(--blue);font-weight:900;letter-spacing:.3em;font-size:12.5px;margin:0 0 16px}
-h2{font-size:clamp(30px,5vw,52px);font-weight:900;line-height:1.3;margin:0 0 18px}
-.lead{font-size:clamp(16.5px,2.3vw,20px);max-width:840px;color:#33322f}
-.ba{display:grid;grid-template-columns:1fr auto 1fr;gap:22px;align-items:stretch;margin-top:44px}
-.ui{border:1px solid #d8d6d0;background:#fff;padding:0;box-shadow:0 24px 60px rgba(0,0,0,.08)}
+:root{--navy:#0B2A5B;--gold:#B08D36;--ink:#2b2b28;--sub:#6d6a63;--line:#ddd8cc;--paper:#FAF6EF;--accent:#0B2A5B}
+*{box-sizing:border-box;border-radius:0!important;margin:0}
+body{font-family:"Noto Sans JP",-apple-system,"Hiragino Kaku Gothic ProN",sans-serif;color:var(--ink);background:var(--paper);line-height:1.9}
+a{color:var(--navy)}
+.serif{font-family:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif}
+.mast{border-bottom:3px double var(--ink);text-align:center;padding:26px 24px 18px}
+.mast .date{font-size:12px;letter-spacing:.14em;color:var(--sub);display:flex;justify-content:space-between;max-width:1180px;margin:0 auto 10px}
+.mast img{height:44px;width:auto}
+.mast .tag{font-family:"Noto Serif JP",serif;font-size:15px;margin-top:8px;color:var(--navy)}
+nav.toc{border-bottom:1px solid var(--line);text-align:center;padding:10px 16px;font-size:13.5px;background:var(--paper)}
+nav.toc a{color:var(--ink);text-decoration:none;font-weight:700;margin:0 14px}
+nav.toc a.gold{color:var(--gold)}
+.wrap{max-width:1180px;margin:auto;padding:0 24px}
+.cover{display:grid;grid-template-columns:.92fr 1.08fr;margin-top:34px;border:1px solid var(--ink);background:#fff}
+.cover .ph{position:relative}
+.cover .ph img{width:100%;height:100%;min-height:480px;object-fit:cover;object-position:top;display:block}
+.cover .badge{position:absolute;top:18px;left:18px;background:var(--gold);color:#fff;font-weight:900;font-size:13px;padding:8px 14px;letter-spacing:.08em}
+.cover .tx{padding:44px 42px}
+.cover .no{color:var(--gold);font-weight:900;letter-spacing:.26em;font-size:12px}
+.cover h1{font-family:"Noto Serif JP",serif;font-weight:900;font-size:clamp(32px,4.2vw,52px);line-height:1.4;color:var(--navy);margin:16px 0 20px}
+.cover .lines{font-family:"Noto Serif JP",serif;font-size:17px;line-height:2.1;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:18px 0;margin-bottom:26px}
+.cover .lines b{color:var(--gold)}
+.btn{display:inline-block;background:var(--navy);color:#fff;padding:15px 30px;font-weight:900;text-decoration:none;font-size:15px;margin:0 10px 10px 0}
+.btn2{display:inline-block;color:var(--navy);font-weight:900;text-decoration:none;font-size:15px;border-bottom:2px solid var(--gold);padding-bottom:2px}
+.bigband{text-align:center;padding:56px 0 8px}
+.bigband .kick{color:var(--gold);font-weight:900;letter-spacing:.3em;font-size:12.5px}
+.bigband .bignum{font-family:"Noto Serif JP",serif;font-weight:900;font-size:clamp(84px,14vw,168px);line-height:1.05;color:var(--navy)}
+.bigband .lab2{font-size:14.5px;color:var(--sub);max-width:640px;margin:10px auto 0}
+section{padding:64px 0}
+section.tight{padding:40px 0}
+h2{font-family:"Noto Serif JP",serif;font-weight:900;font-size:clamp(26px,3.4vw,36px);color:var(--navy);margin-bottom:8px;line-height:1.4}
+h2 .en{font-size:12px;color:var(--gold);letter-spacing:.26em;display:block;font-family:"Noto Sans JP",sans-serif;margin-bottom:10px;font-weight:900}
+.lead{color:var(--sub);max-width:780px;margin-bottom:36px;font-size:16.5px}
+.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.f{border-top:3px solid var(--navy);background:#fff;border-left:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:24px 22px}
+.f .fig{background:var(--navy);color:#fff;font-family:"Noto Serif JP",serif;font-weight:900;font-size:21px;line-height:1.5;padding:26px 20px;min-height:118px;display:flex;align-items:center}
+.f .fig span{color:var(--gold)}
+.f .no2{color:var(--gold);font-weight:900;font-size:12px;letter-spacing:.2em;margin-top:18px}
+.f h3{font-family:"Noto Serif JP",serif;font-size:20px;font-weight:900;color:var(--navy);margin:6px 0}
+.f p{font-size:14px;color:var(--sub)}
+.f a{font-weight:900;color:var(--navy);text-decoration:none}
+.ba{display:grid;grid-template-columns:1fr auto 1fr;gap:22px;align-items:stretch;margin-top:8px}
+.ui{border:1px solid var(--ink);background:#fff}
 .ui .bar{display:flex;gap:6px;align-items:center;border-bottom:1px solid var(--line);padding:10px 14px}
 .ui .bar i{width:9px;height:9px;background:#d8d6d0;display:block}
 .ui .bar .addr{margin-left:8px;font-size:11.5px;color:var(--sub);letter-spacing:.04em}
 .ui .bd{padding:22px}
 .ui .tag{font-size:11.5px;font-weight:900;letter-spacing:.22em;color:var(--sub)}
-.ui.after .tag{color:var(--blue)}
+.ui.after .tag{color:var(--gold)}
 .ui .q{font-weight:900;font-size:19px;line-height:1.55;margin:8px 0 14px}
 .ui .row{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding:9px 0;font-size:14px;color:#44423d}
-.ui .verdict{border:2px solid var(--blue);padding:16px;margin-top:14px}
-.ui .verdict .v{font-size:24px;font-weight:900;color:var(--blue)}
+.ui .verdict{border:2px solid var(--navy);padding:16px;margin-top:14px}
+.ui .verdict .v{font-size:24px;font-weight:900;color:var(--navy);font-family:"Noto Serif JP",serif}
 .ui .muted{color:var(--sub);font-size:13.5px}
-.arrow{align-self:center;font-size:34px;font-weight:900;color:var(--blue)}
-.feat{display:grid;grid-template-columns:1.05fr 1fr;gap:44px;align-items:center;margin-top:76px}
-.feat:first-of-type{margin-top:48px}
-.feat img{width:100%;height:auto;display:block;border:1px solid var(--line)}
-.feat .fk{color:var(--blue);font-weight:900;letter-spacing:.26em;font-size:12px}
-.feat h3{font-size:clamp(24px,3.6vw,38px);font-weight:900;line-height:1.35;margin:10px 0 12px}
-.feat p{color:#3c3a36;font-size:16.5px}
-.feat a{font-weight:900}
-.mini{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:56px}
-.mini .m{border:1px solid var(--line);background:#fff}
-.mini .m img{width:100%;height:150px;object-fit:cover;object-position:top;display:block}
-.mini .m .tx{padding:18px}
-.mini .m .q{font-weight:900;font-size:16.5px;line-height:1.55;margin:0 0 8px}
-.dark{background:#000;color:#fff}
-.dark .lead{color:#d6d6da}
-.dgrid{display:grid;grid-template-columns:repeat(2,1fr);border-top:1px solid var(--lline);border-left:1px solid var(--lline);margin-top:48px}
-.dcell{border-right:1px solid var(--lline);border-bottom:1px solid var(--lline);padding:34px 30px}
-.dnum{font-size:clamp(64px,9vw,96px);font-weight:900;line-height:1;color:#fff}
-.dnum small{font-size:26px;color:var(--blue);font-weight:900}
-.dlab{color:var(--dsub);font-size:14px;margin-top:12px;line-height:1.7}
-.dark .small{color:var(--dsub)}
+.arrow{align-self:center;font-size:34px;font-weight:900;color:var(--gold)}
+.numbers{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--ink);background:#fff}
+.ncell{padding:28px 24px;border-right:1px solid var(--line)}
+.ncell:last-child{border-right:none}
+.num{font-family:"Noto Serif JP",serif;font-weight:900;font-size:clamp(38px,4.4vw,54px);color:var(--navy);line-height:1.1}
+.num small{font-size:20px;color:var(--gold)}
+.lab{font-size:13px;color:var(--sub);margin-top:8px;line-height:1.7}
 .small{color:var(--sub);font-size:13.5px}
-.gray{background:#F5F5F4}
-.cycle{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line);margin-top:36px;background:#fff}
+ul.prin li{margin-bottom:10px;font-size:16.5px}
+.cycle{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line);margin-top:8px;background:#fff}
 .step{padding:22px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
-.step .n{color:var(--blue);font-weight:900;font-size:12.5px;letter-spacing:.14em}
+.step .n{color:var(--gold);font-weight:900;font-size:12.5px;letter-spacing:.14em}
 .step .t{font-weight:900;font-size:18px;margin:4px 0 6px}
 .step .d{color:var(--sub);font-size:13.5px}
-.disc{border-left:3px solid var(--blue);padding:4px 0 4px 18px;margin-top:28px}
-.disc .d{color:var(--blue);font-weight:900;font-size:13px;letter-spacing:.06em}
+.disc{border-left:3px solid var(--gold);padding:4px 0 4px 18px;margin-top:28px}
+.disc .d{color:var(--gold);font-weight:900;font-size:13px;letter-spacing:.06em}
 .disc .t{font-weight:900;font-size:19px;margin:2px 0 4px}
-.iv{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;margin-top:44px;align-items:start}
-.iv img{width:100%;height:auto;display:block}
+.disc p{color:#3c3a36}
+.iv{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;margin-top:8px;align-items:start}
+.iv img{width:100%;height:auto;display:block;border:1px solid var(--ink)}
 .iv .q{font-weight:900;font-size:19px;margin:26px 0 6px}
 .iv .q:first-child{margin-top:0}
 .iv .a{color:#3c3a36;font-size:16.5px}
-ul.prin li{margin-bottom:10px;font-size:16.5px}
-footer{background:#000;color:var(--dsub);border-top:1px solid var(--lline)}
-footer .in{max-width:1200px;margin:auto;padding:34px 24px;font-size:13.5px}
-footer .fl{color:#fff;font-weight:900;letter-spacing:.16em;font-size:17px;margin-bottom:8px}
-.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
-.reveal.on{opacity:1;transform:none}
-@media(max-width:820px){.hero .inner{padding-top:190px}.hero .shade{background:linear-gradient(180deg,rgba(0,0,0,.72) 0%,rgba(0,0,0,.45) 55%,rgba(0,0,0,.65) 100%)}.ba{grid-template-columns:1fr}.arrow{transform:rotate(90deg);justify-self:center}.feat{grid-template-columns:1fr}.mini{grid-template-columns:1fr}.dgrid{grid-template-columns:1fr}.cycle{grid-template-columns:1fr}.iv{grid-template-columns:1fr}section{padding:72px 0}.hero{min-height:92vh}}
-.logoimg{height:23px;width:auto;vertical-align:-4px}.footlogo{width:200px;height:auto;display:block;margin-bottom:14px}</style>
+footer{border-top:3px double var(--ink);padding:30px 0 36px;font-size:13px;color:var(--sub);margin-top:20px}
+footer .flinks{margin-bottom:14px;line-height:2.1}
+footer .flinks a{color:var(--ink);text-decoration:none;font-weight:700;margin-right:16px}
+@media(max-width:820px){
+ nav.toc{overflow-x:auto;white-space:nowrap;text-align:left}
+ .mast .date{flex-direction:column;gap:2px}
+ .cover{display:flex;flex-direction:column;margin-top:22px}
+ .cover .tx{order:1;padding:28px 22px}
+ .cover .ph{order:2}
+ .cover .ph img{min-height:0;height:230px}
+ .feat{grid-template-columns:1fr}
+ .ba{grid-template-columns:1fr}
+ .arrow{transform:rotate(90deg);justify-self:center}
+ .numbers{grid-template-columns:1fr 1fr}
+ .ncell{border-bottom:1px solid var(--line)}
+ .cycle{grid-template-columns:1fr}
+ .iv{grid-template-columns:1fr}
+ section{padding:48px 0}
+}
+</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"藤井式 AIOアフィリエイト","url":"https://aio.reiclam.com/","publisher":{"@type":"Organization","name":"レイクラム合同会社","email":"info@reiclam.com"},"author":{"@type":"Person","name":"藤井俊行"}}</script>
-<meta property="og:url" content="https://reiclam.github.io/aio/"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://reiclam.github.io/aio/assets/fujii.jpg"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet"><link rel="icon" href="assets/favicon.ico"><link rel="apple-touch-icon" href="assets/apple_touch_icon.png"></head><body><header><div class="in"><div class="logo"><img class="logoimg" src="assets/logo_wordmark_reversed.png" alt="REICLAM"><span>買う人の側に、AIを。</span></div><nav class="main"><a href="index.html">未来の買い物</a><a href="sites.html">AI相談室</a><a href="dashboard.html">実験結果</a><a href="index.html#today">今日の発見</a><a href="profile.html">私たちについて</a></nav></div><div class="subnav"><a href="definition.html">AIOアフィリエイトの定義</a><a href="consumer-ai.html">お客さんのAI</a><a href="ledger.html">台帳規格</a><a href="observation.html">定点観測</a><a href="map.html">マップと試算</a><a href="method.html">事業仮説市場テスト</a><a href="lab.html">買う人の研究所</a><a href="trend.html">トレンド予報</a><a href="problem-map.html">困りごと地図</a></div></header><main>
-<section class="hero">
-<img class="kv" src="assets/kv.jpg" alt="REICLAM キービジュアル：エレクトリックブルーの弧と黒い立方体の3D造形">
-<div class="shade"></div>
-<div class="inner">
-<p class="kick">REINVENTING SHOPPING</p>
+<meta property="og:url" content="https://reiclam.github.io/aio/"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://reiclam.github.io/aio/assets/fujii.jpg"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&family=Noto+Serif+JP:wght@700;900&display=swap" rel="stylesheet"><link rel="icon" href="assets/favicon.ico"><link rel="apple-touch-icon" href="assets/apple_touch_icon.png"></head><body>
+<div class="mast"><div class="date"><span>2026年12月5日（土）</span><span>買う人のための、実験の記録</span><span>南青山・東京</span></div><img src="assets/logo_wordmark.png" alt="REICLAM"><div class="tag">買う人の側に、AIを。</div></div>
+<nav class="toc"><a href="index.html">未来の買い物</a><a href="sites.html">AI相談室</a><a href="dashboard.html">実験結果</a><a href="index.html#today">今日の発見</a><a href="profile.html" class="gold">発行人について</a></nav>
+<main class="wrap">
+<div class="cover">
+<div class="ph"><img src="assets/fujii.jpg" alt="藤井俊行"><div class="badge">今号の特集</div></div>
+<div class="tx">
+<p class="no">FEATURE — 未来の買い物</p>
 <h1>AIで、買い物は<br>どこまで便利に<br>なるのか。</h1>
-<p class="mission">買う人の側に、<b>AIを。</b></p>
-<p class="lines">探す時間を、短く。選ぶ理由を、わかりやすく。<br>買ってからの後悔を、少なく。そして、買わないという選択も。</p>
-<p><a class="btnw" href="#products">未来の買い物を体験する</a><a class="btno" href="#lab">実験の結果を見る</a></p>
-<p class="en">REICLAM — R&amp;D FOR THE FUTURE OF SHOPPING. MINAMI-AOYAMA, TOKYO.</p>
+<div class="lines">探す時間を、短く。<br>選ぶ理由を、わかりやすく。<br>買ってからの後悔を、少なく。<br>そして、<b>買わない</b>という選択も。</div>
+<p><a class="btn" href="sites.html">相談室で試す</a><a class="btn2" href="dashboard.html">実験結果を読む →</a></p>
+</div>
+</div>
+
+<div class="bigband">
+<p class="kick">AI CONSULTATION ROOMS</p>
+<div class="bignum">1,018</div>
+<p class="lab2">公開中のAI相談室の数。困りごと1つに、相談室1つ。品質ゲートと全数監査に合格したものだけを数えます。</p>
+</div>
+
+<section class="tight">
+<h2><span class="en">CONTENTS</span>今号の読みどころ</h2>
+<p class="lead">目次のように、選べます。相談するか、証拠を見るか、人を知るか。</p>
+<div class="feat">
+<div class="f"><div class="fig">うちの自転車に、<span>付く？</span></div><p class="no2">特集 01</p><h3>買ってから「付かなかった」が、いちばん困る</h3><p>チャイルドシートは、車種・年式・スタンド・キャリヤ幅から、付く・付かないを判定します。確認できないものは「確認できません」と言います。推測で「付きます」とは言いません。</p><p><a href="https://reiclam.github.io/konose/">AI子乗せ自転車相談室を使う →</a></p></div>
+<div class="f"><div class="fig">保険、<span>払いすぎてない？</span></div><p class="no2">特集 02</p><h3>答えは、生涯でいくら払うか</h3><p>月額では分かりません。生涯でいくら払うかと、公的保障を引いた不足分で判定します。名前・電話番号・メールアドレスは、いりません。個人情報ゼロで、計算と判定が完結します。</p><p><a href="https://reiclam.github.io/hoken/">保険の見直し相談室を使う →</a></p></div>
+<div class="f"><div class="fig">64歳からの<span>研究開発</span></div><p class="no2">発行人</p><h3>売る側に44年いた人間が、買う人の側に立つ</h3><p>上場企業の副社長まで務めた人間が、買う人の側に立って実験をしています。その記録が、この週刊誌のようなサイトです。</p><p><a href="profile.html">プロフィールへ →</a></p></div>
 </div>
 </section>
 
-<section>
-<div class="wrap reveal">
-<p class="sec-kick">BEFORE / AFTER</p>
-<h2>買い物は、こう変わる。</h2>
+<section class="tight">
+<h2><span class="en">BEFORE / AFTER</span>買い物は、こう変わる。</h2>
 <p class="lead">違いは、毎日の買い物の具体的な場面にあります。探す買い物から、相談する買い物へ。画面そのものが変わります。</p>
 <div class="ba">
 <div class="ui">
@@ -134,80 +160,35 @@ footer .fl{color:#fff;font-weight:900;letter-spacing:.16em;font-size:17px;margin
 </div>
 </div>
 </div>
-</div>
 </section>
 
-<section class="gray" id="products">
-<div class="wrap reveal">
-<p class="sec-kick">PRODUCTS — AI CONSULTATION ROOMS</p>
-<h2>未来の買い物を、体験する。</h2>
-<p class="lead">公開中のAI相談室を、製品のように紹介します。どれも、今日から使える実物です。看板は、計算と判定。実際に使える機能が主役です。</p>
-
-<div class="feat">
-<img src="assets/rooms/konose.png" alt="AI子乗せ自転車相談室の画面">
-<div><p class="fk">FIT CHECK</p><h3>うちの自転車に、付く？</h3>
-<p>チャイルドシートは、買ってから「付かなかった」がいちばん困ります。車種・年式・スタンド・キャリヤ幅から、付く・付かないを判定します。確認できないものは「確認できません」と言います。推測で「付きます」とは言いません。</p>
-<p><a href="https://reiclam.github.io/konose/">AI子乗せ自転車相談室を使う →</a></p></div>
+<section class="tight" id="lab">
+<h2><span class="en">THE LAB — LIVE NUMBERS</span>今日の実験結果。</h2>
+<p class="lead">数字は、すべて実測です。良い数字も、小さい数字も、未確認も、同じ大きさで出します。</p>
+<div class="numbers">
+<div class="ncell"><div class="num">27<small> 人</small></div><div class="lab">買い物の意思決定を助けた人数（最上位の指標）。相談・判定・計算の完了数で数える代理指標です（2026年11月30日時点）</div></div>
+<div class="ncell"><div class="num">166</div><div class="lab">訪問セッション（2026年11月28日〜12月4日の7日間、全12プロパティの合計。GA4実測）</div></div>
+<div class="ncell"><div class="num">93</div><div class="lab">2026年12月4日、1日の訪問セッション（全12プロパティの合計。GA4実測）</div></div>
+<div class="ncell"><div class="num" style="font-size:clamp(30px,3.6vw,44px);padding-top:8px">未確認</div><div class="lab">確定アフィリエイト報酬。GA4で計測できた収益は全プロパティ¥0で、各ASPの発生・確定はまだ確認できていません</div></div>
 </div>
-
-<div class="feat">
-<div><p class="fk">TOTAL COST</p><h3>そのマットレス、あなたの体に合いますか？</h3>
-<p>体重と寝姿勢から、合う硬さ・厚み・素材を判定します。処分費まで入れた本当の総額と、合わなかったときの返し方まで、買う前に全部出します。買い替えなくていい場合は、正直にそう言います。</p>
-<p><a href="https://nemuri.reiclam.com/">眠りの買い替え室を使う →</a></p></div>
-<img src="assets/rooms/nemuri.png" alt="眠りの買い替え室の画面">
-</div>
-
-<div class="feat">
-<img src="assets/rooms/hoken.png" alt="保険の見直し相談室の画面">
-<div><p class="fk">NO PERSONAL DATA</p><h3>保険、払いすぎてない？</h3>
-<p>答えは、月額では分かりません。生涯でいくら払うかと、公的保障を引いた不足分で分かります。名前・電話番号・メールアドレスは、いりません。個人情報ゼロで、計算と判定が完結します。</p>
-<p><a href="https://reiclam.github.io/hoken/">保険の見直し相談室を使う →</a></p></div>
-</div>
-
-<div class="mini">
-<div class="m"><img src="assets/rooms/kuruma.png" alt="AIクルマ冬じたく室の画面"><div class="tx"><p class="q">年に数回しか雪が降らない。スタッドレスタイヤは本当に必要？</p><p class="small">地域と運転の仕方から必要かどうかを判定。「買わなくていい」も結論です。</p><a href="https://reiclam.github.io/kuruma-fuyu/">AIクルマ冬じたく室 →</a></div></div>
-<div class="m"><img src="assets/rooms/jikka.png" alt="AI実家片付け相談室の画面"><div class="tx"><p class="q">実家の片付け。何から始めればいい？</p><p class="small">帰省の日数から逆算して、片付けの順番と費用の計画を作ります。</p><a href="https://jikka-katazuke.reiclam.com/">AI実家片付け相談室 →</a></div></div>
-<div class="m"><img src="assets/rooms/sale.png" alt="AIセール診断室の画面"><div class="tx"><p class="q">セールになっているけれど、本当に安い？</p><p class="small">値引き・ポイント・送料を引いた「実際に払う金額」で判定します。</p><a href="https://reiclam.github.io/sale/">AIセール診断室 →</a></div></div>
-</div>
-<p style="margin-top:30px"><a href="sites.html">全相談室の一覧を見る</a>（公開中の相談室は1,007サイト。2026年11月30日時点）</p>
-</div>
+<p class="small" style="margin-top:22px">AIの回答に引用・推薦された実践サイトは、定点観測で19サイト中1サイト。相談・問い合わせは0件（GA4で確認できた分。メール等は未確認）。出典はAI社員日報とGA4実測。詳しい数字は<a href="dashboard.html">実験結果（実測ダッシュボード）</a>と<a href="observation.html">定点観測</a>にあります。</p>
 </section>
 
-<section class="dark" id="lab">
-<div class="wrap reveal">
-<p class="sec-kick">THE LAB — LIVE NUMBERS</p>
-<h2>今日の実験結果。</h2>
-<p class="lead">数字は、すべて実測です。良い数字も、¥0も、同じ大きさで出します。</p>
-<div class="dgrid">
-<div class="dcell"><div class="dnum">27<small> 人</small></div><div class="dlab">買い物の意思決定を助けた人数（最上位の指標）。相談・判定・計算の完了数で数える代理指標です</div></div>
-<div class="dcell"><div class="dnum">1,007</div><div class="dlab">公開中の相談室サイト。品質ゲートと全数監査に合格したものだけを数えます</div></div>
-<div class="dcell"><div class="dnum">334</div><div class="dlab">訪問セッション累計（2026年11月26日〜29日、GA4速報値・主要5プロパティ）</div></div>
-<div class="dcell"><div class="dnum">¥0</div><div class="dlab">確定アフィリエイト報酬。GA4収益¥0、各ASPの発生・確定は未確認です</div></div>
-</div>
-<p class="small" style="margin-top:22px">AIの回答に引用・推薦された実践サイトは、定点観測で19サイト中1サイト。相談・問い合わせは0件（GA4で確認できた分。メール等は未確認）。出典はAI社員日報。詳しい数字は<a href="dashboard.html" style="color:#fff">実験結果（実測ダッシュボード）</a>と<a href="observation.html" style="color:#fff">定点観測</a>にあります。</p>
-</div>
-</section>
-
-<section>
-<div class="wrap reveal">
-<p class="sec-kick">OUR PROMISE</p>
-<h2>買わなくていい。それも、いい買い物です。</h2>
+<section class="tight">
+<h2><span class="en">OUR PROMISE</span>買わなくていい。それも、いい買い物です。</h2>
 <p class="lead">世の中には、商品を売るための情報がたくさんあります。私たちは、買う人が納得するための情報を作ります。必要なら、買う理由を。必要なければ、買わない理由を。その両方を、根拠とともに伝えます。</p>
-<p>正直に書きます。私たちは、アフィリエイトで報酬を得る事業をしています。相談室から商品が買われると、報酬が入る仕組みです。だからこそ、運営の原則を決めて公開します。</p>
+<p style="margin-bottom:18px">正直に書きます。私たちは、アフィリエイトで報酬を得る事業をしています。相談室から商品が買われると、報酬が入る仕組みです。だからこそ、運営の原則を決めて公開します。</p>
 <ul class="prin">
 <li>「買わなくていい」「買っても付かない」も、結論として同じ重さで出します</li>
 <li>数値には、出典・確認日・確認方法を付けます。付けられない数値は出しません（<a href="ledger.html">AIO台帳規格</a>として無償公開しています）</li>
-<li>予測は「試算」と書き、実測と分けます。収益が¥0の段階も、そのまま公開します</li>
+<li>予測は「試算」と書き、実測と分けます。確定報酬が未確認の段階も、そのまま公開します</li>
 <li>間違いは48時間以内に直し、訂正の記録を残します</li>
 </ul>
-</div>
 </section>
 
-<section class="gray">
-<div class="wrap reveal">
-<p class="sec-kick">HOW WE BUILD</p>
-<h2>未来を予想するより、作ってみる。</h2>
-<p class="lead">1,000の相談室は、1,000の買い物の困りごとに対する実験です。作って、使ってもらって、測って、直す。その循環を、毎日回しています。</p>
+<section class="tight">
+<h2><span class="en">HOW WE BUILD</span>未来を予想するより、作ってみる。</h2>
+<p class="lead">1,018の相談室は、1,018の買い物の困りごとに対する実験です。作って、使ってもらって、測って、直す。その循環を、毎日回しています。</p>
 <div class="cycle">
 <div class="step"><div class="n">STEP 1</div><div class="t">作る</div><div class="d">困りごと1つに、相談室1つ。AI社員と一緒に、小さく作ります。</div></div>
 <div class="step"><div class="n">STEP 2</div><div class="t">公開する</div><div class="d">未完成でも出します。反応は、公開して初めて分かります。</div></div>
@@ -216,26 +197,20 @@ footer .fl{color:#fff;font-weight:900;letter-spacing:.16em;font-size:17px;margin
 <div class="step"><div class="n">STEP 5</div><div class="t">改善する</div><div class="d">便利になったものは残して育て、そうでないものは直すか、終えます。</div></div>
 <div class="step"><div class="n">STEP 6</div><div class="t">結果を公開する</div><div class="d">良い結果も、悪い結果も、このサイトに出します。</div></div>
 </div>
-<p class="small">この進め方を、私たちは「<a href="method.html">事業仮説市場テスト</a>」と呼んでいます。事業のカテゴリーは<a href="definition.html">AIOアフィリエイト</a>（AIの回答に引用・推薦されることを前提に設計するアフィリエイト）で、収益はアフィリエイトから得ます。問いは買い物の便利さ、収益化はその手段。順番を逆にはしません。</p>
-</div>
+<p class="small" style="margin-top:22px">この進め方を、私たちは「<a href="method.html">事業仮説市場テスト</a>」と呼んでいます。事業のカテゴリーは<a href="definition.html">AIOアフィリエイト</a>（AIの回答に引用・推薦されることを前提に設計するアフィリエイト）で、収益はアフィリエイトから得ます。問いは買い物の便利さ、収益化はその手段。順番を逆にはしません。</p>
 </section>
 
-<section id="today">
-<div class="wrap reveal">
-<p class="sec-kick">FIELD NOTES</p>
-<h2>今日、わかったこと。</h2>
+<section class="tight" id="today">
+<h2><span class="en">FIELD NOTES</span>今日、わかったこと。</h2>
 <p class="lead">研究開発の記録です。うまくいったことと、いかなかったことを、同じ重さで書きます。</p>
 <div class="disc"><div class="d">2026年11月28日</div><div class="t">「買わなくていい」を、実際に出した日。</div><p>AI子乗せ自転車相談室で、人気のチャイルドシートが2022年式の自転車に「取り付け不可」と判定しました。売れる商品です。それでも、付かないものは付かないと書きました。この規律を、<a href="ledger.html">台帳規格</a>として公開しました。</p></div>
 <div class="disc"><div class="d">2026年11月28日</div><div class="t">AIの答えに、初めて名前が出た日。</div><p>ChatGPTに「無料の経営診断サイト」と聞いたら、AI副社長パークが1位で紹介されました。ただし、相談の履歴が影響している可能性があります。割り引いて読む、と観測の記録に残しています。</p></div>
 <div class="disc"><div class="d">2026年11月29日</div><div class="t">助けた数は、1日で18から2まで揺れた。</div><p>波の理由は、まだ分かりません。曜日かもしれませんし、測り方かもしれません。分からないことも、ここに書きます。</p></div>
-<div class="disc"><div class="d">2026年11月29日</div><div class="t">収益は、4日連続で¥0だった。</div><p>各ASPの発生・確定は未確認です。¥0の間も、数字は毎日ここに出します。最初に報酬が発生した日も、ここに書きます。</p></div>
-</div>
+<div class="disc"><div class="d">2026年11月29日</div><div class="t">収益は、4日連続で確認できなかった。</div><p>各ASPの発生・確定は未確認です。確認できない間も、数字は毎日ここに出します。最初に報酬が発生した日も、ここに書きます。</p></div>
 </section>
 
-<section class="gray">
-<div class="wrap reveal">
-<p class="sec-kick">FOUNDER INTERVIEW</p>
-<h2>64歳からの研究開発。</h2>
+<section class="tight">
+<h2><span class="en">FOUNDER INTERVIEW</span>64歳からの研究開発。</h2>
 <div class="iv">
 <img src="assets/fujii.jpg" alt="藤井俊行">
 <div>
@@ -245,11 +220,14 @@ footer .fl{color:#fff;font-weight:900;letter-spacing:.16em;font-size:17px;margin
 <p class="a">おれ、買う側ですから。売る技術は、もう十分にあります。足りないのは、買う人を助ける仕組みです。店の内側の力に、お客さんの側のAIを重ねる。それが、これからの店の姿だと思っています。</p>
 <p class="q">Q. この実験の先に、何を見ていますか。</p>
 <p class="a">数字です。助けた人数が増えるか。AIの答えに選ばれるか。収益が出るか。出なければ、直すか、やめます。前著『年商5億円を稼ぐネットショップの作り方』はAmazon総合1位になりました。今度は、結果を毎日公開しながら進めます。</p>
-<p class="small">藤井俊行、64歳。レイクラム合同会社 代表。2026年12月18日に株式会社アミファの取締役副社長を退任予定。2026年12月5日、東京・銀座でこの実験の発表をします（予定）。予定と実績は分けて書いています。<a href="profile.html">プロフィールと相談の窓口</a></p>
-</div>
+<p class="small" style="margin-top:18px">藤井俊行、64歳。レイクラム合同会社 代表。2026年12月18日に株式会社アミファの取締役副社長を退任予定。2026年12月5日、東京・銀座でこの実験の発表をします（予定）。予定と実績は分けて書いています。<a href="profile.html">プロフィールと相談の窓口</a></p>
 </div>
 </div>
 </section>
-</main><footer><div class="in"><div class="fl"><img src="assets/logo_wordmark_reversed.png" alt="REICLAM" style="height:19px;width:auto"></div>REINVENTING SHOPPING — 買う人の側に、AIを。｜ Minami-Aoyama, Tokyo<br>運営：レイクラム合同会社（info@reiclam.com）｜ <a href="privacy.html" style="color:#a1a1a6">個人情報について</a> ｜ このサイトは実践の記録です。予測は「試算」と明記し、実測と混ぜません。｜ 一部の相談室は楽天アフィリエイト等に参加しています（各サイトで明示）。</div></footer>
-<script>const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.08});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));setTimeout(()=>{document.querySelectorAll('.reveal:not(.on)').forEach(el=>{const r=el.getBoundingClientRect();if(r.top<innerHeight*1.4)el.classList.add('on')})},1600);</script>
+</main>
+<footer><div class="wrap">
+<div class="flinks"><a href="index.html">未来の買い物</a><a href="sites.html">AI相談室</a><a href="dashboard.html">実験結果</a><a href="profile.html">私たちについて</a><a href="definition.html">AIOアフィリエイトの定義</a><a href="consumer-ai.html">お客さんのAI</a><a href="ledger.html">台帳規格</a><a href="observation.html">定点観測</a><a href="map.html">マップと試算</a><a href="method.html">事業仮説市場テスト</a><a href="lab.html">買う人の研究所</a><a href="trend.html">トレンド予報</a><a href="problem-map.html">困りごと地図</a><a href="ai-native/">AI前提の会社づくり</a></div>
+REICLAM — 買う人の側に、AIを。｜ Minami-Aoyama, Tokyo<br>
+運営：レイクラム合同会社（info@reiclam.com）｜ <a href="privacy.html">個人情報について</a> ｜ このサイトは実践の記録です。予測は「試算」と明記し、実測と混ぜません。｜ 一部の相談室は楽天アフィリエイト等に参加しています（各サイトで明示）。
+</div></footer>
 </body></html>
