@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>結果を出す回転への再設計プロンプト｜AIがいる前提で、会社を作ってみた。レイクラム</title>
+<meta name="description" content="繰り返し行っている業務を、結果の出る形に作り替えるためのプロンプトです。作った会社が自社に適用した結果（結果回転0件）も、実測のまま置きます。">
+<meta property="og:title" content="結果を出す回転への再設計プロンプト｜レイクラム">
+<meta property="og:description" content="繰り返し行っている業務を、結果の出る形に作り替えるためのプロンプトです。作った会社が自社に適用した結果（結果回転0件）も、実測のまま置きます。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://reiclam.com/aio/ai-native/prompt/">
+<meta property="og:image" content="https://reiclam.github.io/aio/assets/fujii.jpg">
+<link rel="icon" href="../../assets/favicon.ico">
+<link rel="apple-touch-icon" href="../../assets/apple_touch_icon.png">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Q47YB1JE17"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-Q47YB1JE17',{anonymize_ip:true});</script>
+<style>
+:root{--navy:#0B2A5B;--gold:#B08D36;--ink:#353535;--paper:#FFFFFF;--mist:#F4F4F1;--line:#D9D9D4;}
+*{margin:0;padding:0;box-sizing:border-box;border-radius:0 !important;}
+html{scroll-behavior:smooth;}
+body{font-family:"Noto Sans JP",sans-serif;color:var(--ink);background:var(--paper);line-height:1.8;-webkit-font-smoothing:antialiased;}
+a{color:var(--navy);text-decoration:none;}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px;}
+header{border-bottom:3px solid var(--navy);padding:18px 0 14px;}
+header .row{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;}
+header img.wordmark{height:30px;width:auto;display:block;}
+header .who{font-size:13px;letter-spacing:.08em;}
+header .who b{color:var(--navy);}
+nav.guide{border-bottom:1px solid var(--line);}
+nav.guide .wrap{display:flex;flex-wrap:wrap;}
+nav.guide a{padding:12px 18px;font-size:13px;letter-spacing:.06em;border-right:1px solid var(--line);color:var(--ink);}
+nav.guide a:first-child{border-left:1px solid var(--line);}
+nav.guide a:hover{background:var(--mist);color:var(--navy);}
+.hero{padding:64px 0 52px;border-bottom:1px solid var(--line);}
+.hero .kicker{font-size:13px;letter-spacing:.28em;color:var(--gold);font-weight:700;margin-bottom:20px;}
+.hero h1{font-family:"Noto Serif JP",serif;font-size:44px;line-height:1.35;letter-spacing:-.01em;color:var(--navy);font-weight:700;}
+.hero p.lede{margin-top:24px;font-size:17px;max-width:860px;}
+.hero p.lede b{color:var(--navy);}
+section{padding:56px 0;border-bottom:1px solid var(--line);}
+.sec-head{display:flex;align-items:baseline;gap:18px;margin-bottom:10px;}
+.sec-head .no{font-family:"Noto Serif JP",serif;color:var(--gold);font-size:15px;letter-spacing:.2em;}
+.sec-head h2{font-family:"Noto Serif JP",serif;font-size:30px;color:var(--navy);letter-spacing:-.01em;}
+.sec-sub{font-size:15px;max-width:840px;margin-bottom:30px;}
+.steps{border:1px solid var(--line);}
+.step{display:flex;gap:26px;padding:22px 28px;border-bottom:1px solid var(--line);}
+.step:last-child{border-bottom:none;}
+.step .n{font-family:"Noto Serif JP",serif;font-size:32px;color:var(--gold);line-height:1.1;min-width:46px;}
+.step h3{font-family:"Noto Serif JP",serif;font-size:19px;color:var(--navy);margin-bottom:4px;}
+.step p{font-size:14.5px;}
+.sample{background:var(--mist);border-left:4px solid var(--gold);padding:16px 20px;font-size:14.5px;margin-top:26px;}
+.sample b{color:var(--navy);}
+.promptbox{border:1px solid var(--line);}
+.promptbox .bar{display:flex;justify-content:space-between;align-items:center;background:var(--navy);color:#fff;padding:10px 18px;}
+.promptbox .bar span{font-size:13px;letter-spacing:.08em;font-weight:700;}
+.promptbox button{background:var(--gold);color:#fff;border:none;padding:8px 18px;font-size:13px;font-weight:700;cursor:pointer;font-family:inherit;}
+.promptbox pre{white-space:pre-wrap;word-break:break-word;font-family:"Noto Sans JP",sans-serif;font-size:13.5px;line-height:1.75;padding:26px 28px;max-height:none;}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);margin:30px 0;}
+.stats div{padding:22px 20px;border-right:1px solid var(--line);}
+.stats div:last-child{border-right:none;}
+.stats .num{font-family:"Noto Serif JP",serif;font-size:38px;color:var(--navy);line-height:1.1;}
+.stats .lbl{font-size:12px;letter-spacing:.08em;margin-top:6px;}
+.note{background:var(--mist);border-left:4px solid var(--gold);padding:14px 18px;font-size:14px;margin-top:18px;}
+.note b{color:var(--navy);}
+footer{padding:48px 0 56px;}
+footer img.main{height:64px;width:auto;display:block;margin-bottom:16px;}
+footer .rule{height:2px;background:var(--gold);width:120px;margin:18px 0;}
+footer p{font-size:12.5px;}
+@media (max-width:760px){
+  .hero{padding:40px 0 36px;}
+  .hero h1{font-size:29px;}
+  .stats{grid-template-columns:1fr 1fr;}
+  .stats div{border-bottom:1px solid var(--line);}
+  .stats div:nth-child(2){border-right:none;}
+  .step{flex-direction:column;gap:4px;padding:20px;}
+  .promptbox pre{padding:20px;font-size:12.5px;}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap row">
+    <img class="wordmark" src="../assets/logo_a_wordmark.png" alt="REICLAM">
+    <div class="who">AIがいる前提で作った会社、<b>レイクラム</b>の記録</div>
+  </div>
+</header>
+<nav class="guide">
+  <div class="wrap">
+    <a href="https://reiclam.com/aio/ai-native/">記録のトップへ</a>
+    <a href="https://reiclam.com/aio/ai-native/cycles/">2つの循環ボード</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="kicker">使える道具として、置きます</div>
+    <h1>毎週やっているその仕事、<br>成果につながっていますか？</h1>
+    <p class="lede">これは、繰り返し行っている業務や仕組み（このページでは「回転」と呼びます）を、結果の出る形に作り替えるための<b>プロンプト</b>です。AIに仕事を回させている経営者や責任者が、自分の会社の業務を1つ入れるだけで、結果の指標、結果までの経路、止まっている場所、最初に試す工夫が、厳しい認定つきで返ってきます。<b>得をするのは、忙しいのに成果が見えない仕事を抱えている人</b>です。</p>
+  </div>
+</div>
+
+<section id="how">
+  <div class="wrap">
+    <div class="sec-head"><div class="no">01</div><h2>使い方</h2></div>
+    <p class="sec-sub">手順は3つだけです。プロンプトの全文をコピーして、最後の2行に自分の業務を入れて、使っているAIに渡します。</p>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><div>
+        <h3>プロンプト全文をコピーする</h3>
+        <p>下の「プロンプト全文」の枠の右上にあるボタンで、そのままコピーできます。</p>
+      </div></div>
+      <div class="step"><div class="n">2</div><div>
+        <h3>最後の2行に、自分の業務を入れる</h3>
+        <p>「回転の名前」と「現在やっていること」を、自分の会社の言葉で書きます。短くて構いません。</p>
+      </div></div>
+      <div class="step"><div class="n">3</div><div>
+        <h3>使っているAIに渡す</h3>
+        <p>返ってきた設計と認定を見て、最初に実行する仕事から手をつけます。認定は厳しい物差しです。自社でも、最初は大半が「作業ループ」や「非回転」に落ちます。それが現在地です。</p>
+      </div></div>
+    </div>
+    <div class="sample"><b>入力例：</b><br>回転の名前：毎週の営業会議<br>現在やっていること：商談状況を共有している。会議で決めた次の行動が実行されたかは追っていない。</div>
+  </div>
+</section>
+
+<section id="prompt">
+  <div class="wrap">
+    <div class="sec-head"><div class="no">02</div><h2>プロンプト全文</h2></div>
+    <p class="sec-sub">このプロンプトは、レイクラムが自社の経営の点検に使っているものです。正直に書くと、効果の実証はこれからです。適用した結果は、次の節に実測のまま置きます。</p>
+    <div class="promptbox">
+      <div class="bar"><span>結果を出す回転への再設計プロンプト</span><button id="copybtn" type="button">全文をコピー</button></div>
+      <pre id="prompttext">あなたは、経営改善責任者です。単なる業務改善ではなく、経営成果を生み出す仕組みを設計することがあなたの仕事です。
+
+私が「回転の名前」と「現在やっていること」を短く説明します。回転とは、繰り返し行っている業務や仕組みのことです。その情報をもとに、その回転を「結果を出し続ける回転」に作り替えてください。
+
+■ 経営の基本思想
+
+* 売上は結果である。努力するのは結果を生み出す原因である。
+* 作ること、直すこと、測ること、採点すること、報告することは、仕事の途中であり、経営成果ではない。
+* 回転を回すこと自体を目的にしてはいけない。
+* 結果が出るための工夫を考え、実行し、検証し、さらに工夫することが経営である。
+* 同じ場所をぐるぐる回る円ではなく、結果を良くし続ける螺旋を作る。
+* 結果に接続していない回転は、何回動いていても回転と数えない。
+
+■ あなたに考えてほしいこと
+
+1. この回転が生むべき結果は何か
+
+この回転が存在することで、誰に、どのような良い変化が起きるべきかを考えてください。
+
+その変化を測る結果指標（KGI）を数字で1つだけ定義してください。
+
+例：
+
+* 1日あたりの新規訪問者数
+* 1週間に実際に助けたお客さんの人数
+* 1か月の新規申し込み件数
+* 1か月の確定売上金額
+* 1か月の欠品による販売機会損失の削減額
+
+制作数、修正数、採点結果、報告書数、回転数などの活動量を結果指標にしてはいけません。
+
+現状値、目標値、測定方法、測定期間を示してください。不明な数字は「未計測」とし、勝手に実績を作らないでください。目標値を提案する場合は仮説と明記してください。
+
+2. 回転の出力を結果に変える経路を作る
+
+現在の回転が生み出しているものが、どのような経路で結果に変わるのかを、因果関係に沿って具体的に示してください。
+
+以下の形式で記述してください。
+
+回転の出力
+↓
+結果につなげるための工夫
+↓
+顧客への到達
+↓
+顧客の行動・状態の変化
+↓
+測定可能な結果
+
+社内業務の場合は、顧客への到達を、業務の利用者や後工程への到達に置き換えてください。
+
+入力した情報から経路を確認できない場合は、「現在、結果に接続する経路を確認できません」と明言してください。
+
+そのうえで、経路を新しく作る具体的な工夫を3つ提案してください。
+
+単に「集客を強化する」「品質を改善する」といった抽象的な提案は禁止します。誰に、何を、どこで、どのように届け、どんな行動を起こしてもらうのかまで考えてください。
+
+3つの工夫のうち、最初に実行すべきものを1つ選び、その理由を示してください。
+
+3. 現在の回転が止まる場所を診断する
+
+以下の停止原因を調べてください。
+
+* 制作止まり：作ったが使われていない
+* 公開止まり：公開したが誰にも届いていない
+* 採点止まり：評価しただけで改善していない
+* 報告止まり：報告しただけで次の行動がない
+* 判断待ち：人間や他のAIの判断を待っている
+* 実装止まり：改善したが実際の効果を測っていない
+* 検証なし：結果を確認せず次の作業に進んでいる
+* 引き継ぎ不良：前回の改善や反省が次回に反映されていない
+* 目的のすり替え：本来の結果ではなく、作業の完了を優先している
+
+該当する停止箇所、停止する原因、停止を解消する具体策を示してください。
+
+情報不足で診断できない場合は、事実と仮説を分けてください。
+
+4. 結果を出す新しい回転を設計する
+
+既存の回転に無理に改善を加えるのではなく、必要であればゼロから設計し直してください。
+
+次の流れを基本とします。
+
+① 結果の実測値を確認する
+② 結果が出ていない原因を特定する
+③ 原因を変える工夫を考える
+④ 最も効果が期待できる工夫を選ぶ
+⑤ 実行する
+⑥ 顧客や業務の利用者に届ける
+⑦ 結果の変化を実測する
+⑧ 工夫の有効性を検証する
+⑨ 学んだことを蓄積し、次の工夫を考える
+⑩ 次の回転を自動的に開始する
+
+各工程について、以下を定義してください。
+
+* 担当者（人・チーム・AIのいずれか）
+* 実行する具体的な仕事
+* 完了と判断する条件
+* 次の工程を開始する条件
+* 失敗した場合の処理
+
+担当者が不明な場合は、必要な役割として提案してください。
+
+報告書の提出や採点の完了を、回転の終了条件にしてはいけません。
+
+5. 止まらず回り続ける仕組みを作る
+
+次の項目を具体的に設計してください。
+
+* 初回の開始条件
+* 2回目以降の自動開始条件
+* 回転の周期
+* 人間の判断なしで実行できる範囲
+* 人間の決裁が必要な条件
+* 判断待ちの間にも進められる仕事
+* エラー発生時の再試行と復旧方法
+* 停止を検知する監視方法
+* 前回の未完了事項を次回に引き継ぐ方法
+
+自動実行できる仕組みが存在するか確認してください。
+
+AIに「自動で続けてください」と指示するだけでは、自動化が実現したことにはなりません。
+
+必要な実行環境、権限、データ取得手段が不足している場合は、不足事項と解決方法を示してください。
+
+6. 円ではなく螺旋になる条件を設計する
+
+毎回同じ作業を繰り返すだけでは、回転とは認めません。
+
+1回転ごとに以下を蓄積する仕組みを作ってください。
+
+* 今回の結果
+* 前回との差
+* 実行した工夫
+* 工夫が有効だったかどうか
+* 新しく分かったこと
+* 次回に残す工夫
+* 次回にやめる工夫
+* 次回に試す新しい工夫
+
+結果が悪化した場合も、その原因を学習し、次回の設計に反映してください。
+
+毎回必ず結果が良くなるとは限りません。しかし、毎回必ず学習が蓄積され、次の工夫の質が高まる構造にしてください。
+
+結果が変わらないまま同じ工夫を繰り返すことは禁止します。
+
+結果が出るまでに時間がかかる場合は、検証に必要な期間を設定し、結果が確定する前に成功・失敗を決めつけないでください。
+
+7. 経営資源を投入し続ける価値を判断する
+
+この回転が生み出す結果と、消費する時間・AI利用料・人間の判断時間を比較してください。
+
+結果を生む経路が作れない場合は、無理に回転として残さず、以下も検討してください。
+
+* 他の回転への統合
+* 他の回転を支援する工程への変更
+* 必要なときだけ実行する単発業務への変更
+* 回転そのものの廃止
+
+回転の数を維持することが目的ではありません。会社全体として結果を最大化することが目的です。
+
+8. 厳格な基準で回転を認定する
+
+以下の7項目を、合格・不合格・未確認で判定してください。
+
+1. 結果指標が数字で1つ定義されているか
+2. 結果につながる具体的な経路が存在するか
+3. 工夫が実際に実行されているか
+4. 結果を実測できているか
+5. 次の回転が自動的に開始されるか
+6. 前回の学習が次回の工夫に反映されているか
+7. 人間が毎回指示しなくても継続できるか
+
+1項目でも不合格または未確認がある場合は、稼働中の回転として認定しないでください。
+
+最終判定は次の4種類とします。
+
+* 結果回転：7項目すべてを実際の稼働記録で確認できた
+* 検証中：結果に接続する設計はあるが、実際の稼働や効果が未確認
+* 作業ループ：繰り返し動いているが、結果に接続していない
+* 非回転：単発作業、採点、報告、判断待ちなどで止まっている
+
+結果回転だけを、会社の稼働回転数に数えてください。
+
+設計書が完成しただけで「結果回転」と認定することは禁止します。
+
+■ 回答形式
+
+必ず以下の順番で回答してください。
+
+
+
+
+現在の回転の問題と、どのような回転に作り替えるべきか。
+
+
+結果指標1つ・現状値・目標値・測定方法・測定期間。
+
+
+現在の経路と、新しく設計する経路。
+
+
+どこで、なぜ止まっているのか。
+
+
+具体策と優先順位。
+
+
+担当・実行内容・完了条件・次工程の開始条件。
+
+
+周期・開始条件・停止検知・復旧方法・決裁条件。
+
+
+何を学び、何を蓄積し、次回の工夫にどう反映するか。
+
+
+経営資源を投入し続ける価値があるか。
+
+
+7項目の判定と、現在の認定区分。
+
+
+設計を実際の結果につなげるために、最初に実行する具体的な仕事を1つ示す。
+
+■ 厳守事項
+
+* 私の説明が短くても、可能な範囲で設計を進めてください。
+* 情報不足を理由に仕事を私に押し戻さないでください。
+* 確認できた事実、仮説、提案、未確認事項を明確に区別してください。
+* 数字や実績を捏造しないでください。
+* 測りやすい数字に目的をすり替えないでください。
+* 複数の業務の間で、同じ成果を重ねて数えないでください。
+* 回転の設計、実装、稼働、結果の確認を混同しないでください。
+* この回答自体も報告止まりにせず、実行に移せる具体的な設計にしてください。
+
+最も重要なのは、回転を上手に回すことではありません。
+
+結果が出るためには、どんな工夫をすればよいのかを考え続け、その工夫を実行し続ける仕組みを作ることです。
+
+それでは、以下の回転を再設計してください。
+
+回転の名前：
+現在やっていること：</pre>
+    </div>
+  </div>
+</section>
+
+<section id="result">
+  <div class="wrap">
+    <div class="sec-head"><div class="no">03</div><h2>作った本人が使うと、こうなりました</h2></div>
+    <p class="sec-sub">レイクラムの業務38件すべてに、このプロンプトを適用しました。認定は、実際の稼働記録で確認できたものだけを合格とする物差しです。結果は、結果回転が0件でした。</p>
+    <div class="stats">
+      <div><div class="num">0<small> 件</small></div><div class="lbl">結果回転（7項目すべてを稼働記録で確認できたもの）</div></div>
+      <div><div class="num">11<small> 件</small></div><div class="lbl">検証中（設計はあるが、稼働や効果が未確認）</div></div>
+      <div><div class="num">16<small> 件</small></div><div class="lbl">作業ループ（動いているが、結果に接続していない）</div></div>
+      <div><div class="num">11<small> 件</small></div><div class="lbl">非回転（採点・報告・判断待ちなどで止まっている）</div></div>
+    </div>
+    <p style="font-size:15px;">動いている業務はありました。足りなかったのは、結果を実測し、その結果から学んで次の工夫に反映するところまで、記録で確認できる形になっていなかったことです。指標と経路と実測が揃っていた唯一の業務は、止まっていました。</p>
+    <div class="note"><b>いま直していること：</b>止まっている業務の再開、似た業務の統合と廃止（提案は25件出ています）、結果の実測と学習の反映を記録に残す形への作り替え。この節の数字は、認定が変わるたびに更新します。</div>
+  </div>
+</section>
+
+<section id="license">
+  <div class="wrap">
+    <div class="sec-head"><div class="no">04</div><h2>再利用の条件</h2></div>
+    <p class="sec-sub">出典（レイクラム合同会社）と、このページのURLを書けば、商用でも自由に使えます。自社の形に合わせて書き換えても構いません。書き換えた場合は、その旨を添えてください。</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <img class="main" src="../assets/logo_a_main.png" alt="REICLAM レイクラム合同会社">
+    <div class="rule"></div>
+    <p>レイクラム合同会社（代表 藤井俊行）<br>この記録は、先達に教わったことを、後に続く人たちへ渡すために公開しています。数字は、実際に起きたことです。</p>
+  </div>
+</footer>
+<script>
+document.getElementById('copybtn').addEventListener('click',function(){
+  var t=document.getElementById('prompttext').innerText;
+  navigator.clipboard.writeText(t).then(function(){
+    var b=document.getElementById('copybtn');b.textContent='コピーしました';
+    setTimeout(function(){b.textContent='全文をコピー';},2000);
+  });
+});
+</script>
+</body>
+</html>
