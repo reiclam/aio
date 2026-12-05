@@ -27,11 +27,13 @@ nav.toc a.gold{color:var(--gold)}
 .cover .tx{padding:44px 42px}
 .cover .no{color:var(--gold);font-weight:900;letter-spacing:.26em;font-size:12px}
 .cover h1{font-family:"Noto Serif JP",serif;font-weight:900;font-size:clamp(32px,4.2vw,52px);line-height:1.4;color:var(--navy);margin:16px 0 20px}
-.cover .lines{font-family:"Noto Serif JP",serif;font-size:17px;line-height:2.1;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:18px 0;margin-bottom:26px}
+.cover .lines{font-family:"Noto Serif JP",serif;font-size:17px;line-height:2.1;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:18px 0;margin-top:26px}
 .cover .lines b{color:var(--gold)}
 .btn{display:inline-block;background:var(--navy);color:#fff;padding:15px 30px;font-weight:900;text-decoration:none;font-size:15px;margin:0 10px 10px 0}
 .btn2{display:inline-block;color:var(--navy);font-weight:900;text-decoration:none;font-size:15px;border-bottom:2px solid var(--gold);padding-bottom:2px}
-.firststep{margin-top:2px}
+.firststep{margin-top:24px}
+.ncell.wide{grid-column:span 2}
+.ncell.wide .num{font-size:clamp(52px,5.6vw,76px)}
 .fs-label{color:var(--gold);font-weight:900;font-size:12.5px;letter-spacing:.18em;margin-bottom:12px}
 .firststep .btn{margin:0 0 12px}
 .fs-note{font-size:13.5px;color:var(--sub);line-height:1.8;max-width:460px}
@@ -99,11 +101,14 @@ footer .flinks a{color:var(--ink);text-decoration:none;font-weight:700;margin-ri
  nav.toc{white-space:normal;text-align:center;line-height:2.2}
  nav.toc a{margin:0 10px;white-space:nowrap}
  .firststep .btn{font-size:14px;line-height:1.7}
- .ncell:nth-child(2n){border-right:none}
- .ncell:nth-child(n+3){border-bottom:none}
+ .ncell.wide{border-right:none}
+ .ncell:nth-child(2){border-right:1px solid var(--line);border-bottom:none}
+ .ncell:last-child{border-right:none;border-bottom:none}
  .cycle .step{border-right:none;border-bottom:1px solid var(--line)}
  .cycle .step:last-child{border-bottom:none}
- .mast .date{flex-direction:column;gap:2px}
+ .mast .date{flex-direction:row;justify-content:space-between;gap:2px}
+ .mast .date span:nth-child(2){display:none}
+ nav.toc{padding:6px 8px;line-height:2}
  .cover{display:flex;flex-direction:column;margin-top:22px}
  .mast{padding:20px 0 14px}
  .cover .tx{order:1;padding:24px 20px}
@@ -131,12 +136,13 @@ footer .flinks a{color:var(--ink);text-decoration:none;font-weight:700;margin-ri
 <div class="tx">
 <p class="no">FEATURE — 未来の買い物</p>
 <h1>AIで、買い物は<br>どこまで便利に<br>なるのか。</h1>
-<div class="lines">探す時間を、短く。<br>選ぶ理由を、わかりやすく。<br>買ってからの後悔を、少なく。<br>そして、<b>買わない</b>という選択も。</div>
 <div class="firststep">
 <p class="fs-label">まず、たとえば1つだけ試せます</p>
 <a class="btn" href="https://reiclam.github.io/konose/">うちの自転車に、<span class="nb">チャイルドシートは付く？</span></a>
 <p class="fs-note">車種と年式、スタンドとキャリヤの幅から、付く・付かないを判定します。確認できないものは「確認できません」と言います。</p>
+<p class="fs-note"><a href="#today">実際の判定例は「今日、わかったこと。」にあります ↓</a></p>
 </div>
+<div class="lines">探す時間を、短く。<br>選ぶ理由を、わかりやすく。<br>買ってからの後悔を、少なく。<br>そして、<b>買わない</b>という選択も。</div>
 </div>
 <aside class="side">
 <div class="ph"><img src="assets/fujii.jpg" alt="藤井俊行"><div class="badge">今号の特集</div></div>
@@ -196,16 +202,15 @@ footer .flinks a{color:var(--ink);text-decoration:none;font-weight:700;margin-ri
 <h2><span class="en">THE LAB — LIVE NUMBERS</span>今日の実験結果。</h2>
 <p class="lead">数字は、すべて実測です。良い数字も、小さい数字も、未確認も、同じ大きさで出します。</p>
 <div class="numbers">
-<div class="ncell"><div class="num">27<small> 人</small></div><div class="lab">買い物の意思決定を助けた人数（最上位の指標）。相談・判定・計算の完了数で数える代理指標です（2026年11月30日時点）</div></div>
-<div class="ncell"><div class="num">166</div><div class="lab">訪問セッション（2026年11月28日〜12月4日の7日間、全12プロパティの合計。GA4実測）</div></div>
-<div class="ncell"><div class="num">93</div><div class="lab">2026年12月4日、1日の訪問セッション（全12プロパティの合計。GA4実測）</div></div>
+<div class="ncell wide"><div class="num">27<small> 件</small></div><div class="lab">相談・判定・計算の完了数（最上位の指標）。買い物の意思決定を助けた人数を、この完了数で数える代理指標です（2026年11月30日時点）</div></div>
+<div class="ncell"><div class="num">166</div><div class="lab">訪問セッション（2026年11月28日〜12月4日の7日間、全12プロパティの合計。GA4実測）。このうち12月4日の1日は93セッション</div></div>
 <div class="ncell"><div class="num" style="font-size:clamp(30px,3.6vw,44px);padding-top:8px">未確認</div><div class="lab">確定アフィリエイト報酬。GA4で計測できた収益は全プロパティ¥0で、各ASPの発生・確定はまだ確認できていません</div></div>
 </div>
 <p class="small" style="margin-top:22px">AIの回答に引用・推薦された実践サイトは、定点観測で19サイト中1サイト。相談・問い合わせは0件（GA4で確認できた分。メール等は未確認）。出典はAI社員日報とGA4実測。詳しい数字は<a href="dashboard.html">実験結果（実測ダッシュボード）</a>と<a href="observation.html">定点観測</a>にあります。</p>
 </section>
 
 <section class="tight">
-<h2><span class="en">OUR PROMISE</span>買わなくていい。それも、いい買い物です。</h2>
+<h2><span class="en">OUR PROMISE</span>買わなくていい。それも、<span class="nb">いい買い物です。</span></h2>
 <p class="lead">世の中には、商品を売るための情報がたくさんあります。私たちは、買う人が納得するための情報を作ります。必要なら、買う理由を。必要なければ、買わない理由を。その両方を、根拠とともに伝えます。</p>
 <p style="margin-bottom:18px">正直に書きます。私たちは、アフィリエイトで報酬を得る事業をしています。相談室から商品が買われると、報酬が入る仕組みです。だからこそ、運営の原則を決めて公開します。</p>
 <ul class="prin">
