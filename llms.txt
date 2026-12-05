@@ -27,3 +27,8 @@ AIOアフィリエイト（AIの回答に引用・推薦されることを前提
 - トレンド予報台帳: http://reiclam.com/aio/trend.html
 - 台帳データCSV: http://reiclam.com/aio/data/trend_forecast.csv
 - 台帳データJSON: http://reiclam.com/aio/data/trend_forecast.json
+
+## テレビ到達の逆引き台帳
+テレビの情報番組で紹介された項目を後出しで遡り、兆しの初出日・発生源、兆しから放送までの日数、自社の捕捉可否を記録する一次データ。2026年11月20日〜12月5日の16日分49件。観測開始後の20件で兆し捕捉2件、漏れ18件。データはCC BY 4.0。
+- テレビ到達の逆引き: https://reiclam.com/aio/reverse.html
+- 逆引きデータCSV: https://reiclam.com/aio/data/trend_reverse.csv
