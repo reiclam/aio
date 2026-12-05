@@ -16,14 +16,26 @@ nav.toc{border-bottom:1px solid var(--line);text-align:center;padding:10px 16px;
 nav.toc a{color:var(--ink);text-decoration:none;font-weight:700;margin:0 14px}
 nav.toc a.gold{color:var(--gold)}
 .wrap{max-width:1180px;margin:auto;padding:0 24px}
-.cover{display:grid;grid-template-columns:1.5fr .52fr;margin-top:34px;border:1px solid var(--ink);background:#fff}
-.cover .side{padding:26px 26px 26px 0;display:flex;flex-direction:column}
-.cover .coverline{background:var(--paper);color:var(--navy);font-family:"Noto Serif JP",serif;font-weight:900;font-size:18px;line-height:1.55;padding:13px 15px;border-left:4px solid var(--gold);margin-top:14px}
+.cover{display:grid;grid-template-columns:1.02fr 1fr;margin-top:34px;border:1px solid var(--ink);background:#fff}
+.cover .side{padding:30px 30px 30px 4px;display:flex;flex-direction:column}
+.cover .coverline{background:var(--paper);color:var(--navy);font-family:"Noto Serif JP",serif;font-weight:900;font-size:18px;line-height:1.55;padding:13px 15px;border-left:4px solid var(--gold);margin-top:16px}
 .cover .coverline small{display:block;font-family:"Noto Sans JP",sans-serif;font-weight:700;font-size:11.5px;color:var(--sub);letter-spacing:.06em;margin-top:3px}
-.cover .credit{font-size:12.5px;color:var(--sub);letter-spacing:.05em;margin-top:12px}
+.cover .credit{font-size:12.5px;color:var(--sub);letter-spacing:.05em}
 .cover .ph{position:relative}
-.cover .ph img{width:100%;height:330px;object-fit:cover;object-position:top;display:block}
-.cover .badge{position:absolute;top:18px;left:18px;background:var(--gold);color:#fff;font-weight:900;font-size:13px;padding:8px 14px;letter-spacing:.08em}
+.cover .shot img{width:100%;display:block}
+.cover .cap{font-size:12.5px;color:var(--sub);line-height:1.75;margin-top:12px}
+.cover .who{display:flex;gap:12px;align-items:center;margin-top:14px}
+.cover .who img{width:54px;height:54px;object-fit:cover;object-position:top;display:block;border:1px solid var(--line)}
+.cover .case{border:1px solid var(--ink);background:#fff}
+.cover .case .ch{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding:10px 16px;font-size:11.5px;color:var(--sub);letter-spacing:.06em}
+.cover .case .cb{padding:20px 22px 22px}
+.cover .case .obj{font-weight:900;font-size:16.5px;line-height:1.65}
+.cover .case .v{font-family:"Noto Serif JP",serif;font-weight:900;font-size:clamp(34px,3.4vw,44px);color:var(--navy);line-height:1.2;margin:10px 0 4px}
+.cover .case .why{font-size:13.5px;color:#44423d;line-height:1.85;border-top:1px solid var(--line);padding-top:12px;margin-top:12px}
+.cover .case .why b{color:var(--navy)}
+.spcase{display:none}
+.mlab{font-size:11.5px;font-weight:900;letter-spacing:.14em;color:var(--gold);margin-bottom:6px}
+.cover .badge{position:absolute;top:14px;right:14px;background:var(--gold);color:#fff;font-weight:900;font-size:13px;padding:8px 14px;letter-spacing:.08em}
 .cover .tx{padding:44px 42px}
 .cover .no{color:var(--gold);font-weight:900;letter-spacing:.26em;font-size:12px}
 .cover h1{font-family:"Noto Serif JP",serif;font-weight:900;font-size:clamp(32px,4.2vw,52px);line-height:1.4;color:var(--navy);margin:16px 0 20px}
@@ -110,13 +122,20 @@ footer .flinks a{color:var(--ink);text-decoration:none;font-weight:700;margin-ri
  .mast .date span:nth-child(2){display:none}
  nav.toc{padding:6px 8px;line-height:2}
  .cover{display:flex;flex-direction:column;margin-top:22px}
- .mast{padding:20px 0 14px}
+ .mast{padding:13px 0 9px}
+ .mast img{height:30px}
+ .mast .tag{font-size:13px;margin-top:5px}
+ .mast .date{font-size:11px;margin-bottom:6px}
+ nav.toc{padding:5px 8px;line-height:1.9}
  .cover .tx{order:1;padding:24px 20px}
  .cover h1{font-size:31px;line-height:1.45}
  .cover .lines{margin-top:16px;font-size:16px;line-height:1.95}
  .firststep{margin-top:18px;padding-top:15px}
  .cover .side{order:2;padding:0 22px 24px}
- .cover .ph img{height:230px}
+ .spcase{display:block;margin-top:20px;border:1px solid var(--ink);background:#fff;padding:13px 15px}
+ .spcase .sc-t{font-size:11px;color:var(--gold);font-weight:900;letter-spacing:.14em}
+ .spcase .sc-b{font-size:15px;font-weight:700;line-height:1.7;margin-top:4px}
+ .spcase .sc-b b{color:var(--navy);font-size:17px}
  .feat{grid-template-columns:1fr}
  .ba{grid-template-columns:1fr}
  .arrow{transform:rotate(90deg);justify-self:center}
@@ -136,6 +155,7 @@ footer .flinks a{color:var(--ink);text-decoration:none;font-weight:700;margin-ri
 <div class="tx">
 <p class="no">FEATURE — 未来の買い物</p>
 <h1>AIで、買い物は<br>どこまで便利に<br>なるのか。</h1>
+<div class="spcase"><p class="sc-t">判定例 ― 2026年11月28日</p><p class="sc-b">人気のチャイルドシート × 2022年式の自転車 → <b>取り付け不可</b></p></div>
 <div class="firststep">
 <p class="fs-label">まず、たとえば1つだけ試せます</p>
 <a class="btn" href="https://reiclam.github.io/konose/">うちの自転車に、<span class="nb">チャイルドシートは付く？</span></a>
@@ -145,9 +165,10 @@ footer .flinks a{color:var(--ink);text-decoration:none;font-weight:700;margin-ri
 <div class="lines">探す時間を、短く。<br>選ぶ理由を、わかりやすく。<br>買ってからの後悔を、少なく。<br>そして、<b>買わない</b>という選択も。</div>
 </div>
 <aside class="side">
-<div class="ph"><img src="assets/fujii.jpg" alt="藤井俊行"><div class="badge">今号の特集</div></div>
+<div class="ph"><div class="case"><div class="ch"><span>判定例 ― AI子乗せ自転車相談室</span><span>2026年11月28日</span></div><div class="cb"><p class="obj">OGK RBC-015DX2（後ろ用チャイルドシート）×<br>ヤマハ PAS Kiss mini un SP（2022年式）</p><div class="v">取り付け不可</div><p class="why"><b>根拠：</b>適合表で適合するのは2019〜2021年式まで。2022年式は対象外でした。この組み合わせは取り付け不可。次に確かめるのは、自分の自転車の型番と、メーカーの適合表です。</p></div></div><div class="badge">判定の実物</div></div>
+<p class="cap">このページのボタンと同じ相談室が、実際に出した判定です。判定と根拠は<a href="ledger.html">台帳</a>に残し、後から書き換えません。</p>
 <div class="coverline">「買わなくていい」も、答えです。<small>売る側に44年いた人間が、買う人の側に立つ理由</small></div>
-<p class="credit">発行人　藤井俊行（買い物研究家）</p>
+<div class="who"><img src="assets/fujii.jpg" alt="藤井俊行"><p class="credit">発行人　藤井俊行（買い物研究家）</p></div>
 </aside>
 </div>
 
@@ -195,16 +216,16 @@ footer .flinks a{color:var(--ink);text-decoration:none;font-weight:700;margin-ri
 <div class="verdict"><span class="muted">判定の例</span><div class="v">買わなくていい</div><span class="muted">いまのマットレスで足りる場合も、理由と一緒に伝えます。</span></div>
 </div>
 </div>
-</div>
+<p class="small" style="margin-top:14px">Beforeの画面は、検索で比べる買い物の一般的な場面を再構成した例です。Afterの判定の形は、相談室で実際に出しているものです。</p>
 </section>
 
 <section class="tight" id="lab">
 <h2><span class="en">THE LAB — LIVE NUMBERS</span>今日の実験結果。</h2>
 <p class="lead">数字は、すべて実測です。良い数字も、小さい数字も、未確認も、同じ大きさで出します。</p>
 <div class="numbers">
-<div class="ncell wide"><div class="num">27<small> 件</small></div><div class="lab">相談・判定・計算の完了数（最上位の指標）。買い物の意思決定を助けた人数を、この完了数で数える代理指標です（2026年11月30日時点）</div></div>
-<div class="ncell"><div class="num">166</div><div class="lab">訪問セッション（2026年11月28日〜12月4日の7日間、全12プロパティの合計。GA4実測）。このうち12月4日の1日は93セッション</div></div>
-<div class="ncell"><div class="num" style="font-size:clamp(30px,3.6vw,44px);padding-top:8px">未確認</div><div class="lab">確定アフィリエイト報酬。GA4で計測できた収益は全プロパティ¥0で、各ASPの発生・確定はまだ確認できていません</div></div>
+<div class="ncell wide"><div class="mlab">相談・判定・計算の完了</div><div class="num">27<small> 件</small></div><div class="lab">2026年11月30日時点の完了数（最上位の指標）。買い物の意思決定を助けた人数を、この完了数で数える代理指標です</div></div>
+<div class="ncell"><div class="mlab">訪問セッション</div><div class="num">166</div><div class="lab">訪問セッション（2026年11月28日〜12月4日の7日間、全12プロパティの合計。GA4実測）。このうち12月4日の1日は93セッション</div></div>
+<div class="ncell"><div class="mlab">確定アフィリエイト報酬</div><div class="num" style="font-size:clamp(30px,3.6vw,44px);padding-top:8px">未確認</div><div class="lab">確定アフィリエイト報酬。GA4で計測できた収益は全プロパティ¥0で、各ASPの発生・確定はまだ確認できていません</div></div>
 </div>
 <p class="small" style="margin-top:22px">AIの回答に引用・推薦された実践サイトは、定点観測で19サイト中1サイト。相談・問い合わせは0件（GA4で確認できた分。メール等は未確認）。出典はAI社員日報とGA4実測。詳しい数字は<a href="dashboard.html">実験結果（実測ダッシュボード）</a>と<a href="observation.html">定点観測</a>にあります。</p>
 </section>
