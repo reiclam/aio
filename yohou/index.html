@@ -24,29 +24,39 @@
   --sans:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif;
 }
 body { font-family:var(--sans); color:var(--ink); background:#fff; line-height:1.7;}
+a { color:inherit;}
+/* ===== 目次（ファーストビュー） ===== */
+.toc { min-height:100svh; display:flex; flex-direction:column; padding:0 16px;}
+.topbar { display:flex; justify-content:space-between; align-items:baseline; padding:14px 4px 10px; border-bottom:3px double var(--ink);}
+.topbar .logo { font-family:var(--serif); font-size:21px; font-weight:600; letter-spacing:.3em;}
+.topbar .credit { font-size:9.5px; letter-spacing:.16em; color:var(--sub);}
+.toc .lead { padding:14px 4px 12px; display:flex; justify-content:space-between; align-items:baseline; gap:12px;}
+.toc .lead h1 { font-family:var(--serif); font-size:24px; font-weight:600; letter-spacing:.05em; line-height:1.45;}
+.toc .lead .wk { font-size:10.5px; font-weight:700; letter-spacing:.22em; color:var(--bronze); white-space:nowrap;}
+.tgrid { flex:1; display:grid; grid-template-columns:1.25fr 1fr; grid-template-rows:1fr 1fr; gap:10px; padding-bottom:10px; min-height:0;}
+.titem { position:relative; overflow:hidden; background:#eee7da; display:block; text-decoration:none;}
+.titem.big { grid-row:1 / 3;}
+.titem img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block;}
+.titem .bar { position:absolute; left:0; right:0; bottom:0; background:rgba(255,255,255,.94); padding:8px 12px 9px; display:flex; align-items:baseline; gap:10px;}
+.titem .num { font-family:var(--serif); font-size:24px; font-weight:600; color:var(--bronze); line-height:1; flex:none;}
+.titem .txt { min-width:0;}
+.titem .name { font-family:var(--serif); font-size:15.5px; font-weight:600; line-height:1.4; letter-spacing:.02em;}
+.titem .one { font-size:11px; color:#4c473f; line-height:1.5;}
+.titem .chip { position:absolute; top:10px; left:10px; background:var(--ink); color:#fff; padding:3px 11px; font-size:10.5px; font-weight:700; letter-spacing:.2em;}
+.titem .chip.plain { background:#fff; color:var(--ink); border:1px solid var(--ink);}
+.tocfoot { padding:10px 4px 14px; border-top:1px solid var(--hair); display:flex; justify-content:space-between; font-size:10.5px; letter-spacing:.14em; color:var(--sub);}
+/* ===== 以下、誌面 ===== */
 .wrap { max-width:1120px; margin:0 auto; padding:0 24px 72px;}
-/* ===== マストヘッド（雑誌の表紙） ===== */
-header { position:relative; text-align:center; padding:30px 0 26px; border-top:3px solid var(--ink); border-bottom:1px solid var(--ink); box-shadow:0 4px 0 -3px var(--ink); margin-top:10px;}
-.brand { font-family:var(--serif); font-size:31px; letter-spacing:.3em; font-weight:600; text-indent:.3em;}
-.brand span { display:block; font-family:var(--sans); font-weight:400; font-size:10px; letter-spacing:.22em; color:var(--sub); margin-top:8px; text-indent:.22em;}
-.vtext { position:absolute; right:2px; top:34px; writing-mode:vertical-rl; font-family:var(--serif); font-size:13px; letter-spacing:.55em; color:var(--bronze);}
-.vtext.l { right:auto; left:2px;}
-h1 { font-family:var(--serif); font-size:57px; line-height:1.35; letter-spacing:.05em; margin:26px 0 14px; font-weight:600;}
-.sub { font-family:var(--serif); font-size:18px; letter-spacing:.08em; color:#33302a;}
-.meta { margin-top:20px; padding-top:13px; border-top:1px solid var(--hair); font-size:11px; letter-spacing:.14em; color:var(--sub); display:flex; gap:22px; flex-wrap:wrap; justify-content:center;}
-/* ===== この先のポイント（目次） ===== */
 .points { background:var(--cream); margin:30px 0 6px; padding:24px 30px 18px;}
 .points h2 { font-size:11px; letter-spacing:.3em; color:var(--bronze); font-weight:700; margin-bottom:8px;}
 .points ol { list-style:none;}
 .points li { font-family:var(--serif); font-size:17px; font-weight:600; padding:11px 0; border-top:1px solid var(--hair); display:flex; align-items:baseline;}
 .points li:first-child { border-top:none;}
 .points li b { font-family:var(--serif); font-size:29px; font-weight:600; color:var(--bronze); margin-right:16px; line-height:1; min-width:26px;}
-/* ===== セクション見出し ===== */
 .sec { margin-top:56px;}
 .sec-head { display:flex; flex-direction:column; gap:3px; border-bottom:3px double var(--ink); padding-bottom:10px; margin-bottom:26px;}
 .sec-head h2 { font-family:var(--serif); font-size:31px; font-weight:600; letter-spacing:.1em;}
 .sec-head p { order:-1; font-size:11px; letter-spacing:.22em; color:var(--bronze);}
-/* ===== カード（誌面の特集ページ） ===== */
 .card { margin-bottom:44px; background:#fff; border-top:1px solid var(--ink); padding-top:13px;}
 .card .label { display:flex; justify-content:space-between; align-items:center; padding:0 0 11px; font-size:11px; font-weight:700; letter-spacing:.18em;}
 .chip { background:var(--ink); color:#fff; padding:3px 13px; font-size:11px; font-weight:700; letter-spacing:.22em; white-space:nowrap; flex:none;}
@@ -68,7 +78,6 @@ h1 { font-family:var(--serif); font-size:57px; line-height:1.35; letter-spacing:
 .grid .card h3 { font-size:22px;}
 .grid .facts { font-size:14px;}
 .grid .verdict { font-size:16px;}
-/* ===== 実測ストリップ ===== */
 .strip { display:grid; grid-template-columns:repeat(3,1fr); gap:28px;}
 .cell { border-top:1px solid var(--ink); padding-top:12px;}
 .cell img { width:100%; height:235px; object-fit:cover; display:block;}
@@ -76,12 +85,10 @@ h1 { font-family:var(--serif); font-size:57px; line-height:1.35; letter-spacing:
 .cell .name { font-family:var(--serif); font-size:15px; font-weight:600; line-height:1.55;}
 .cell .big { font-family:var(--serif); font-size:33px; font-weight:600; line-height:1.3; margin:7px 0 3px; letter-spacing:.02em;}
 .cell .note { font-size:12px; color:#4c473f;}
-/* ===== 注意報の種類（誌面の索引） ===== */
 .types { border-top:1px solid var(--ink);}
 .types .row { display:flex; justify-content:space-between; gap:14px; padding:13px 4px; border-bottom:1px solid var(--hair); font-size:14px; align-items:baseline;}
 .types .row b { font-family:var(--serif); font-weight:600; font-size:16px; letter-spacing:.04em;}
 .types .st { font-size:11px; font-weight:700; letter-spacing:.18em; white-space:nowrap; color:var(--bronze);}
-/* ===== ホーム画面に追加（PWA・プッシュ通知の案内） ===== */
 .pwa { margin-top:56px; background:var(--cream); padding:30px 30px 24px;}
 .pwa h2 { font-family:var(--serif); font-size:26px; font-weight:600; letter-spacing:.06em; line-height:1.5;}
 .pwa .lead { margin-top:8px; font-size:14px; color:#33302a;}
@@ -91,7 +98,6 @@ h1 { font-family:var(--serif); font-size:57px; line-height:1.35; letter-spacing:
 .pwa .btn { display:block; margin-top:20px; background:var(--ink); color:#fff; text-align:center; padding:15px 10px; font-size:14px; font-weight:700; letter-spacing:.22em; text-indent:.22em;}
 .pwa .fine { margin-top:16px; font-size:12px; line-height:1.9; color:#4c473f; list-style:none;}
 .pwa .fine li { font-family:var(--sans); font-weight:400; font-size:12px; padding:2px 0; border-top:none; display:block;}
-/* ===== 実績（奥付・編集後記） ===== */
 .honest { margin-top:56px; background:var(--cream); padding:28px 30px; text-align:center;}
 .honest .nums { font-size:14px; font-weight:700; letter-spacing:.1em;}
 .honest .nums b { font-family:var(--serif); font-size:25px; font-weight:600;}
@@ -99,10 +105,10 @@ h1 { font-family:var(--serif); font-size:57px; line-height:1.35; letter-spacing:
 footer { margin-top:52px; border-top:3px double var(--ink); padding-top:18px; font-size:12px; letter-spacing:.06em; color:var(--sub); text-align:center;}
 footer p { margin-bottom:7px;}
 @media (max-width:720px) {
-.brand { font-size:20px; letter-spacing:.2em; text-indent:.2em;}
-.vtext { display:none;}
-h1 { font-size:34px; letter-spacing:.03em; margin:20px 0 10px;}
-.sub { font-size:15px;}
+.toc .lead h1 { font-size:20px;}
+.titem .name { font-size:13.5px;}
+.titem .one { font-size:10px;}
+.titem .num { font-size:19px;}
 .points { padding:20px 18px 12px;}
 .points li { font-size:15px;}
 .card .label { font-size:10px; letter-spacing:.1em; gap:10px;}
@@ -120,24 +126,51 @@ h1 { font-size:34px; letter-spacing:.03em; margin:20px 0 10px;}
 .honest { text-align:left;}
 footer { text-align:left;}
 }
+@media (min-width:721px){
+.toc { padding:0 44px;}
+.toc .lead h1 { font-size:31px;}
+.titem .name { font-size:19px;}
+.titem .one { font-size:12.5px;}
+}
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q47YB1JE17"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-Q47YB1JE17',{anonymize_ip:true});</script>
 </head>
 <body>
-<div class="wrap">
 
-<header>
-<div class="brand">レイクラム買う側観測所 <span>買う側のための、買い物の予報と注意報</span></div>
-<span class="vtext">テレビ売り切れ注意報</span>
-<span class="vtext l">テレビ売り切れ注意報</span>
-<h1>買う前に見る、買い物の予報。</h1>
-<p class="sub">売り切れる前に、値上がる前に、終わる前に。買う側にだけ、先に知らせる。</p>
-<div class="meta">
-<span>発表：2026年12月6日</span>
-<span>観測：レイクラム（自社観測・一次情報）</span>
-<span>個人情報は集めません／情報は全員に同時公開</span>
-</div>
-</header>
+<!-- ===== 目次（ファーストビュー） ===== -->
+<section class="toc">
+  <div class="topbar">
+    <span class="logo">買い物の予報</span>
+    <span class="credit">by レイクラム</span>
+  </div>
+  <div class="lead">
+    <h1>今週の買い物は、<br>テレビに出る前に見る。</h1>
+    <span class="wk">今週の目次</span>
+  </div>
+  <div class="tgrid">
+    <a class="titem big" href="urikire.html">
+      <img src="img/bearista.jpg" alt="米国スターバックス「ベアリスタ」2026年復刻の実物">
+      <span class="chip">注意報</span>
+      <div class="bar"><span class="num">1</span><div class="txt"><p class="name">復刻「ベアリスタ」</p><p class="one">米国で即完売 ― 放送前に買うなら今</p></div></div>
+    </a>
+    <a class="titem" href="urikire.html">
+      <img src="img/buttertteok.jpg" alt="韓国で話題の餅スイーツ「バタートック」の実物">
+      <span class="chip">注意報</span>
+      <div class="bar"><span class="num">2</span><div class="txt"><p class="name">韓国の「バタートック」</p><p class="one">韓国で600万個。テレビに出る前に知らせる</p></div></div>
+    </a>
+    <a class="titem" href="gyakuhiki.html">
+      <img src="img/akabako.jpg" alt="牛乳石鹸 カウブランド赤箱ビューティクリームの実物">
+      <span class="chip plain">買わなくていい</span>
+      <div class="bar"><span class="num">3</span><div class="txt"><p class="name">テレビに出た「赤箱」</p><p class="one">定価770円 → 998〜1,760円に。今は買わなくていい</p></div></div>
+    </a>
+  </div>
+  <div class="tocfoot">
+    <span>売り切れる前に、値上がる前に</span>
+    <span>個人情報は集めません</span>
+  </div>
+</section>
+
+<div class="wrap">
 
 <section class="points">
 <h2>この先のポイント</h2>
