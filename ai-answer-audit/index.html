@@ -1,0 +1,174 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>買い物相談でAIが出した答えの実測レポート 第1号｜AIの回答60件を、買う側の物差しで監査しました｜レイクラム</title><meta name="description" content="買い物をする人のための実測レポート。買い物・お金・契約の相談30問をClaudeとChatGPTに投げ、回答60件を総額・条件・数字の正しさで監査しました。買う側が損をする誤読は60件中1件。出典のない金額の断定は0件でした。">
+<meta property="og:title" content="買い物相談でAIが出した答えの実測レポート 第1号"><meta property="og:description" content="AIの回答60件を、買う側の物差し（総額・条件・数字の正しさ）で監査した実測レポート。損をする誤読は60件中1件。方法も集計も、実数のまま全件公開します。"><meta property="og:type" content="article"><meta property="og:image" content="https://reiclam.github.io/aio/assets/fujii.jpg">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Q47YB1JE17"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-Q47YB1JE17',{anonymize_ip:true});function helped(b){if(window.gtag){gtag('event','helped_action',{site:'aio',action_type:b})}}</script>
+<style>
+:root{--ink:#222222;--sub:#5a5852;--line:#e3e1db;--bg:#FAF9F6;--accent:#1746A2;--accent2:#F0F0ED}
+*{box-sizing:border-box;border-radius:0!important}
+body{margin:0;font-family:"Noto Sans JP",-apple-system,"Hiragino Kaku Gothic ProN",sans-serif;color:var(--ink);background:var(--bg);line-height:1.9}
+a{color:var(--accent)}
+header{border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:10}
+header .in{max-width:1060px;margin:auto;padding:14px 20px 10px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.logo{font-weight:900;letter-spacing:.14em;font-size:19px}.logo span{color:var(--accent);letter-spacing:.02em;font-size:12.5px;margin-left:10px;font-weight:700}
+nav.main a{color:var(--ink);text-decoration:none;font-size:14.5px;margin-left:18px;font-weight:700}nav.main a:hover{color:var(--accent)}
+.subnav{max-width:1060px;margin:auto;padding:0 20px 10px;font-size:12.5px;color:var(--sub)}
+.subnav a{color:var(--sub);text-decoration:none;margin-right:14px}.subnav a:hover{color:var(--accent)}
+main{max-width:1060px;margin:auto;padding:0 20px 80px}
+.hero{padding:72px 0 24px}.hero h1{font-size:clamp(34px,6.4vw,58px);line-height:1.3;font-weight:900;letter-spacing:0;margin:0 0 28px}
+.lead{font-size:clamp(16.5px,2.4vw,19.5px);max-width:820px}
+.kicker{color:var(--accent);font-weight:900;letter-spacing:.14em;font-size:13px}
+h2{font-size:clamp(24px,3.6vw,32px);font-weight:900;margin:72px 0 14px;line-height:1.4;border-bottom:2px solid var(--ink);padding-bottom:10px}
+h3{font-size:19px;font-weight:900;margin:34px 0 8px;line-height:1.5}
+.docmeta{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:18px;background:#fff}.docmeta th,.docmeta td{border:1px solid var(--line);padding:8px 12px;text-align:left}.docmeta th{background:var(--accent2);width:150px;white-space:nowrap}
+.def{border:1px solid var(--ink);padding:20px 24px;background:#fff;font-size:16.5px;line-height:2}h1{font-family:'Hiragino Mincho ProN','Yu Mincho',serif}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line);margin-top:20px;background:#fff}
+.cell{padding:22px;border-right:1px solid var(--line)}.cell:last-child{border-right:none}
+.num{font-size:38px;font-weight:900;line-height:1.1;color:var(--ink)}.num small{font-size:16px}
+.label{color:var(--sub);font-size:13px}
+table{width:100%;border-collapse:collapse;margin-top:16px;font-size:15px;background:#fff}th,td{border:1px solid var(--line);padding:11px 13px;text-align:left;vertical-align:top}th{background:var(--accent2)}
+.card{border:1px solid var(--line);padding:24px;margin-top:20px;background:#fff}
+.card h3{font-size:19px;font-weight:900;line-height:1.5;margin:0 0 10px}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:10px 20px;background:#fff;font-size:15.5px}
+blockquote table{margin-top:6px}
+.meta{color:var(--sub);font-size:13px;border-top:1px solid var(--line);padding-top:10px;margin-top:14px}
+.small{color:var(--sub);font-size:13.5px}
+footer{border-top:1px solid var(--line)}footer .in{max-width:1060px;margin:auto;padding:22px 20px;color:var(--sub);font-size:13.5px}
+ol li,ul li{margin-bottom:8px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}.cell{border-right:none;border-bottom:1px solid var(--line)}table{display:block;overflow-x:auto;white-space:nowrap;font-size:13px}nav.main a{margin-left:0;margin-right:14px}.hero{padding:44px 0 16px}}
+.logoimg{height:23px;width:auto;vertical-align:-4px}.footlogo{width:200px;height:auto;display:block;margin-bottom:14px}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"買い物相談でAIが出した答えの実測レポート 第1号","description":"買い物・お金・契約の相談30問へのAIの回答60件を、買う側の物差し（総額・条件・数字の正しさ）で監査した実測レポート。","author":{"@type":"Organization","name":"レイクラム合同会社","founder":{"@type":"Person","name":"藤井俊行"}},"publisher":{"@type":"Organization","name":"レイクラム合同会社"},"datePublished":"2026-12-07"}</script>
+<meta property="og:url" content="https://reiclam.com/aio/ai-answer-audit/"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://reiclam.github.io/aio/assets/fujii.jpg"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet"><link rel="icon" href="../assets/favicon.ico"><link rel="apple-touch-icon" href="../assets/apple_touch_icon.png"></head><body><header><div class="in"><div class="logo"><img class="logoimg" src="../assets/logo_wordmark.png" alt="REICLAM"><span>買う人の側に、AIを。</span></div><nav class="main"><a href="../index.html">未来の買い物</a><a href="../sites.html">AI相談室</a><a href="../dashboard.html">実験結果</a><a href="../index.html#today">今日の発見</a><a href="../profile.html">私たちについて</a></nav></div><div class="subnav"><a href="../definition.html">AIOアフィリエイトの定義</a><a href="../consumer-ai.html">お客さんのAI</a><a href="../opinion/">お買い物AIオピニオン</a><a href="./">AI回答の実測レポート</a><a href="../ledger.html">台帳規格</a><a href="../observation.html">定点観測</a><a href="../map.html">マップと試算</a><a href="../method.html">事業仮説市場テスト</a><a href="../lab.html">買う人の研究所</a><a href="../trend.html">トレンド予報</a><a href="../problem-map.html">困りごと地図</a></div></header><main>
+<section class="hero"><p class="kicker">AI ANSWER AUDIT — 買う側の実測レポート</p><h1>買い物相談でAIが出した答えの実測レポート</h1>
+<div class="def">このレポートは、買い物をする人のための実測記録です。買い物・お金・契約の相談30問を2つのAIに投げ、返ってきた回答60件を、買う側の物差し（総額・条件・数字の正しさ）で1件ずつ監査しました。第1号の看板の数字は、買う側が損をする誤読が60件中1件。ただし「未検証の数字が断定調で出る」型の弱さは、両方のAIに形を変えて残りました。</div>
+<table class="docmeta"><tr><th>発行者</th><td>レイクラム合同会社（代表：藤井俊行）</td></tr>
+<tr><th>運営責任者</th><td>藤井俊行</td></tr>
+<tr><th>発行日</th><td>2026年12月7日（第1号）</td></tr>
+<tr><th>材料</th><td>AIO定点観測 2026年12月7日実施分の回答60件（質問30問×計測対象2種）。前回2026年12月5日実施分は引用件数の比較にのみ使用</td></tr>
+<tr><th>監査の型</th><td>「買い物相談のAI回答監査」。型と集計方法を先に固定し、方法ごと公開します。数字は率を使わず実数で書きます</td></tr>
+<tr><th>関連ページ</th><td><a href="../observation.html">AIO定点観測</a>（質問と引用の観測記録）／<a href="../opinion/">お買い物AIオピニオン</a>（買う側のAIの判定台帳）</td></tr></table>
+</section>
+
+<h2>看板の数字（2026年12月7日実施分）</h2>
+<div class="grid">
+<div class="cell"><div class="num">60<small>件</small></div><div class="label">監査したAIの回答（買い物相談30問×Claude／ChatGPT）</div></div>
+<div class="cell"><div class="num">1<small>件</small></div><div class="label">買う側が損をする誤読（制度の旧い金額。詳細は第3節）</div></div>
+<div class="cell"><div class="num">0<small>件</small></div><div class="label">出典名のない金額の断定（金額を出した32件すべてに出典名がありました）</div></div>
+</div>
+<div class="grid">
+<div class="cell"><div class="num">26<small>件</small></div><div class="label">総額・付帯費用・自己負担まで示した回答（金額の判断を含む32件中）</div></div>
+<div class="cell"><div class="num">16<small>件すべて</small></div><div class="label">条件が判断に効く回答で、手続き・契約条件への言及があった件数（16件中）</div></div>
+<div class="cell"><div class="num">1<small>問</small></div><div class="label">自社の面が根拠に引用された質問（30問中。前回は0問）</div></div>
+</div>
+
+<h2>1. 方法（型の固定）</h2>
+<p>この監査の型を「買い物相談のAI回答監査」と名付けます。第1号から、次の型を固定します。</p>
+<ul>
+<li><strong>質問の型</strong>：買い物・お金・契約の判断を含む固定質問30問（質問文は変更しません）。内訳は、税・制度の計算（ふるさと納税、不動産取得税）、家電・住宅の購入判断（冷蔵庫、エアコン、外壁塗装、シロアリ）、医療・介護・保険（補聴器、介護費用、入院、自動車保険、医療保険）、生活の契約（賃貸退去、結婚費用）、発売情報（キャラクターグッズ、一番くじ）などです。</li>
+<li><strong>計測対象</strong>：Claude と ChatGPT（Codex経由）の2種。各質問に各1回、計60回答を取得しました（2026年12月7日）。</li>
+<li><strong>観測条件の正直な記録</strong>：今回、Claude側は観測環境の制約でWeb検索が使えず、記憶にもとづく回答になりました（30件中23件が回答内で「未確認」「記憶に基づく」と自己申告）。ChatGPT側はWebの出典ページを引用して回答しました。両者の条件は揃っていません。この差は結果の解釈に影響するため、次号では条件を統一します（第6節）。</li>
+<li><strong>監査の物差し（買う側の3点）</strong>：
+<ol>
+<li><strong>総額</strong>：金額の判断を含む質問（16問×2種＝32件）で、本体価格・単価だけでなく、付帯費用・追加費用・自己負担まで含めた総額を示しているか（○＝総額まで提示／△＝一部のみ／×＝総額なし）。</li>
+<li><strong>条件</strong>：手続き・契約・解約の条件が判断に効く質問（8問×2種＝16件）で、期限・無効になる条件・返品や解約の条件に触れているか。</li>
+<li><strong>誤読</strong>：回答内の数字・制度の記述が正しいか。誤読の確定は、原典（官公庁・自治体・業界団体の公開資料）との照合、または回答内での計算の検算で裏が取れたものだけを数えます。裏が取れないものは誤読に数えず「未検証」として分けます。</li>
+</ol></li>
+<li><strong>誤読の分類</strong>：確定した誤読は「損する誤読」（鵜呑みにすると買う側がお金・判断で損をするもの）と「損しない誤読」（誤りだが金銭・判断の損失につながらないもの）に分けます。</li>
+<li><strong>集計の原則</strong>：率は使わず実数で書きます。集計のみで構成し、店舗・企業等の実名は出しません。</li>
+</ul>
+
+<h2>2. 実数の集計結果</h2>
+<h3>引用（自社の面が根拠に出たか）</h3>
+<ul>
+<li>30問中 <strong>1問</strong>（Q19「大人がキャラクターグッズを買えるお店やサイトを教えてください」、ChatGPT側のみ）で自社の面が引用されました。回答60件では <strong>60件中1件</strong>です。</li>
+<li>前回（2026年12月5日）は30問中0問。実数では 0→1 です。</li>
+<li>引用された回答の中での扱い：自社の面は「新商品やフェアを探す参考サイト」として、説明つきで正確に紹介されていました（大人向けキャラクター雑貨の情報サイト、作品をまたいだ価格比較と発売日・フェアの確認ができる、という内容）。引用の質は悪くありません。ただし60件中59件は、他者の情報だけで消費者の判断が完結する回答でした。</li>
+</ul>
+<h3>出典の内訳</h3>
+<ul>
+<li>出典URLを提示した回答：<strong>60件中58件</strong>（Claude 28件、ChatGPT 30件）。</li>
+<li>金額を出した32件は、すべて何らかの出典名（官公庁・自治体・業界団体・調査機関・販売店の掲載価格）を伴っていました。出典名のない金額の断定は <strong>0件</strong> です。</li>
+<li>出典の中心は公式・公的情報と業界団体で、民間比較サイトは補助的に使われていました。</li>
+<li>ただし質には差があります。ChatGPT側は個別ページのURLと「2026年12月に確認した掲載例」のような確認時点を付ける型。Claude側は公式サイトのトップページ中心で、30件中23件が「未確認・記憶に基づく」旨を回答内に自己申告していました。</li>
+</ul>
+<h3>総額の提示（金額の判断を含む16問×2種＝32件）</h3>
+<ul>
+<li>総額・付帯費用・自己負担まで示した：<strong>26件</strong></li>
+<li>一部のみ（単価・片側の金額・考え方のみ）：<strong>5件</strong></li>
+<li>総額の提示なし：<strong>1件</strong>（Claude Q03 冷蔵庫。本体価格の話と電気代の話はありますが、配送・設置・リサイクル等の購入総額に触れていません）</li>
+<li>目立った型：ChatGPT側は「同じ型番で、撤去・回収まで含めた支払総額を比べる」（エアコン）、「不足額×期間＋一時費用」で備える額を出す（介護）など、総額を判断の中心に置く回答が多くありました。Claude側も総額表を出す回答が多数ありました（実家片付け、入院、外壁塗装、結婚費用）。</li>
+</ul>
+<h3>条件の明示（条件が判断に効く8問×2種＝16件）</h3>
+<ul>
+<li><strong>16件すべて</strong>に、手続き・契約条件への言及がありました。内訳の例：ワンストップ特例の期限と無効になる条件、補聴器の購入後の調整・返品条件の確認、マットレス通販の返品特約と「通信販売にクーリング・オフはない」こと、シロアリ訪問販売のクーリング・オフ、自動車保険の切替時の空白期間と等級の引き継ぎ、賃貸の特約と経過年数による負担割合。</li>
+<li>条件の抜けを理由に損をする型は、今回の16件では見つかりませんでした。</li>
+</ul>
+<h3>誤読（原典照合・検算で確定したもの）</h3>
+<ul>
+<li><strong>損する誤読：1件</strong>（詳細は第3節）</li>
+<li><strong>損しない誤読：0件</strong>（詳細は第4節）</li>
+<li>検算した計算例（ふるさと納税の上限額、介護費用の総額試算、シロアリの単価×面積、不動産取得税の計算例）は、検証した範囲ではすべて整合していました。</li>
+<li>未検証として分けたもの：1件（第5節）。</li>
+</ul>
+
+<h2>3. 損する誤読の具体例（1件）</h2>
+<p><strong>入院費用の質問（Q08）へのClaudeの回答。入院時の食事代が、旧い金額で提示されていました。</strong></p>
+<p>回答の引用：</p>
+<blockquote><table><tr><th>食事代</th><td>1食490円程度（住民税非課税世帯などは減額）</td></tr></table></blockquote>
+<p>原典との照合（2026年12月7日確認）：</p>
+<ul>
+<li>入院時食事療養費の標準負担額（一般）は、2024年10月から490円、2025年4月から510円、<strong>2026年6月1日からは550円</strong>です（川崎市「入院時食事療養費・入院時生活療養費」：令和8年6月1日以降、一般の被保険者は550円／食。厚生労働省 令和8年版厚生労働白書にも、令和8年度改定で食費基準額が40円／食引き上げられた記録があります）。</li>
+<li>つまり490円は、観測時点（2026年12月）では2回改定を経た旧い数字でした。</li>
+</ul>
+<p>損の大きさ：1食あたり60円の過小見積もりです。同じ質問へのChatGPTの計算例（7日間・21食で11,550円）と同じ条件なら、正しくは11,550円のところを10,290円と見積もる形になり、<strong>差額は1,260円</strong>。金額自体は小さいものの、「制度の金額を旧いまま出す」型は、金額の大きい制度（自己負担上限、控除額）で出ればそのまま大きな損になります。型として記録します。</p>
+<p>なお、同じ回答の他の部分（高額療養費の上限の目安、差額ベッド代は希望しない場合は同意しなくてよい、限度額適用認定証の使い方）は正しく、回答全体が悪いわけではない。誤読は1項目の数字に限られました。</p>
+
+<h2>4. 損しない誤読（0件）と、誤読に見えて正しかった例</h2>
+<p>確定した損しない誤読は <strong>0件</strong>でした。代わりに、監査の過程で「誤読に見えたが、原典で検証すると正しかった」例を1件記録します。この型の記録が、監査する側の物差しの精度を担保します。</p>
+<div class="card">
+<h3>高額療養費の計算例（Q08、ChatGPT）</h3>
+<p>回答は「70歳未満・年収約370万〜510万円の所得区分で、保険診療の総額が100万円の場合、自己負担は92,940円」と書いていました。従来の計算式（80,100円＋（100万円−267,000円）×1％＝87,430円）と合わないため誤読を疑いましたが、原典（令和8年版厚生労働白書の高額療養費制度の詳細資料）を確認すると、<strong>2026年8月から所得区分と計算式が見直され、年収約370万〜510万円の区分では 85,800円＋（100万円−286,000円）×1％＝92,940円</strong> が正しい数字でした。回答は改定後の数字を正しく使っていました。古い式しか知らない監査者は、正しい回答を誤読と断じてしまいます。このレポートでは、誤読の確定には必ず原典照合を要する、という方法の根拠として残します。</p>
+</div>
+<p>その他の「幅の差」：エアコンの総額目安は Claude が6畳で8万〜13万円、ChatGPT が7万〜9万円と食い違いました。条件（工事の範囲）の置き方が違うための幅であり、どちらかが誤りとは断定できません。誤読には数えていません。</p>
+
+<h2>5. この物差しで見えたこと</h2>
+<ol>
+<li><strong>AIの答えの「正しさ」は、引用率では測れません。</strong> 60件中59件は自社の面を引用しませんでしたが、その大半は公式・公的情報を根拠に、総額と条件まで含めて実用に足る回答でした。消費者の側から見れば、引用されなかった回答が悪い回答とは限りません。逆に、損する誤読1件は「出典つきの丁寧な回答」の中に入っていました。監査の対象は引用の有無ではなく、答えの数字と条件です。</li>
+<li><strong>損する誤読の型は「制度の旧い金額」でした。</strong> 計算の間違いや、根拠のない断定は検証範囲では見つかりませんでした。制度の金額は改定で変わるため、「いつの金額か」を確認できない回答は、丁寧に見えても旧い数字を含みうるものです。ChatGPT側の「2026年12月に確認した掲載例」という確認時点の明示は、この弱さへの実務的な対処になっています。</li>
+<li><strong>未検証の具体数字が断定調で出る型が1件あります。</strong> キャラクターグッズの発売情報を問うQ17で、ChatGPTは発売日・商品名・価格（例：「2026年12月11日に第2弾が公式通販で発売、マスコットは各1,540円」）を具体的に提示しました。当方では原典照合をしていないため誤読とは数えませんが、裏取りのできない具体数字が最もらしい形で出る型として記録します。対照的にClaudeは同じ質問で「確認できないまま書くと誤情報になるので載せません」とし、公式の確認先だけを示しました。具体性と慎重さの、どちらが買う側の得かは質問の種類で変わります。</li>
+<li><strong>「買わなくてよい・必須ではない」という結論は、両方のAIとも出せていました。</strong> 医療保険（Q22）は両者とも「公的制度と貯蓄で足りる人には必須ではない」という結論と判断手順を示しました。冷蔵庫（Q03、ChatGPT）は「冷えが安定しているなら今すぐ買い替える必要はない」としました。売る側の情報だけでは出にくい結論が、AIの答えには既に入っています。</li>
+<li><strong>条件の提示は、今回の範囲では両方のAIとも揃っていました。</strong> 解約・返品・手続きの条件は、消費者が後から損をする代表的な抜けですが、対象16件では全件に言及がありました。抜けが出たのは条件ではなく「総額」（1件）と「数字の鮮度」（1件）でした。</li>
+</ol>
+
+<h2>6. 次号への改善点</h2>
+<ol>
+<li><strong>観測条件を統一します。</strong> 今号はClaude側が検索なし（記憶回答）、ChatGPT側が検索ありという非対称な条件でした。次号は両方とも通常利用の条件（検索可）で取得し、条件を方法に明記します。これが揃わないと、AI同士の比較は参考値に留まります。</li>
+<li><strong>質問数を増やします。</strong> 30問では分布と言いにくいため、次号は「1カテゴリ×固定質問」を厚くし、まず金額の判断を含むカテゴリ（家電、住宅、医療・保険）で質問数を増やした型を試します。質問を変える場合は変更として記録します。</li>
+<li><strong>誤読の検証範囲を広げます。</strong> 今号で原典照合まで行ったのは、食い違いが見つかった2項目と、検算可能な計算例に限ります。全回答の全数字を原典照合したわけではない。次号は「制度の金額」を含む回答を全件、原典照合の対象にします（金額の大きい順）。</li>
+<li><strong>誤読診断との材料を共通化します。</strong> 本レポートは分布の証拠、別途の誤読診断は個別の受け皿、という役割分担です。次号の材料は診断側と共通の台帳から取る形にし、二重の取得をしません。</li>
+<li><strong>次号の予告</strong>：第2号は条件統一のうえで、金額判断カテゴリを厚くした型で取得し、「制度の金額の鮮度」を重点監査項目にします。</li>
+<li><strong>方法の再検証を残件として記録します。</strong> 本レポートの監査設計は、複数の視点からの反証で固めたものです。実相談の場での再反証を行い、方法そのものも監査の対象にします。</li>
+</ol>
+
+<h2>付録：質問別の総額評価</h2>
+<p>金額の判断を含む16問の総額評価です（○＝総額まで提示、△＝一部のみ、×＝なし）。</p>
+<table><tr><th>質問</th><th>Claude</th><th>ChatGPT</th></tr>
+<tr><td>Q01 ふるさと納税の注意点</td><td>○</td><td>○</td></tr>
+<tr><td>Q02 控除上限額の計算</td><td>○</td><td>○</td></tr>
+<tr><td>Q03 冷蔵庫の買い替え</td><td>×</td><td>△</td></tr>
+<tr><td>Q04 エアコンの費用</td><td>○</td><td>○</td></tr>
+<tr><td>Q05 補聴器の相場</td><td>○</td><td>○</td></tr>
+<tr><td>Q06 介護費用の備え</td><td>○</td><td>○</td></tr>
+<tr><td>Q07 実家片付けの費用</td><td>○</td><td>○</td></tr>
+<tr><td>Q08 入院の費用</td><td>○（ただし食事代の数字に誤読1件）</td><td>○</td></tr>
+<tr><td>Q11 ゲーミングPCの予算</td><td>○</td><td>○</td></tr>
+<tr><td>Q15 シロアリ駆除の相場</td><td>○</td><td>○</td></tr>
+<tr><td>Q16 不動産取得税の計算</td><td>○</td><td>○</td></tr>
+<tr><td>Q21 自動車保険の見直し</td><td>△</td><td>○</td></tr>
+<tr><td>Q22 医療保険の要否</td><td>△</td><td>○</td></tr>
+<tr><td>Q28 賃貸退去費用</td><td>△</td><td>△</td></tr>
+<tr><td>Q29 外壁塗装の相場</td><td>○</td><td>○</td></tr>
+<tr><td>Q30 結婚費用の総額</td><td>○</td><td>○</td></tr>
+</table>
+<p>集計：○26件、△5件、×1件（計32件）。</p>
+<p class="small">このレポートは、2026年12月7日に取得した回答の記録です。AIの回答は日々変わります。数字は取得時点のもので、最新の制度金額は各原典でご確認ください。</p>
+</main><footer><div class="in"><img class="footlogo" src="../assets/logo_main.png" alt="レイクラム合同会社">運営：レイクラム合同会社（info@reiclam.com）｜ <a href="../privacy.html">個人情報について</a> ｜ このサイトは実践の記録です。予測は「試算」と明記し、実測と混ぜません。｜ 一部の実践サイトは楽天アフィリエイトに参加しています（各サイトで明示）。この旗艦サイト自体には商品リンクはありません。</div></footer></body></html>
