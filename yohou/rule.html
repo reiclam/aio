@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>判定のルール｜判定規程v2.0要約｜レイクラム買う側観測所</title>
+<meta name="description" content="トレンド予報の判定規程v2.0の一般向け要約。120日の窓、L2以上が的中、証拠の等級、迷ったら自社に不利に倒す。">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#faf7f1">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="買い物の予報">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Q47YB1JE17"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-Q47YB1JE17',{anonymize_ip:true});</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;border-radius:0!important}
+:root{--ink:#1a1815;--sub:#6f695d;--hair:#ddd5c6;--cream:#faf7f1;--bronze:#8c6a3f;--red:#b3001b;
+--serif:"Hiragino Mincho ProN","Hiragino Mincho Pro","YuMincho","Yu Mincho","Noto Serif JP","MS PMincho",serif;
+--sans:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif}
+body{font-family:var(--sans);color:var(--ink);background:#fff;line-height:1.8}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px 72px}
+a{color:#1746A2}
+header{position:relative;text-align:center;padding:26px 0 20px;border-top:3px solid var(--ink);border-bottom:1px solid var(--ink);box-shadow:0 4px 0 -3px var(--ink);margin-top:10px}
+.brand{font-family:var(--serif);font-size:24px;letter-spacing:.26em;font-weight:600;text-indent:.26em}
+.brand a{color:var(--ink);text-decoration:none}
+.brand span{display:block;font-family:var(--sans);font-weight:400;font-size:10px;letter-spacing:.22em;color:var(--sub);margin-top:6px}
+h1{font-family:var(--serif);font-size:42px;line-height:1.4;letter-spacing:.04em;margin:22px 0 10px;font-weight:600}
+.sub{font-family:var(--serif);font-size:16.5px;letter-spacing:.06em;color:#33302a}
+.meta{margin-top:16px;padding-top:11px;border-top:1px solid var(--hair);font-size:11px;letter-spacing:.12em;color:var(--sub);display:flex;gap:20px;flex-wrap:wrap;justify-content:center}
+nav.pages{margin:18px 0 0;font-size:12.5px;letter-spacing:.06em;text-align:center}
+nav.pages a{margin:0 8px;white-space:nowrap}
+.sec{margin-top:48px}
+.sec-head{display:flex;flex-direction:column;gap:3px;border-bottom:3px double var(--ink);padding-bottom:10px;margin-bottom:24px}
+.sec-head h2{font-family:var(--serif);font-size:28px;font-weight:600;letter-spacing:.08em}
+.sec-head p{order:-1;font-size:11px;letter-spacing:.22em;color:var(--bronze)}
+p.lead{font-size:15.5px;margin:14px 0}
+table{width:100%;border-collapse:collapse;font-size:13.5px;margin:10px 0 8px}
+th{font-size:11px;letter-spacing:.12em;text-align:left;border-top:2px solid var(--ink);border-bottom:1px solid var(--ink);padding:8px 8px;white-space:nowrap}
+td{border-bottom:1px solid var(--hair);padding:8px;vertical-align:top}
+td.no{font-family:var(--serif);font-weight:600;white-space:nowrap}
+td img.thumb{width:86px;height:64px;object-fit:cover;display:block}
+.chip{background:var(--ink);color:#fff;padding:2px 10px;font-size:10.5px;font-weight:700;letter-spacing:.18em;white-space:nowrap}
+.chip.red{background:var(--red)}
+.chip.plain{background:#fff;color:var(--ink);border:1px solid var(--ink)}
+.note{font-size:12.5px;color:#4c473f;margin-top:10px}
+.honest{margin-top:48px;background:var(--cream);padding:26px 30px;text-align:center}
+.honest .nums{font-size:14px;font-weight:700;letter-spacing:.08em}
+.honest .nums b{font-family:var(--serif);font-size:24px;font-weight:600}
+.honest p{margin-top:10px;font-size:13.5px;color:#33302a}
+.types{border-top:1px solid var(--ink)}
+.types .row{display:flex;justify-content:space-between;gap:14px;padding:13px 4px;border-bottom:1px solid var(--hair);font-size:14px;align-items:baseline}
+.types .row b{font-family:var(--serif);font-weight:600;font-size:16px}
+.types .st{font-size:11px;font-weight:700;letter-spacing:.18em;white-space:nowrap;color:var(--bronze)}
+.rulebox{background:var(--cream);padding:22px 26px;margin:16px 0}
+.rulebox h3{font-family:var(--serif);font-size:19px;margin-bottom:8px}
+footer{margin-top:52px;border-top:3px double var(--ink);padding-top:18px;font-size:12px;letter-spacing:.06em;color:var(--sub);text-align:center}
+footer p{margin-bottom:7px}
+.tw{overflow-x:auto}
+@media (max-width:720px){h1{font-size:29px}.brand{font-size:18px}table{font-size:12.5px}td img.thumb{width:64px;height:48px}.honest{text-align:left}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="brand"><a href="index.html">レイクラム買う側観測所</a><span>買う側のための、買い物の予報と注意報</span></div>
+<h1>判定のルール</h1>
+<p class="sub">予報の当たり・はずれは、この物差しだけで決めます。</p>
+<div class="meta"><span>発表：2026年12月6日</span><span>観測：レイクラム（自社観測・一次情報）</span><span>個人情報は集めません／情報は全員に同時公開</span></div>
+</header>
+<nav class="pages"><a href="index.html">トップ</a><a href="urikire.html">予報台帳</a><a href="gyakuhiki.html">逆引き</a><a href="kekka.html">答え合わせ</a><a href="types.html">注意報の種類</a><a href="rule.html">判定のルール</a><a href="about.html">観測所について</a></nav>
+
+<section class="sec">
+<div class="sec-head"><h2>判定規程v2.0の、一般向け要約</h2><p>条文の原本は運用側に保管し、改訂は遡って適用しません</p></div>
+<div class="rulebox"><h3>何を予報するのか</h3>
+<p>登録した兆しが、登録日から120日以内に、地上波・BSのニュース・情報番組で紹介されるかどうか。指標の正式な名前は「120日以内テレビ報道到達率」です。</p></div>
+<div class="rulebox"><h3>「紹介された」と数える基準</h3>
+<p>番組内での扱いを3段階に分けます。L1＝言及（60秒未満）は数えません。L2＝紹介（60秒以上）と、L3＝特集（3分以上の独立コーナー、または主題）が「的中」です。同じメーカーの別の商品、似た商品、カテゴリの一般論、背景に映っただけのものは、的中にしません。CM・通販・PR枠は対象外です。</p></div>
+<div class="rulebox"><h3>証拠の残し方</h3>
+<p>判定には証拠が要ります。放送局・番組名・放送日・コーナー名・到達レベル・確認方法・判定日を台帳に記録します。証拠の確かさはA（公式情報で内容を確認）／B（番組表と第三者の記録）／C（視聴者の投稿のみ）の3段階で、Cだけのものは未確認として数えません。</p></div>
+<div class="rulebox"><h3>確率の宣言と、第0期</h3>
+<p>2026年12月3日以降の登録は、登録の時点で到達確率（30%／50%／70%／90%のいずれか）を宣言し、後から変えません。あわせて、対象番組で過去180日に紹介実績がないことを事前に確認します。2026年11月29日〜12月2日の登録19件は「第0期」で、宣言も事前確認も始める前だったため、後付けはしていません。</p></div>
+<div class="rulebox"><h3>境界の決め方</h3>
+<p>121日目以降の紹介は「期限後到達」として別に記録し、的中にはしません。再放送は初回の放送日で数えます。自社が働きかけた結果の紹介は無効です。そして、迷ったら自社に不利な側に倒します。</p></div>
+<div class="rulebox"><h3>到達率の出し方</h3>
+<p>分母は「判定が確定した件数」だけです。判定待ちは入れません。確定が0件の間は、率を出さず「算出前」と表示します。いまがその状態です。</p></div>
+</section>
+
+<footer>
+<p><a href="index.html">トップ</a>｜<a href="urikire.html">テレビ売り切れ注意報（予報台帳）</a>｜<a href="gyakuhiki.html">テレビ到達の逆引き</a>｜<a href="kekka.html">答え合わせ</a>｜<a href="types.html">注意報の種類</a>｜<a href="rule.html">判定のルール</a>｜<a href="about.html">観測所について</a></p>
+<p>このサイトは個人情報を集めません。情報は全員に同時公開し、先行販売はしません。</p>
+<p>運営：レイクラム（買う側の観測所）／お金の出どころは売る側へのデータ販売で、買う側は無料です。</p>
+</footer>
+</div>
+</body>
+</html>
