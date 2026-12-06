@@ -78,7 +78,7 @@
   "timing_records": {
    "label": "放送タイミングの実測",
    "unit": "件",
-   "value": 1,
+   "value": 2,
    "source": "broadcast_timing.md の記録セクション（価格・在庫の実記録があるものだけ）"
   },
   "timing_targets": {
