@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>会社の方へ ― 観測データと診断｜レイクラム買う側観測所</title>
+<meta name="description" content="レイクラム買う側観測所の観測データと診断のご案内。予報24件・逆引き49件の実数と、逆引き台帳の見本をそのまま公開しています。判定確定は0件、到達率は算出前です。">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#faf7f1">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="買い物の予報">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;border-radius:0!important}
+:root{--ink:#1a1815;--sub:#6f695d;--hair:#ddd5c6;--cream:#faf7f1;--bronze:#8c6a3f;--red:#b3001b;
+--serif:"Hiragino Mincho ProN","Hiragino Mincho Pro","YuMincho","Yu Mincho","Noto Serif JP","MS PMincho",serif;
+--sans:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif}
+body{font-family:var(--sans);color:var(--ink);background:#fff;line-height:1.8}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px 72px}
+a{color:#1746A2}
+header{position:relative;text-align:center;padding:26px 0 20px;border-top:3px solid var(--ink);border-bottom:1px solid var(--ink);box-shadow:0 4px 0 -3px var(--ink);margin-top:10px}
+.brand{font-family:var(--serif);font-size:24px;letter-spacing:.26em;font-weight:600;text-indent:.26em}
+.brand a{color:var(--ink);text-decoration:none}
+.brand span{display:block;font-family:var(--sans);font-weight:400;font-size:10px;letter-spacing:.22em;color:var(--sub);margin-top:6px}
+h1{font-family:var(--serif);font-size:42px;line-height:1.4;letter-spacing:.04em;margin:22px 0 10px;font-weight:600}
+.sub{font-family:var(--serif);font-size:16.5px;letter-spacing:.06em;color:#33302a}
+.meta{margin-top:16px;padding-top:11px;border-top:1px solid var(--hair);font-size:11px;letter-spacing:.12em;color:var(--sub);display:flex;gap:20px;flex-wrap:wrap;justify-content:center}
+nav.pages{margin:18px 0 0;font-size:12.5px;letter-spacing:.06em;text-align:center}
+nav.pages a{margin:0 8px;white-space:nowrap}
+.sec{margin-top:48px}
+.sec-head{display:flex;flex-direction:column;gap:3px;border-bottom:3px double var(--ink);padding-bottom:10px;margin-bottom:24px}
+.sec-head h2{font-family:var(--serif);font-size:28px;font-weight:600;letter-spacing:.08em}
+.sec-head p{order:-1;font-size:11px;letter-spacing:.22em;color:var(--bronze)}
+p.lead{font-size:15.5px;margin:14px 0}
+table{width:100%;border-collapse:collapse;font-size:13.5px;margin:10px 0 8px}
+th{font-size:11px;letter-spacing:.12em;text-align:left;border-top:2px solid var(--ink);border-bottom:1px solid var(--ink);padding:8px 8px;white-space:nowrap}
+td{border-bottom:1px solid var(--hair);padding:8px;vertical-align:top}
+td.no{font-family:var(--serif);font-weight:600;white-space:nowrap}
+.chip{background:var(--ink);color:#fff;padding:2px 10px;font-size:10.5px;font-weight:700;letter-spacing:.18em;white-space:nowrap}
+.chip.red{background:var(--red)}
+.chip.plain{background:#fff;color:var(--ink);border:1px solid var(--ink)}
+.note{font-size:12.5px;color:#4c473f;margin-top:10px}
+.honest{margin-top:48px;background:var(--cream);padding:26px 30px;text-align:center}
+.honest .nums{font-size:14px;font-weight:700;letter-spacing:.08em}
+.honest .nums b{font-family:var(--serif);font-size:24px;font-weight:600}
+.honest p{margin-top:10px;font-size:13.5px;color:#33302a}
+.types{border-top:1px solid var(--ink)}
+.types .row{display:flex;justify-content:space-between;gap:14px;padding:13px 4px;border-bottom:1px solid var(--hair);font-size:14px;align-items:baseline}
+.types .row b{font-family:var(--serif);font-weight:600;font-size:16px}
+.types .st{font-size:11px;font-weight:700;letter-spacing:.18em;white-space:nowrap;color:var(--bronze)}
+.rulebox{background:var(--cream);padding:22px 26px;margin:16px 0}
+.rulebox h3{font-family:var(--serif);font-size:19px;margin-bottom:8px}
+footer{margin-top:52px;border-top:3px double var(--ink);padding-top:18px;font-size:12px;letter-spacing:.06em;color:var(--sub);text-align:center}
+footer p{margin-bottom:7px}
+.tw{overflow-x:auto}
+@media (max-width:720px){h1{font-size:29px}.brand{font-size:18px}table{font-size:12.5px}.honest{text-align:left}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="brand"><a href="index.html">レイクラム買う側観測所</a><span>買う側のための、買い物の予報と注意報</span></div>
+<h1>会社の方へ</h1>
+<p class="sub">観測データと診断のご案内 ― 実数と見本を、そのまま置きます。</p>
+<div class="meta"><span>発表：2026年12月6日</span><span>観測：レイクラム（自社観測・一次情報）</span><span>個人情報は集めません／情報は全員に同時公開</span></div>
+</header>
+<nav class="pages"><a href="index.html">トップ</a><a href="urikire.html">予報台帳</a><a href="gyakuhiki.html">逆引き</a><a href="kekka.html">答え合わせ</a><a href="types.html">注意報の種類</a><a href="rule.html">判定のルール</a><a href="about.html">観測所について</a><a href="business.html">会社の方へ</a></nav>
+
+<section class="sec">
+<div class="sec-head"><h2>何のデータが、いつから、何件あるか</h2><p>まず実数から</p></div>
+<p class="lead">この観測所は、テレビで紹介される前の「兆し」と、紹介された後の「答え合わせ」を、毎朝、自分たちで観測して記録しています。たまっている実数は次の通りです。盛っていません。</p>
+<div class="tw"><table>
+<tr><th>データ</th><th>期間</th><th>件数</th><th>状態</th></tr>
+<tr><td><b>トレンド予報</b>（放送前に登録した予報）</td><td>2026年11月29日〜</td><td class="no">24件</td><td>全件判定待ち。判定の規程は<a href="rule.html">判定規程v2.0</a>（判定窓120日／的中＝60秒以上の紹介）で、登録時の到達確率の宣言はNo.20以降の5件</td></tr>
+<tr><td><b>テレビ到達の逆引き</b>（放送された物を、兆しの初出までさかのぼった台帳）</td><td>2026年11月20日〜12月5日の放送分</td><td class="no">49件</td><td>観測開始前29件／観測開始後に兆しで捕捉2件／<b>漏らしていた18件</b>（隠さず公開しています）</td></tr>
+<tr><td><b>リードタイム実測</b>（兆しの初出から放送までの日数）</td><td>逆引き49件のうち算出できた44件</td><td class="no">中央値84.5日</td><td>メーカー等の公式発表が起点のものは24件で中央値53日。最短1日（価格改定の同日報道）</td></tr>
+<tr><td><b>放送後の需要観測</b>（放送後72時間・7日の在庫表示と公式告知）</td><td>2026年12月6日開始</td><td class="no">初回9件</td><td>全件「確認できず」。放送前からの品薄と切り分けられないものは、証拠ありとは書きません</td></tr>
+</table></div>
+<p class="note">到達の一次記録はテレビ放送記録（TVでた蔵等）に基づきます。レイクラムが自前で持つのは、放送前の登録・120日の判定・兆しの初出の特定・漏れの記録です。</p>
+</section>
+
+<section class="honest">
+<p class="nums">予報 <b>24件</b>／判定確定 <b>0件</b>／120日以内テレビ報道到達率 <b>算出前</b></p>
+<p>最初の判定確定は2027年3月末〜4月です。それまで「当たるデータ」は売りません。いまご提供できるのは、下の「診断」だけです。</p>
+</section>
+
+<section class="sec">
+<div class="sec-head"><h2>見本 ― 逆引き台帳の実物</h2><p>台帳の一部を、そのまま見せます</p></div>
+<p class="lead">逆引き台帳49件のうち10件を、記録のまま抜き出しました。漏らした件も含めてあります。全件は<a href="gyakuhiki.html">逆引きのページ</a>で公開しています。</p>
+<div class="tw"><table>
+<tr><th>放送日</th><th>紹介された物</th><th>番組</th><th>兆しの初出</th><th>初出の出どころ</th><th>初出→放送</th><th>観測所の記録</th></tr>
+<tr><td class="no">2026-11-25</td><td>くら寿司の価格改定（22品値上げ／34品値下げ）</td><td>めざましテレビ</td><td>2026-11-24</td><td>公式発表と同日報道</td><td class="no">1日</td><td>観測開始前</td></tr>
+<tr><td class="no">2026-11-23</td><td>PLAZA TOKYO+ 新宿店</td><td>ひるおび</td><td>2026-11-16</td><td>公式発表（PR TIMES）</td><td class="no">7日</td><td>観測開始前</td></tr>
+<tr><td class="no">2026-11-27</td><td>ダイソー「パスワード管理ノート」110円の品薄</td><td>ノンストップ！</td><td>2026-11-06</td><td>報道（発端はSNSの投稿拡散）</td><td class="no">21日</td><td>観測開始前</td></tr>
+<tr><td class="no">2026-11-29</td><td>ピックルボール</td><td>つながるピックル（スポーツ・ミニ番組）</td><td>2026-11-03</td><td>日経トレンディ「2026年ヒット商品ベスト30」選出の発表</td><td class="no">26日</td><td><span class="chip plain">兆しで捕捉</span> 予報No.4と同日登録。対象の情報番組ではないため、予報の的中には数えていません</td></tr>
+<tr><td class="no">2026-11-30</td><td>マルチグリルクッカー GRISIA〈グリシア〉（タイガー魔法瓶）</td><td>THE TIME,「プチマーケ」</td><td>2026-10-15</td><td>公式発表（タイガー魔法瓶）</td><td class="no">46日</td><td><span class="chip red">漏らしていた</span></td></tr>
+<tr><td class="no">2026-12-05</td><td>USJ冬イベント『ユニバーサル・ホリデー・ワンダーズ』</td><td>王様のブランチ「トレンド部」</td><td>2026-09-14</td><td>公式発表（USJ）</td><td class="no">82日</td><td><span class="chip red">漏らしていた</span></td></tr>
+<tr><td class="no">2026-12-01</td><td>最新セルフネイル事情（mt french nail seal／フィンガースーツ）</td><td>THE TIME,「プチマーケ」</td><td>2026-09-01</td><td>発売（カモ井加工紙）</td><td class="no">91日</td><td><span class="chip red">漏らしていた</span></td></tr>
+<tr><td class="no">2026-12-02</td><td>ポケビー（POKEVee）次世代ビデオ通信トランシーバー</td><td>めざましテレビ「ココ調」おもちゃランキング1位</td><td>2026-07-31</td><td>小売の販売開始（ヨドバシ.com表示）</td><td class="no">124日</td><td><span class="chip red">漏らしていた</span></td></tr>
+<tr><td class="no">2026-11-22</td><td>ファミリーマート「コンビニエンスウェア」と旗艦店FAMIMA PARK AZABUDAI</td><td>シューイチ「中山のイチバン」</td><td>2026-07-09</td><td>公式発表（ファミリーマート）</td><td class="no">136日</td><td>観測開始前</td></tr>
+<tr><td class="no">2026-12-02</td><td>キラ★ガチャシール ぷっくりドロップ（タカラトミー）</td><td>めざましテレビ「ココ調」同2位</td><td>2026-04-09</td><td>発売発表（タカラトミー）</td><td class="no">237日</td><td><span class="chip red">漏らしていた</span></td></tr>
+</table></div>
+<p class="note">「初出→放送」は、兆しが最初に確認できた日から放送日までの日数です。観測開始前＝レイクラムの観測が始まる前に放送されたもの。漏らしていた＝観測期間中だったのに、放送前に予報できなかったもの。</p>
+</section>
+
+<section class="sec">
+<div class="sec-head"><h2>いまご提供できるのは「診断」です</h2><p>データそのものは、まだ商品ではありません</p></div>
+<p class="lead">判定確定が0件のいま、予報データそのものに値段は付けません。いまご提供できるのは、御社の店・商品・案件を、この観測所の物差しで測る診断です。</p>
+<div class="rulebox"><h3>診断で測ること</h3>
+<p>①御社の商品がテレビで紹介された場合、兆しの初出から放送まで何日あったか（同カテゴリの逆引き実測との比較）　②放送後に市場で何が起きたか（公式の完売・増産告知、ECの在庫表示、定価との乖離）　③いま出ている兆しのうち、御社のカテゴリで観測にかかっているものがあるか。測れなかった項目は「確認できず」と書きます。見本レポートは<a href="diagnosis_sample_akabako.html">こちら</a>（実在の商品で作った実物です）。</p></div>
+<div class="rulebox"><h3>御社のどの数字が動くか</h3>
+<p>テレビ放送は、ロングテールの商品にとって需要の崖です。積みすぎれば評価損・不良在庫、足りなければ欠品。この診断が出せるのは「いつ頃・どのくらいの確率で崖が来るか」までの根拠で、発注数量の絶対数は御社の平常の販売速度との掛け算になります。数量そのものをレイクラムが決めることはしません。</p></div>
+<div class="rulebox"><h3>無料で公開している部分と、診断でお渡しする部分</h3>
+<p>予報台帳・逆引き台帳・判定規程・答え合わせは、買う側のために全員へ無料公開しています。診断でお渡しするのは、コーナー単位の生データ（初出のURLまで）、カテゴリを絞った切り出し、御社の案件への当てはめです。予報そのものを、お金を払った方にだけ早く渡すことはしません（先に渡すのは解釈と集計だけです）。</p></div>
+<div class="rulebox"><h3>独立性の約束</h3>
+<p>お客様からの依頼で予報を登録することはしません。予報の登録・判定に、契約の有無は一切関係しません。成功報酬型の料金も受けません。この約束が崩れると、台帳の数字が信用されなくなるからです。</p></div>
+<p class="lead">価格は、診断の範囲（カテゴリと件数）が決まってから、根拠と一緒にお見積もりします。お問い合わせの窓口は、準備ができ次第このページでお知らせします。</p>
+</section>
+
+<section class="sec">
+<div class="sec-head"><h2>2027年4月以降に始めること</h2><p>判定が出てから</p></div>
+<div class="types">
+<div class="row"><b>到達率の公開</b><span class="st">判定確定が出たら</span></div>
+<div class="row"><b>定期便（カテゴリ別の観測の継続提供）</b><span class="st">到達率の公開後</span></div>
+<div class="row"><b>到達しなければ返金する保証</b><span class="st">自社の的中が確定するまで封印</span></div>
+</div>
+<p class="note">順序を飛ばしません。実績の数字が出る前に売り始めると、この観測所の信用そのものが無くなります。</p>
+</section>
+
+<footer>
+<p><a href="index.html">トップ</a>｜<a href="urikire.html">テレビ売り切れ注意報（予報台帳）</a>｜<a href="gyakuhiki.html">テレビ到達の逆引き</a>｜<a href="kekka.html">答え合わせ</a>｜<a href="types.html">注意報の種類</a>｜<a href="rule.html">判定のルール</a>｜<a href="about.html">観測所について</a>｜<a href="business.html">会社の方へ</a></p>
+<p>このサイトは個人情報を集めません。情報は全員に同時公開し、先行販売はしません。</p>
+<p>運営：レイクラム（買う側の観測所）／お金の出どころは売る側へのデータ販売で、買う側は無料です。</p>
+</footer>
+</div>
+</body>
+</html>

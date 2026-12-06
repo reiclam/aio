@@ -279,32 +279,76 @@ footer { text-align:left;}
 <div class="sec-head"><h2>注意報の種類</h2><p>買い物の場面ごとに、先回りして知らせる注意報を用意します</p></div>
 <div class="types">
 <div class="row"><span><b>テレビ売り切れ注意報</b> ― テレビで紹介されて売り切れる前に知らせる（転売ヤー対策）</span><span class="st">観測中</span></div>
-<div class="row"><span><b>値上げ注意報</b> ― メーカーの値上げ発表を毎日見て、上がる前に知らせる</span><span class="st">設計のみ</span></div>
-<div class="row"><span><b>販売終了注意報</b> ― 生産終了・廃番の発表を、終わる前に知らせる</span><span class="st">設計のみ</span></div>
+<div class="row"><span><b><a href="neage.html">値上げ注意報</a></b> ― メーカーの値上げ発表を毎日見て、上がる前に知らせる</span><span class="st">観測中（7件）</span></div>
+<div class="row"><span><b><a href="shuryo.html">販売終了注意報</a></b> ― 生産終了・廃番の発表を、終わる前に知らせる</span><span class="st">観測中（6件）</span></div>
 <div class="row"><span><b>偽値引きの記録</b> ― 価格の履歴を記録して、本当の値下げかを表示する</span><span class="st">準備中</span></div>
 <div class="row"><span><b>定期購入の注意報</b> ― 解約条件と総額を、買う前に計算して出す（落とし穴図鑑と接続）</span><span class="st">資産あり</span></div>
 <div class="row"><span><b>価格の乖離表示</b> ― 正規価格と二次流通価格の差を見せる</span><span class="st">実例あり</span></div>
 <div class="row"><span><b>レビューの実測検証</b> ― 買って確かめた記録だけを出す</span><span class="st">型あり</span></div>
+<div class="row"><span><b><a href="timing.html">放送タイミング実測</a></b> ― テレビに出たあと、何分で売り切れるかを分単位で測る</span><span class="st">観測中</span></div>
 </div>
 </section>
 
-<section class="pwa">
-<h2>新着の注意報を、アプリのように受け取る。</h2>
-<p class="lead">ホーム画面に置いておくと、新しい注意報・警報・答え合わせがプッシュ通知で届きます。登録はいりません。名前もメールアドレスも聞きません。</p>
-<ol>
-<li><b>1</b>Safariの共有ボタンから「ホーム画面に追加」をタップ</li>
-<li><b>2</b>ホーム画面のアイコンから開く（アプリのように開きます）</li>
-<li><b>3</b>「通知を受け取る」をタップして、通知を許可する</li>
-</ol>
-<span class="btn">通知を受け取る（第2段で接続）</span>
-<ul class="fine">
-<li>・iPhoneでは、ホーム画面に追加して、そのアイコンから開いたときにだけプッシュ通知が届きます。通常のSafariのタブでは届きません（iOS 16.4以降が対象です）。</li>
-<li>・Androidとパソコンでは、ふだんのブラウザのままで通知を受け取れます。</li>
-<li>・通知は、新しい注意報・警報・答え合わせを公開したときだけ。見張った物については原則1回だけ、根拠と日時を入れて送ります。</li>
-<li>・止めるときは、ホーム画面のアイコンを消すか、端末の設定で通知をオフにしてください。</li>
-<li>・プッシュ通知の配信は第2段で接続します。このページはホーム画面に追加できます。</li>
-</ul>
+<section class="push-guide" aria-labelledby="push-guide-title">
+  <style>
+    .push-guide{background:#faf7f1;border-top:2px solid #1a1a1a;border-bottom:1px solid #1a1a1a;padding:2.2rem 1.2rem;margin:2.5rem 0;font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;color:#1a1a1a}
+    .push-guide h2{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:1.55rem;line-height:1.5;margin:0 0 .4rem}
+    .push-guide .push-lead{font-size:.95rem;line-height:1.9;margin:0 0 1.4rem}
+    .push-guide ol{list-style:none;counter-reset:step;margin:0 0 1.4rem;padding:0;display:grid;gap:1rem}
+    .push-guide ol li{counter-increment:step;display:flex;gap:1rem;align-items:flex-start;line-height:1.8;font-size:.95rem}
+    .push-guide ol li::before{content:counter(step);font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:2rem;line-height:1;color:#8a6d3b;min-width:2rem}
+    .push-guide button{appearance:none;border:1px solid #1a1a1a;background:#1a1a1a;color:#faf7f1;padding:.8rem 1.6rem;font-size:.95rem;letter-spacing:.08em;cursor:pointer;border-radius:0}
+    .push-guide button[data-push-unsubscribe]{background:transparent;color:#1a1a1a}
+    .push-guide .push-message{font-size:.9rem;line-height:1.8;margin:.9rem 0 0}
+    .push-guide .push-notes{font-size:.8rem;line-height:1.9;color:#444;border-top:1px solid #cbbfa5;margin-top:1.4rem;padding-top:1rem}
+    .push-guide .push-notes p{margin:.2rem 0}
+  </style>
+
+  <h2 id="push-guide-title">新しい注意報を、アプリのように受け取る。</h2>
+  <p class="push-lead">
+    ホーム画面に置いておくと、新しい注意報・警報・答え合わせが出たときに、通知でそっと知らせます。
+    名前もメールアドレスもいりません。見張った物と大切な新着だけ、根拠と日時を添えて、原則1回だけ送ります。
+  </p>
+
+  <ol>
+    <li>共有ボタンから「ホーム画面に追加」を押す</li>
+    <li>ホーム画面のアイコンから開く</li>
+    <li>下のボタンで「通知を受け取る」を押して、許可する</li>
+  </ol>
+
+  <button type="button" data-push-subscribe>通知を受け取る</button>
+  <button type="button" data-push-unsubscribe hidden>通知を止める</button>
+  <p class="push-message" data-push-message aria-live="polite"></p>
+
+  <div class="push-notes">
+    <p><strong>いまは配信の準備中です。</strong>ボタンは先に置いてありますが、通知が届くようになるのは準備が整ってからです。整ったらここでお知らせします。</p>
+    <p>iPhoneでは、ホーム画面に追加したアイコンから開いたときだけ通知が届きます（通常のSafariのタブでは届きません）。Androidとパソコンでは、そのまま受け取れます。</p>
+    <p>見張りリストは、あなたの端末の中だけに保存されます。こちらに届くのは「何件の予報に、何人が見張りを付けているか」の合計だけです。</p>
+    <p>知らせる情報は、サイトへの公開と同時に送ります。誰かに先に送ることはありません。</p>
+    <p>止めたいときは、上のボタンのほか、ホーム画面のアイコンを消すか、端末の設定でこのサイトの通知を切ってください。端末を変えると見張りは引き継がれません。</p>
+  </div>
 </section>
+
+<section class="watch-area" aria-label="見張っている物">
+  <style>
+    .watch-area{margin:2.5rem 0;font-family:var(--sans);color:var(--ink)}
+    .watch-area h2{font-family:var(--serif);font-size:24px;font-weight:600;letter-spacing:.06em;border-bottom:3px double var(--ink);padding-bottom:10px;margin-bottom:16px}
+    .watch-area [data-watch-changes]{background:var(--cream);border:1px solid var(--ink);padding:16px 20px;margin-bottom:16px}
+    .watch-area [data-watch-changes] h3{font-family:var(--serif);font-size:17px;margin-bottom:8px}
+    .watch-area ul{list-style:none}
+    .watch-area li{padding:6px 0;border-top:1px solid var(--hair);font-size:14px}
+    .watch-area [data-watch-list]{font-size:14px}
+    .watch-area [data-watch-list] button{appearance:none;border:1px solid var(--ink);background:#fff;color:var(--ink);padding:2px 10px;font-size:12px;cursor:pointer;border-radius:0;margin-left:8px}
+  </style>
+  <h2>見張っている物</h2>
+  <section data-watch-changes hidden aria-label="見張っている物の変化">
+    <h3>見張っている物に、変化がありました。</h3>
+    <ul data-watch-changes-list></ul>
+  </section>
+  <div data-watch-list></div>
+  <p style="font-size:12px;color:#4c473f;margin-top:10px;">見張りは、各注意報の個別ページにある「見張る」ボタンから付けられます。リストはこの端末の中だけに保存されます。</p>
+</section>
+
 
 <section class="honest">
 <p class="nums">予報 <b>24件</b>／判定確定 <b>0件</b>／120日以内テレビ報道到達率 <b>算出前</b></p>
@@ -312,7 +356,7 @@ footer { text-align:left;}
 </section>
 
 <footer>
-<p><a href="index.html">トップ</a>｜<a href="urikire.html">テレビ売り切れ注意報（予報台帳）</a>｜<a href="gyakuhiki.html">テレビ到達の逆引き</a>｜<a href="kekka.html">答え合わせ</a>｜<a href="types.html">注意報の種類</a>｜<a href="rule.html">判定のルール</a>｜<a href="about.html">観測所について</a></p>
+<p><a href="index.html">トップ</a>｜<a href="urikire.html">テレビ売り切れ注意報（予報台帳）</a>｜<a href="neage.html">値上げ注意報</a>｜<a href="shuryo.html">販売終了注意報</a>｜<a href="timing.html">放送タイミング実測</a>｜<a href="gyakuhiki.html">テレビ到達の逆引き</a>｜<a href="kekka.html">答え合わせ</a>｜<a href="types.html">注意報の種類</a>｜<a href="rule.html">判定のルール</a>｜<a href="about.html">観測所について</a>｜<a href="business.html">会社の方へ</a></p>
 
 <p>段階の表示：<span class="chip">注意報</span> 兆しを観測中　<span class="chip red">警報</span> 放送が確定したときだけ出します</p>
 <p>このサイトは個人情報を集めません。見張りはブラウザ通知とカレンダー購読だけです。情報は全員に同時公開し、先行販売はしません。</p>
@@ -320,5 +364,8 @@ footer { text-align:left;}
 </footer>
 
 </div>
+<script src="js/onesignal-init.js" defer></script>
+<script src="js/push-subscribe.js" defer></script>
+<script src="js/watch.js" defer></script>
 </body>
 </html>

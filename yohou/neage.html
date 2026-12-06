@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>値上げ注意報｜買い物の予報</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; border-radius:0!important;}
+:root{
+  --ink:#1a1815; --sub:#6f695d; --hair:#ddd5c6; --cream:#faf7f1; --bronze:#8c6a3f; --red:#b3001b;
+  --serif:"Hiragino Mincho ProN","Hiragino Mincho Pro","YuMincho","Yu Mincho","Noto Serif JP","MS PMincho",serif;
+  --sans:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif;
+}
+body { font-family:var(--sans); color:var(--ink); background:#fff; line-height:1.7;}
+.topbar { display:flex; justify-content:space-between; align-items:baseline; padding:14px 20px 10px; border-bottom:3px double var(--ink); max-width:1120px; margin:0 auto;}
+.topbar .logo { font-family:var(--serif); font-size:21px; font-weight:600; letter-spacing:.3em;}
+.topbar .credit { font-size:9.5px; letter-spacing:.16em; color:var(--sub);}
+.wrap { max-width:1120px; margin:0 auto; padding:0 24px 64px;}
+.lead { padding:26px 4px 6px; display:flex; justify-content:space-between; align-items:baseline; gap:12px;}
+.lead h1 { font-family:var(--serif); font-size:30px; font-weight:600; letter-spacing:.05em; line-height:1.45;}
+.lead .wk { font-size:10.5px; font-weight:700; letter-spacing:.22em; color:var(--bronze); white-space:nowrap;}
+.points { background:var(--cream); margin:22px 0 6px; padding:24px 30px 18px;}
+.points h2 { font-size:11px; letter-spacing:.3em; color:var(--bronze); font-weight:700; margin-bottom:8px;}
+.points ol { list-style:none;}
+.points li { font-family:var(--serif); font-size:17px; font-weight:600; padding:11px 0; border-top:1px solid var(--hair); display:flex; align-items:baseline;}
+.points li:first-child { border-top:none;}
+.points li b { font-family:var(--serif); font-size:29px; font-weight:600; color:var(--bronze); margin-right:16px; line-height:1; min-width:26px;}
+.sec { margin-top:48px;}
+.sec-head { border-bottom:3px double var(--ink); padding-bottom:10px; margin-bottom:24px;}
+.sec-head h2 { font-family:var(--serif); font-size:28px; font-weight:600; letter-spacing:.1em;}
+.sec-head p { font-size:11px; letter-spacing:.22em; color:var(--bronze); margin-bottom:3px;}
+.grid { display:grid; grid-template-columns:1fr 1fr; gap:32px;}
+.card { border-top:1px solid var(--ink); padding-top:12px;}
+.card img { width:100%; height:300px; object-fit:cover; display:block;}
+.card .chip { display:inline-block; background:var(--red); color:#fff; padding:3px 12px; font-size:11px; font-weight:700; letter-spacing:.2em; margin-bottom:10px;}
+.card h3 { font-family:var(--serif); font-size:21px; font-weight:600; line-height:1.55; margin:12px 0 8px;}
+.card p { font-size:14px;}
+.card .verdict2 { margin-top:12px; font-family:var(--serif); font-size:16px; font-weight:600; border-left:3px solid var(--ink); padding-left:14px;}
+.card .src { margin-top:10px; font-size:12px; color:var(--sub);}
+table.ledger { width:100%; border-collapse:collapse; font-size:13.5px;}
+table.ledger th { text-align:left; font-size:11px; letter-spacing:.18em; color:var(--bronze); border-bottom:3px double var(--ink); padding:8px 10px 8px 0;}
+table.ledger td { border-bottom:1px solid var(--hair); padding:12px 10px 12px 0; vertical-align:top;}
+table.ledger td.maker { font-family:var(--serif); font-weight:600; font-size:15px; white-space:nowrap;}
+table.ledger a { color:var(--bronze);}
+.honest { margin-top:52px; background:var(--cream); padding:26px 30px; text-align:center;}
+.honest .nums { font-size:14px; font-weight:700; letter-spacing:.08em;}
+.honest .nums b { font-family:var(--serif); font-size:24px; font-weight:600;}
+.honest p { margin-top:9px; font-size:13.5px; color:#33302a;}
+footer { margin-top:44px; border-top:3px double var(--ink); padding-top:16px; font-size:12px; color:var(--sub); text-align:center;}
+@media (max-width:720px){
+  .lead { flex-direction:column; align-items:flex-start; gap:4px;}
+  .lead h1 { font-size:22px;}
+  .grid { grid-template-columns:1fr;}
+  .points { padding:20px 18px 12px;}
+  .points li { font-size:15px;}
+  .honest { text-align:left;}
+  footer { text-align:left;}
+  table.ledger td.maker { white-space:normal;}
+}
+</style>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#faf7f1">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Q47YB1JE17"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-Q47YB1JE17',{anonymize_ip:true});</script>
+</head>
+<body>
+
+<div class="topbar">
+  <span class="logo">買い物の予報</span>
+  <span class="credit">by レイクラム</span>
+</div>
+
+<div class="wrap">
+
+<div class="lead">
+  <h1>値上がる前に、知らせる。</h1>
+  <span class="wk">値上げ注意報</span>
+</div>
+
+<section class="points">
+<h2>この先のポイント</h2>
+<ol>
+<li><b>1</b>メーカーの公式発表7件を記録。実施は2027年2月1日に集中しています（7件中5件）</li>
+<li><b>2</b>公式発表は実施の約2か月前に出ます。今のうちに買う分は、まだ旧価格です</li>
+<li><b>3</b>家庭用で一番大きな上げ幅はマロニーちゃん等の24.2％。数字は全部、公式発表の値です</li>
+</ol>
+</section>
+
+<section class="sec">
+<div class="sec-head"><p>PRICE HIKE ALERT</p><h2>まもなく値上がる物</h2></div>
+<div class="grid">
+  <article class="card">
+    <img src="img/supercup.jpg" alt="明治 エッセル スーパーカップ 超バニラ＜冬＞の実物（明治公式PR画像）">
+    <span class="chip">値上げ注意報</span>
+    <h3>明治 エッセル スーパーカップ<br>希望小売価格 194円 → 205円</h3>
+    <p>明治は2026年11月20日、チーズ・バター・アイスクリームなど65品の価格改定を発表しました。アイスクリームは2027年1月1日出荷分より約5〜12％の改定です。「超バニラ＜冬＞」の希望小売価格（税込）は194円から205円になります。</p>
+    <p class="verdict2">アイスの買い置きは、年内が旧価格です。</p>
+    <p class="src">出典：株式会社 明治 プレスリリース（2026年11月20日／11月30日）</p>
+  </article>
+  <article class="card">
+    <h3>この冬〜春の値上げは、<br>2月1日に集中します</h3>
+    <p>ニッスイ、ハウス食品グループ、ヤクルト本社、カゴメ、ウミオスの5社は、いずれも2027年2月1日の納品分から。キッコーマンは3月1日からです。発表から実施まで約2か月あるので、発表を見た人が先に動けます。</p>
+    <p class="verdict2">値上げは「発表された日」に知るのが一番早い。</p>
+    <p class="src">各社の公式発表（下の台帳に出典リンク）をもとに集計</p>
+  </article>
+</div>
+</section>
+
+<section class="sec">
+<div class="sec-head"><p>LEDGER</p><h2>値上げ発表の台帳</h2></div>
+<table class="ledger">
+<tr><th>メーカー</th><th>発表日</th><th>実施</th><th>対象と上げ幅（公式発表の値）</th><th>出典</th></tr>
+<tr>
+  <td class="maker">明治</td><td>2026年11月20日</td><td>2027年1月1日出荷分〜（カレーは2月1日）</td>
+  <td>65品。チーズ約4〜8％、バター・油脂類約3〜9％、アイスクリーム約5〜12％、レトルトカレー約12％（出荷価格）</td>
+  <td><a href="https://www.meiji.co.jp/corporate/pressrelease/2026/11_05/index.html">公式発表</a></td>
+</tr>
+<tr>
+  <td class="maker">ニッスイ</td><td>2026年11月13日</td><td>2027年2月1日納品分〜</td>
+  <td>冷凍食品の一部 約3〜20％、練り製品の全品 約2〜25％、缶詰・びん詰 約9〜20％（出荷価格）</td>
+  <td><a href="https://www.nissui.co.jp/news/20261113.html">公式発表</a></td>
+</tr>
+<tr>
+  <td class="maker">ハウス食品グループ</td><td>2026年11月9日</td><td>2027年2月1日納品分〜</td>
+  <td>26品 7.4〜24.2％。マロニーちゃん180 400円→461円、C1000ビタミンレモン 140円→159円</td>
+  <td><a href="https://www.nikkei.com/article/DGXZQOUC096420Z01C26A1000000/">公式発表の報道</a></td>
+</tr>
+<tr>
+  <td class="maker">ヤクルト本社</td><td>2026年11月13日</td><td>2027年2月1日〜</td>
+  <td>46品（清涼飲料36・食品10）3〜21％。タフマン 153円→175円、ミルージュ500ml 165円→200円（いずれも税別・希望小売価格）</td>
+  <td><a href="https://www.nikkei.com/article/DGXZQOUC138FT0T11C26A1000000/">公式発表の報道</a></td>
+</tr>
+<tr>
+  <td class="maker">カゴメ</td><td>2026年11月24日</td><td>2027年2月1日納品分〜</td>
+  <td>409品（家庭用147・業務用262）。家庭用食品 最大13.1％、家庭用飲料 最大14.6％、業務用食品 最大40.2％（出荷価格）</td>
+  <td><a href="https://biz.chunichi.co.jp/news/article/10/133987/">公式発表の報道</a></td>
+</tr>
+<tr>
+  <td class="maker">ウミオス</td><td>2026年11月27日</td><td>2027年2月1日納品分〜</td>
+  <td>冷凍食品 約7〜20％、ちくわ 約10〜15％、缶詰 約5〜29％、フリーズドライ 約7〜8％（出荷価格）。一部は内容量を減らす実質値上げ</td>
+  <td><a href="https://www.nikkei.com/article/DGXZQOUC276BJ0X21C26A1000000/">公式発表の報道</a></td>
+</tr>
+<tr>
+  <td class="maker">キッコーマン</td><td>2026年11月24日</td><td>2027年3月1日納品分〜</td>
+  <td>58品。店頭価格は5〜15％程度の引き上げ想定。デルモンテのケチャップ・飲料、ソース類</td>
+  <td><a href="https://finance.yahoo.co.jp/news/detail/977a60fe3da96eff872e54e2a0fc82172239f989">公式発表の報道</a></td>
+</tr>
+</table>
+</section>
+
+<section class="honest">
+<p class="nums">観測開始 <b>2026年12月6日</b> ／ 記録した値上げ発表 <b>7件</b></p>
+<p>出典は全てメーカーの公式発表（原文、または公式発表を伝える報道）です。ここに載せる数字は発表値だけで、店頭価格は店ごとに違うため推測しません。新しい発表は毎朝チェックして、この台帳に足していきます。</p>
+</section>
+
+<footer><p><a href="index.html">トップ</a>｜<a href="urikire.html">テレビ売り切れ注意報（予報台帳）</a>｜<a href="neage.html">値上げ注意報</a>｜<a href="shuryo.html">販売終了注意報</a>｜<a href="timing.html">放送タイミング実測</a>｜<a href="gyakuhiki.html">テレビ到達の逆引き</a>｜<a href="kekka.html">答え合わせ</a>｜<a href="types.html">注意報の種類</a>｜<a href="rule.html">判定のルール</a>｜<a href="about.html">観測所について</a>｜<a href="business.html">会社の方へ</a></p>
+<p style="margin-top:8px;">買い物の予報｜値上げ注意報 ― 値上がる前に、買う人へ。</p></footer>
+
+</div>
+</body>
+</html>

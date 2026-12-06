@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>販売終了注意報｜買い物の予報</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; border-radius:0!important;}
+:root{
+  --ink:#1a1815; --sub:#6f695d; --hair:#ddd5c6; --cream:#faf7f1; --bronze:#8c6a3f; --red:#b3001b;
+  --serif:"Hiragino Mincho ProN","Hiragino Mincho Pro","YuMincho","Yu Mincho","Noto Serif JP","MS PMincho",serif;
+  --sans:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif;
+}
+body { font-family:var(--sans); color:var(--ink); background:#fff; line-height:1.7;}
+.topbar { display:flex; justify-content:space-between; align-items:baseline; padding:14px 20px 10px; border-bottom:3px double var(--ink); max-width:1120px; margin:0 auto;}
+.topbar .logo { font-family:var(--serif); font-size:21px; font-weight:600; letter-spacing:.3em;}
+.topbar .credit { font-size:9.5px; letter-spacing:.16em; color:var(--sub);}
+.wrap { max-width:1120px; margin:0 auto; padding:0 24px 64px;}
+.lead { padding:26px 4px 6px; display:flex; justify-content:space-between; align-items:baseline; gap:12px;}
+.lead h1 { font-family:var(--serif); font-size:30px; font-weight:600; letter-spacing:.05em; line-height:1.45;}
+.lead .wk { font-size:10.5px; font-weight:700; letter-spacing:.22em; color:var(--bronze); white-space:nowrap;}
+.points { background:var(--cream); margin:22px 0 6px; padding:24px 30px 18px;}
+.points h2 { font-size:11px; letter-spacing:.3em; color:var(--bronze); font-weight:700; margin-bottom:8px;}
+.points ol { list-style:none;}
+.points li { font-family:var(--serif); font-size:17px; font-weight:600; padding:11px 0; border-top:1px solid var(--hair); display:flex; align-items:baseline;}
+.points li:first-child { border-top:none;}
+.points li b { font-family:var(--serif); font-size:29px; font-weight:600; color:var(--bronze); margin-right:16px; line-height:1; min-width:26px;}
+.sec { margin-top:48px;}
+.sec-head { border-bottom:3px double var(--ink); padding-bottom:10px; margin-bottom:24px;}
+.sec-head h2 { font-family:var(--serif); font-size:28px; font-weight:600; letter-spacing:.1em;}
+.sec-head p { font-size:11px; letter-spacing:.22em; color:var(--bronze); margin-bottom:3px;}
+.grid { display:grid; grid-template-columns:1fr 1fr; gap:32px;}
+.card { border-top:1px solid var(--ink); padding-top:12px;}
+.card img { width:100%; height:300px; object-fit:cover; display:block;}
+.card .chip { display:inline-block; background:var(--ink); color:#fff; padding:3px 12px; font-size:11px; font-weight:700; letter-spacing:.2em; margin-bottom:10px;}
+.card h3 { font-family:var(--serif); font-size:21px; font-weight:600; line-height:1.55; margin:12px 0 8px;}
+.card p { font-size:14px;}
+.card .verdict2 { margin-top:12px; font-family:var(--serif); font-size:16px; font-weight:600; border-left:3px solid var(--ink); padding-left:14px;}
+.card .src { margin-top:10px; font-size:12px; color:var(--sub);}
+table.ledger { width:100%; border-collapse:collapse; font-size:13.5px;}
+table.ledger th { text-align:left; font-size:11px; letter-spacing:.18em; color:var(--bronze); border-bottom:3px double var(--ink); padding:8px 10px 8px 0;}
+table.ledger td { border-bottom:1px solid var(--hair); padding:12px 10px 12px 0; vertical-align:top;}
+table.ledger td.item { font-family:var(--serif); font-weight:600; font-size:15px;}
+table.ledger a { color:var(--bronze);}
+.honest { margin-top:52px; background:var(--cream); padding:26px 30px; text-align:center;}
+.honest .nums { font-size:14px; font-weight:700; letter-spacing:.08em;}
+.honest .nums b { font-family:var(--serif); font-size:24px; font-weight:600;}
+.honest p { margin-top:9px; font-size:13.5px; color:#33302a;}
+footer { margin-top:44px; border-top:3px double var(--ink); padding-top:16px; font-size:12px; color:var(--sub); text-align:center;}
+@media (max-width:720px){
+  .lead { flex-direction:column; align-items:flex-start; gap:4px;}
+  .lead h1 { font-size:22px;}
+  .grid { grid-template-columns:1fr;}
+  .points { padding:20px 18px 12px;}
+  .points li { font-size:15px;}
+  .honest { text-align:left;}
+  footer { text-align:left;}
+}
+</style>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#faf7f1">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Q47YB1JE17"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-Q47YB1JE17',{anonymize_ip:true});</script>
+</head>
+<body>
+
+<div class="topbar">
+  <span class="logo">買い物の予報</span>
+  <span class="credit">by レイクラム</span>
+</div>
+
+<div class="wrap">
+
+<div class="lead">
+  <h1>なくなる前に、知らせる。</h1>
+  <span class="wk">販売終了注意報</span>
+</div>
+
+<section class="points">
+<h2>この先のポイント</h2>
+<ol>
+<li><b>1</b>販売終了も、メーカーが公式に発表します。発表を見れば、なくなる前に定価で買えます</li>
+<li><b>2</b>初回の記録は6件。いずれも公式発表で確認できた物だけです</li>
+<li><b>3</b>「終了した」という噂は入れません。調べたら続いていた物は、除外したことまで書きます</li>
+</ol>
+</section>
+
+<section class="sec">
+<div class="sec-head"><p>DISCONTINUED RECORD</p><h2>終了の記録</h2></div>
+<div class="grid">
+  <article class="card">
+    <img src="img/viennetta.jpg" alt="森永乳業 ビエネッタの実物（森永乳業公式PR画像）">
+    <span class="chip">販売終了の記録</span>
+    <h3>ビエネッタ（森永乳業）<br>2025年3月31日で販売終了</h3>
+    <p>1983年発売、40年以上愛されたケーキアイス。森永乳業は2025年2月10日、ライセンス契約の終了により、同年3月31日をもって販売を終了すると発表しました。発表から終了まで約7週間ありました。</p>
+    <p class="verdict2">公式発表は、なくなる約2か月前に出ます。発表を見ていれば、最後に定価で買えました。</p>
+    <p class="src">出典：森永乳業 公式リリース（2025年2月10日）</p>
+  </article>
+  <article class="card">
+    <h3>コスメと日用品の終了は、<br>公式通販の商品ページに出ます</h3>
+    <p>花王の化粧品・日用品は、プレスリリースではなく公式通販「My Kao Mall」の商品ページに「製造終了品のお知らせ」として告知されます。2026年はルナソルの洗顔料、エストのクリーム、バブ爽快シャワーなどを確認しました（下の台帳）。</p>
+    <p class="verdict2">愛用品ほど、終了の告知は静かに出ます。だから毎日見に行きます。</p>
+    <p class="src">出典：My Kao Mall 各商品ページ（2026年12月6日確認）</p>
+  </article>
+</div>
+</section>
+
+<section class="sec">
+<div class="sec-head"><p>LEDGER</p><h2>販売終了の台帳</h2></div>
+<table class="ledger">
+<tr><th>商品</th><th>発表・告知</th><th>終了</th><th>内容（公式発表のまま）</th><th>出典</th></tr>
+<tr>
+  <td class="item">ビエネッタ（森永乳業）</td><td>2025年2月10日 発表</td><td>2025年3月31日 販売終了</td>
+  <td>バニラ／ティラミス／カップ バニラの3品。理由はライセンス契約の終了。</td>
+  <td><a href="https://www.nikkei.com/article/DGXZRSP686693_Q5A210C2000000/">公式リリース</a></td>
+</tr>
+<tr>
+  <td class="item">ルナソル スムージングジェルウォッシュ（花王）</td><td>公式通販で告知</td><td>2026年2月28日 生産終了</td>
+  <td>生産終了後、店頭在庫がなくなり次第、販売終了。</td>
+  <td><a href="https://www.kao-kirei.com/ja/item/kbb/lunasol/4973167368497/">公式通販</a></td>
+</tr>
+<tr>
+  <td class="item">エスト Aコンセントレートクリーム（花王）</td><td>公式通販で告知</td><td>2026年8月31日 生産終了</td>
+  <td>生産終了後、店頭在庫がなくなり次第、販売終了。</td>
+  <td><a href="https://www.kao-kirei.com/ja/item/kbb/est/4901301430182/">公式通販</a></td>
+</tr>
+<tr>
+  <td class="item">リクイール 育毛セラム（花王）</td><td>公式通販で告知</td><td>2026年8月1日 生産終了</td>
+  <td>生産終了後、店頭在庫がなくなり次第、販売終了。</td>
+  <td><a href="https://www.kao-kirei.com/ja/item/kbb/lequil/4973167159934/?tw=_removed_">公式通販</a></td>
+</tr>
+<tr>
+  <td class="item">バブ爽快シャワー 肌さらマイルドクール（花王）</td><td>公式通販で告知</td><td>2026年9月30日 生産終了</td>
+  <td>生産終了後、店頭在庫がなくなり次第、販売終了。</td>
+  <td><a href="https://www.kao-kirei.com/ja/item/khg/bubshower/4901301451347/?adobe_mc=MCMID=33249966936313209340732073284855201606%7CMCORGID=952B02BE532959B60A490D4C@AdobeOrg%7CTS=1794304936&tw=khg">公式通販</a></td>
+</tr>
+<tr>
+  <td class="item">サクセス モーニングヘアスプレー（花王）</td><td>公式通販で告知</td><td>2026年9月30日 生産終了</td>
+  <td>生産終了後、店頭在庫がなくなり次第、販売終了。</td>
+  <td><a href="https://www.kao-kirei.com/ja/item/khg/success/4901301383648/?rc=003&tracking_id=0001-c9a75c43-e102-44d7-b2fa-b40976fe4424">公式通販</a></td>
+</tr>
+</table>
+<p style="margin-top:16px; font-size:13px; color:#33302a;">入れなかった物：明治「カール」は工場の移管で販売は続くため、販売終了ではありません。湖池屋「ポリンキー」も販売継続です。噂と公式発表が違うときは、公式発表を正とします。</p>
+</section>
+
+<section class="honest">
+<p class="nums">観測開始 <b>2026年12月6日</b> ／ 終了の記録 <b>6件</b></p>
+<p>初回の6件は、すでに終了した物の記録です。これからは毎朝、公式発表をチェックし、「終了予定」が出た時点でこのページに足します。発表から終了まではふつう数週間〜2か月あります。その間に知れば、定価で買えます。</p>
+</section>
+
+<footer><p><a href="index.html">トップ</a>｜<a href="urikire.html">テレビ売り切れ注意報（予報台帳）</a>｜<a href="neage.html">値上げ注意報</a>｜<a href="shuryo.html">販売終了注意報</a>｜<a href="timing.html">放送タイミング実測</a>｜<a href="gyakuhiki.html">テレビ到達の逆引き</a>｜<a href="kekka.html">答え合わせ</a>｜<a href="types.html">注意報の種類</a>｜<a href="rule.html">判定のルール</a>｜<a href="about.html">観測所について</a>｜<a href="business.html">会社の方へ</a></p>
+<p style="margin-top:8px;">買い物の予報｜販売終了注意報 ― なくなる前に、買う人へ。</p></footer>
+
+</div>
+</body>
+</html>

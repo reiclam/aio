@@ -1,0 +1,36 @@
+{
+ "generated_at": "2026-12-06T22:30:00+09:00",
+ "items": [
+  {
+   "id": "urikire-24",
+   "source_name": "Herald Business（BGFリテール発表）",
+   "source_url": "",
+   "state": "sign",
+   "state_label": "兆し（未上陸）",
+   "title": "韓国CU「ピザチョルピョン（ピザソルギ／餅ピザ）」",
+   "updated_at": "2026-12-06",
+   "url": "urikire.html#no24"
+  },
+  {
+   "id": "urikire-23",
+   "source_name": "USA TODAY（2026-12-04）",
+   "source_url": "",
+   "state": "sign",
+   "state_label": "上昇",
+   "title": "米国Hapiko「Stickerbox」AI音声ステッカープリンター",
+   "updated_at": "2026-12-05",
+   "url": "urikire.html#no23"
+  },
+  {
+   "id": "urikire-21",
+   "source_name": "Citizen Times／Desert Sun／Inc.（2026-12-01）",
+   "source_url": "",
+   "state": "sign",
+   "state_label": "上昇",
+   "title": "米国スターバックス「ベアリスタ」2026年復刻＋サプライズボックス",
+   "updated_at": "2026-12-03",
+   "url": "urikire.html#no21"
+  }
+ ],
+ "note": "2026年12月6日時点の予報台帳の実データ（全件 sign・判定確定0件）。"
+}
