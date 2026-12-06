@@ -3,98 +3,207 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>答え合わせ｜漏れ18件と予報の判定｜レイクラム買う側観測所</title>
-<meta name="description" content="トレンド予報の答え合わせ。漏らした18件を先に公開し、的中・はずれの判定確定は0件、到達率は算出前と明記。">
+<title>当たったか、外れたか｜買い物の予報</title>
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#faf7f1">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="買い物の予報">
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-Q47YB1JE17"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-Q47YB1JE17',{anonymize_ip:true});</script>
 <style>
-*{margin:0;padding:0;box-sizing:border-box;border-radius:0!important}
-:root{--ink:#1a1815;--sub:#6f695d;--hair:#ddd5c6;--cream:#faf7f1;--bronze:#8c6a3f;--red:#b3001b;--yellow:#ffd400;
---serif:"Hiragino Mincho ProN","Hiragino Mincho Pro","YuMincho","Yu Mincho","Noto Serif JP","MS PMincho",serif;
---sans:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif}
-body{font-family:var(--sans);color:var(--ink);background:#fff;line-height:1.8}
-.wrap{max-width:1120px;margin:0 auto;padding:0 24px 72px}
-a{color:#1746A2}
-header{position:relative;text-align:center;padding:26px 0 20px;border-top:3px solid var(--ink);border-bottom:1px solid var(--ink);box-shadow:0 4px 0 -3px var(--ink);margin-top:10px}
-.brand{font-family:var(--serif);font-size:24px;letter-spacing:.26em;font-weight:600;text-indent:.26em}
-.brand a{color:var(--ink);text-decoration:none}
-.brand span{display:block;font-family:var(--sans);font-weight:400;font-size:10px;letter-spacing:.22em;color:var(--sub);margin-top:6px}
-h1{font-family:var(--serif);font-size:42px;line-height:1.4;letter-spacing:.04em;margin:22px 0 10px;font-weight:600}
-.sub{font-family:var(--serif);font-size:16.5px;letter-spacing:.06em;color:#33302a}
-.meta{margin-top:16px;padding-top:11px;border-top:1px solid var(--hair);font-size:11px;letter-spacing:.12em;color:var(--sub);display:flex;gap:20px;flex-wrap:wrap;justify-content:center}
-nav.pages{margin:18px 0 0;font-size:12.5px;letter-spacing:.06em;text-align:center}
-nav.pages a{margin:0 8px;white-space:nowrap}
-.sec{margin-top:48px}
-.sec-head{display:flex;flex-direction:column;gap:3px;border-bottom:3px double var(--ink);padding-bottom:10px;margin-bottom:24px}
-.sec-head h2{font-family:var(--serif);font-size:28px;font-weight:600;letter-spacing:.08em}
-.sec-head p{order:-1;font-size:11px;letter-spacing:.22em;color:var(--bronze)}
-p.lead{font-size:15.5px;margin:14px 0}
-table{width:100%;border-collapse:collapse;font-size:13.5px;margin:10px 0 8px}
-th{font-size:11px;letter-spacing:.12em;text-align:left;border-top:2px solid var(--ink);border-bottom:1px solid var(--ink);padding:8px 8px;white-space:nowrap}
-td{border-bottom:1px solid var(--hair);padding:8px;vertical-align:top}
-td.no{font-family:var(--serif);font-weight:600;white-space:nowrap}
-td img.thumb{width:86px;height:64px;object-fit:cover;display:block}
-.chip{background:var(--yellow);color:var(--ink);padding:2px 10px;font-size:10.5px;font-weight:700;letter-spacing:.18em;white-space:nowrap}
-.chip.red{background:var(--red);color:#fff}
-.chip.plain{background:#fff;color:var(--ink);border:1px solid var(--ink)}
-.note{font-size:12.5px;color:#4c473f;margin-top:10px}
-.honest{margin-top:48px;background:var(--cream);padding:26px 30px;text-align:center}
-.honest .nums{font-size:14px;font-weight:700;letter-spacing:.08em}
-.honest .nums b{font-family:var(--serif);font-size:24px;font-weight:600}
-.honest p{margin-top:10px;font-size:13.5px;color:#33302a}
-.types{border-top:1px solid var(--ink)}
-.types .row{display:flex;justify-content:space-between;gap:14px;padding:13px 4px;border-bottom:1px solid var(--hair);font-size:14px;align-items:baseline}
-.types .row b{font-family:var(--serif);font-weight:600;font-size:16px}
-.types .st{font-size:11px;font-weight:700;letter-spacing:.18em;white-space:nowrap;color:var(--bronze)}
-.rulebox{background:var(--cream);padding:22px 26px;margin:16px 0}
-.rulebox h3{font-family:var(--serif);font-size:19px;margin-bottom:8px}
-footer{margin-top:52px;border-top:3px double var(--ink);padding-top:18px;font-size:12px;letter-spacing:.06em;color:var(--sub);text-align:center}
-footer p{margin-bottom:7px}
-.tw{overflow-x:auto}
-@media (max-width:720px){h1{font-size:29px}.brand{font-size:18px}table{font-size:12.5px}td img.thumb{width:64px;height:48px}.honest{text-align:left}}
+* { margin:0; padding:0; box-sizing:border-box; border-radius:0!important;}
+:root{
+  --ink:#1a1815; --sub:#6f695d; --hair:#ddd5c6; --cream:#faf7f1; --bronze:#8c6a3f;
+  --red:#b3001b; --yellow:#ffd400;
+  --serif:"Hiragino Mincho ProN","Hiragino Mincho Pro","YuMincho","Yu Mincho","Noto Serif JP","MS PMincho",serif;
+  --sans:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif;
+}
+body { font-family:var(--sans); color:var(--ink); background:#fff; line-height:1.7;}
+a { color:inherit;}
+.topbar { display:flex; justify-content:space-between; align-items:baseline; padding:14px 16px 10px; border-bottom:3px double var(--ink); max-width:1120px; margin:0 auto;}
+.topbar .logo { font-family:var(--serif); font-size:21px; font-weight:600; letter-spacing:.3em;}
+.topbar .credit { font-size:9.5px; letter-spacing:.16em; color:var(--sub);}
+.wrap { max-width:1120px; margin:0 auto; padding:0 24px 72px;}
+.toc { min-height:100svh; display:flex; flex-direction:column; padding:0 16px; max-width:1120px; margin:0 auto;}
+.toc .topbar { width:100%; padding-left:4px; padding-right:4px;}
+.toc .lead { padding:14px 4px 12px; display:flex; justify-content:space-between; align-items:baseline; gap:12px;}
+.toc .lead h1 { font-family:var(--serif); font-size:24px; font-weight:600; letter-spacing:.05em; line-height:1.45;}
+.toc .lead .wk { font-size:10.5px; font-weight:700; letter-spacing:.22em; color:var(--bronze); white-space:nowrap;}
+.tgrid { flex:1; display:grid; grid-template-columns:1.25fr 1fr; grid-template-rows:1fr 1fr; gap:10px; padding-bottom:10px; min-height:0;}
+.titem { position:relative; overflow:hidden; background:#eee7da; display:block; text-decoration:none;}
+.titem.big { grid-row:1 / 3;}
+.titem img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block;}
+.titem .bar { position:absolute; left:0; right:0; bottom:0; background:rgba(255,255,255,.94); padding:8px 12px 9px; display:flex; align-items:baseline; gap:10px;}
+.titem .num { font-family:var(--serif); font-size:24px; font-weight:600; color:var(--bronze); line-height:1; flex:none;}
+.titem .txt { min-width:0;}
+.titem .name { font-family:var(--serif); font-size:15.5px; font-weight:600; line-height:1.4; letter-spacing:.02em;}
+.titem .one { font-size:11px; color:#4c473f; line-height:1.5;}
+.titem .chip { position:absolute; top:10px; left:10px;}
+.tocfoot { padding:10px 4px 14px; border-top:1px solid var(--hair); display:flex; justify-content:space-between; font-size:10.5px; letter-spacing:.14em; color:var(--sub);}
+.chip { background:var(--yellow); color:var(--ink); padding:3px 13px; font-size:11px; font-weight:700; letter-spacing:.22em; white-space:nowrap; flex:none;}
+.chip.red { background:var(--red); color:#fff;}
+.chip.plain { background:#fff; color:var(--ink); border:1px solid var(--ink);}
+.points { background:var(--cream); margin:30px 0 6px; padding:24px 30px 18px;}
+.points h2 { font-size:11px; letter-spacing:.3em; color:var(--bronze); font-weight:700; margin-bottom:8px;}
+.points ol { list-style:none;}
+.points li { font-family:var(--serif); font-size:17px; font-weight:600; padding:11px 0; border-top:1px solid var(--hair); display:flex; align-items:baseline;}
+.points li:first-child { border-top:none;}
+.points li b { font-family:var(--serif); font-size:29px; font-weight:600; color:var(--bronze); margin-right:16px; line-height:1; min-width:26px;}
+.sec { margin-top:56px;}
+.sec-head { display:flex; flex-direction:column; gap:3px; border-bottom:3px double var(--ink); padding-bottom:10px; margin-bottom:26px;}
+.sec-head h2 { font-family:var(--serif); font-size:31px; font-weight:600; letter-spacing:.1em;}
+.sec-head p { order:-1; font-size:11px; letter-spacing:.22em; color:var(--bronze);}
+.card { margin-bottom:44px; background:#fff; border-top:1px solid var(--ink); padding-top:13px;}
+.card .label { display:flex; justify-content:space-between; align-items:center; padding:0 0 11px; font-size:11px; font-weight:700; letter-spacing:.18em;}
+.card img.hero { width:100%; height:430px; object-fit:cover; display:block;}
+.card.lead img.hero { height:620px;}
+.card .body { padding:22px 6px 4px;}
+.card h3 { font-family:var(--serif); font-size:29px; font-weight:600; line-height:1.5; letter-spacing:.03em; margin-bottom:14px;}
+.facts { list-style:none; font-size:15px;}
+.facts li { padding:8px 0; border-top:1px solid var(--hair);}
+.facts li:first-child { border-top:none;}
+.facts .k { font-weight:900; margin-right:10px; font-size:12px; letter-spacing:.14em; color:var(--bronze);}
+.verdict { margin-top:18px; font-family:var(--serif); font-size:19px; font-weight:600; letter-spacing:.03em; border-left:3px solid var(--ink); padding-left:16px;}
+.src { margin-top:13px; font-size:11px; letter-spacing:.1em; color:var(--sub);}
+.grid { display:grid; grid-template-columns:1fr 1fr; gap:36px;}
+.grid .card { margin-bottom:0;}
+.grid .card img.hero { height:350px;}
+.grid .card h3 { font-size:22px;}
+.grid .facts { font-size:14px;}
+.grid .verdict { font-size:16px;}
+.strip { display:grid; grid-template-columns:repeat(3,1fr); gap:28px;}
+.cell { border-top:1px solid var(--ink); padding-top:12px;}
+.cell img { width:100%; height:235px; object-fit:cover; display:block;}
+.cell .in { padding:14px 2px 0;}
+.cell .name { font-family:var(--serif); font-size:15px; font-weight:600; line-height:1.55;}
+.cell .big { font-family:var(--serif); font-size:33px; font-weight:600; line-height:1.3; margin:7px 0 3px; letter-spacing:.02em;}
+.cell .note { font-size:12px; color:#4c473f;}
+.types { border-top:1px solid var(--ink);}
+.types .row { display:flex; justify-content:space-between; gap:14px; padding:13px 4px; border-bottom:1px solid var(--hair); font-size:14px; align-items:baseline;}
+.types .row b { font-family:var(--serif); font-weight:600; font-size:16px; letter-spacing:.04em;}
+.types .st { font-size:11px; font-weight:700; letter-spacing:.18em; white-space:nowrap; color:var(--bronze);}
+.tbl { width:100%; border-collapse:collapse; font-size:13.5px;}
+.tbl th,.tbl td { border-top:1px solid var(--hair); padding:10px 8px; text-align:left; vertical-align:top;}
+.tbl th { font-size:11px; letter-spacing:.16em; color:var(--bronze); border-top:none; white-space:nowrap;}
+.honest { margin-top:56px; background:var(--cream); padding:28px 30px; text-align:center;}
+.honest .nums { font-size:14px; font-weight:700; letter-spacing:.08em; line-height:2.1;}
+.honest .nums b { font-family:var(--serif); font-size:25px; font-weight:600;}
+.honest .sub { font-size:12.5px; color:#4c473f; letter-spacing:.05em;}
+.honest p { margin-top:10px; font-size:13.5px; color:#33302a;}
+.issue { padding:34px 4px 6px;}
+.issue .vol { font-size:11px; font-weight:700; letter-spacing:.3em; color:var(--bronze);}
+.issue h1 { font-family:var(--serif); font-size:34px; font-weight:600; letter-spacing:.06em; line-height:1.45; margin:10px 0 8px;}
+.issue .period { font-size:12.5px; color:var(--sub); letter-spacing:.1em;}
+.issue .intro { margin-top:16px; font-size:14.5px; max-width:640px;}
+footer { margin-top:52px; border-top:3px double var(--ink); padding-top:18px; font-size:12px; letter-spacing:.06em; color:var(--sub); text-align:center;}
+footer p { margin-bottom:7px;}
+@media (max-width:720px) {
+.toc .lead h1 { font-size:20px;}
+.titem .name { font-size:13.5px;}
+.titem .one { font-size:10px;}
+.titem .num { font-size:19px;}
+.points { padding:20px 18px 12px;}
+.points li { font-size:15px;}
+.card .label { font-size:10px; letter-spacing:.1em; gap:10px;}
+.chip { padding:3px 9px; letter-spacing:.14em;}
+.card img.hero { height:300px;}
+.card.lead img.hero { height:400px;}
+.card h3 { font-size:23px;}
+.grid { grid-template-columns:1fr;}
+.strip { grid-template-columns:1fr;}
+.cell img { height:230px;}
+.sec-head h2 { font-size:25px;}
+.honest { text-align:left;}
+footer { text-align:left;}
+.issue h1 { font-size:26px;}
+.tbl { font-size:12.5px;}
+}
+@media (min-width:721px){
+.toc .lead h1 { font-size:31px;}
+.titem .name { font-size:19px;}
+.titem .one { font-size:12.5px;}
+}
+.push-guide{background:var(--cream);border-top:2px solid var(--ink);border-bottom:1px solid var(--ink);padding:2.2rem 1.2rem;margin:2.5rem 0;color:var(--ink);}
+.push-guide h2{font-family:var(--serif);font-size:1.55rem;line-height:1.5;margin:0 0 .4rem;}
+.push-guide .push-lead{font-size:.95rem;line-height:1.9;margin:0 0 1.4rem;}
+.push-guide ol{list-style:none;counter-reset:step;margin:0 0 1.4rem;padding:0;display:grid;gap:1rem;}
+.push-guide ol li{counter-increment:step;display:flex;gap:1rem;align-items:flex-start;line-height:1.8;font-size:.95rem;}
+.push-guide ol li::before{content:counter(step);font-family:var(--serif);font-size:2rem;line-height:1;color:var(--bronze);min-width:2rem;}
+.push-guide button{appearance:none;border:1px solid var(--ink);background:var(--ink);color:var(--cream);padding:.8rem 1.6rem;font-size:.95rem;letter-spacing:.08em;cursor:pointer;}
+.push-guide button[data-push-unsubscribe]{background:transparent;color:var(--ink);}
+.push-guide button[hidden]{display:none;}
+.push-guide .push-message{font-size:.9rem;line-height:1.8;margin:.9rem 0 0;}
+.push-guide .push-notes{font-size:.8rem;line-height:1.9;color:#444;border-top:1px solid var(--hair);margin-top:1.4rem;padding-top:1rem;}
+.push-guide .push-notes p{margin:.2rem 0;}
+.watch-btn{appearance:none;border:1px solid var(--ink);background:var(--cream);color:var(--ink);padding:.6rem 1.2rem;font-size:.9rem;letter-spacing:.06em;cursor:pointer;font-family:var(--sans);}
+.watch-btn.is-watching{background:var(--ink);color:var(--cream);}
+.watch-note{font-size:.78rem;line-height:1.8;color:#444;margin:.5rem 0 0;}
+.watch-area{margin:0 0 2.5rem;}
+.watch-area h3{font-family:var(--serif);font-size:19px;font-weight:600;margin-bottom:10px;}
+.watch-area ul{list-style:none;font-size:14px;}
+.watch-area li{padding:8px 0;border-top:1px solid var(--hair);}
+.watch-area p{font-size:13.5px;color:#4c473f;}
+.watch-area button{appearance:none;border:1px solid var(--ink);background:#fff;color:var(--ink);padding:.2rem .7rem;font-size:.78rem;cursor:pointer;margin-left:8px;}
 </style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Q47YB1JE17"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-Q47YB1JE17',{anonymize_ip:true});</script>
+<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script src="/aio/yohou/js/onesignal-init.js" defer></script>
+
 </head>
 <body>
+
+<div class="topbar"><span class="logo">買い物の予報</span><span class="credit">by レイクラム</span></div>
 <div class="wrap">
-<header>
-<div class="brand"><a href="index.html">レイクラム買う側観測所</a><span>買う側のための、買い物の予報と注意報</span></div>
-<h1>答え合わせ</h1>
-<p class="sub">漏らした件から先に、全部出します。</p>
-<div class="meta"><span>発表：2026年12月6日</span><span>観測：レイクラム（自社観測・一次情報）</span><span>個人情報は集めません／情報は全員に同時公開</span></div>
-</header>
-<nav class="pages"><a href="index.html">トップ</a><a href="urikire.html">予報台帳</a><a href="gyakuhiki.html">逆引き</a><a href="kekka.html">答え合わせ</a><a href="types.html">注意報の種類</a><a href="rule.html">判定のルール</a><a href="about.html">観測所について</a><a href="business.html">会社の方へ</a></nav>
-
-<section class="sec">
-<div class="sec-head"><h2>漏らした件 ― 18件を先に並べます</h2><p>予報しなかったのに、テレビに出たもの</p></div>
-<p class="lead">観測開始後（2026年11月29日〜12月5日）にテレビで紹介された20件のうち、レイクラムが予報に登録していなかった18件です。隠さず、先に並べます。</p>
-<div class="tw"><table>
-<tr><th>放送日</th><th>項目</th><th>番組</th><th>兆しの出所（後から確認）</th></tr>
-<tr><td>2026-11-29</td><td>宇宙水道局（天地人、衛星データ×AIの漏水診断）</td><td>がっちりマンデー!!</td><td>公式発表（先行利用申込開始・導入100事業体突破）</td></tr><tr><td>2026-11-29</td><td>タレスカAI面接（Preferred Networks）</td><td>がっちりマンデー!!</td><td>前身サービスの提供開始（PFN公式発表、月まで特定）</td></tr><tr><td>2026-11-30</td><td>アドベントカレンダー2026（LUSH／DEAN &amp; DELUCA等）</td><td>めざましテレビ「イマドキ」</td><td>公式アプリで先行予約開始（LUSH）</td></tr><tr><td>2026-11-30</td><td>じゅ〜しぃおむすび（日本アクセス Delcy）</td><td>ZIP!</td><td>公式発表（日本アクセス）</td></tr><tr><td>2026-11-30</td><td>マルチグリルクッカー GRISIA〈グリシア〉（タイガー魔法瓶）</td><td>THE TIME,「プチマーケ」</td><td>公式発表（タイガー魔法瓶）</td></tr><tr><td>2026-12-01</td><td>最新セルフネイル事情（mt french nail seal／フィンガースーツ）</td><td>THE TIME,「プチマーケ」</td><td>発売（カモ井加工紙）</td></tr><tr><td>2026-12-01</td><td>ごま福堂の金ごま商品</td><td>ヒルナンデス！</td><td>初出を特定できる公式発表・報道を確認できず</td></tr><tr><td>2026-12-01</td><td>カインズの掃除・収納グッズ</td><td>やすとも・友近のキメツケ！（関西ローカル）</td><td>個別商品の発売日・初出は確認できず</td></tr><tr><td>2026-12-02</td><td>ポケビー（POKEVee）次世代ビデオ通信トランシーバー</td><td>めざましテレビ「ココ調」おもちゃランキング1位</td><td>小売の販売開始（ヨドバシ.com表示）</td></tr><tr><td>2026-12-02</td><td>キラ★ガチャシール ぷっくりドロップ（タカラトミー）</td><td>めざましテレビ「ココ調」同2位</td><td>発売発表（タカラトミー）</td></tr><tr><td>2026-12-02</td><td>にっこり梨（栃木県の大玉ナシ）</td><td>ヒルナンデス！栃木バスツアー</td><td>品種登録（栃木県農業試験場）</td></tr><tr><td>2026-12-02</td><td>家政婦マコのポリ袋調理</td><td>DayDay.</td><td>初の著書の刊行（ワニブックス）</td></tr><tr><td>2026-12-03</td><td>赤箱ビューティクリーム（牛乳石鹸）</td><td>ヒルナンデス！売上1位クイズ</td><td>発売発表（牛乳石鹸共進社）</td></tr><tr><td>2026-12-03</td><td>TECHOCOアイコンスタンプ「綾野」（NOLTY）</td><td>ヒルナンデス！売上1位クイズ</td><td>公式通販で予約販売開始（JMAM）</td></tr><tr><td>2026-12-04</td><td>コンビニの中華ロボ（ローソンの炒め調理ロボット）</td><td>めざましテレビ／THE TIME,</td><td>ローソンが先行導入し報道（TBS NEWS DIG）。月まで特定</td></tr><tr><td>2026-12-05</td><td>USJ冬イベント『ユニバーサル・ホリデー・ワンダーズ』</td><td>王様のブランチ「トレンド部」</td><td>公式発表（USJ）</td></tr><tr><td>2026-12-05</td><td>オードリー（AUDREY）東京駅グランスタ店のいちご菓子</td><td>土曜はナニする！？</td><td>東京駅グランスタ店オープン</td></tr><tr><td>2026-12-05</td><td>ディズニー・クリスマス2026</td><td>王様のブランチ午後の部</td><td>公式発表（オリエンタルランド）</td></tr>
-</table></div>
+<section class="issue">
+<p class="vol">当たったか・外れたか ／ RESULTS</p>
+<h1>漏らした件から、先に並べます。</h1>
+<p class="period">当たった・外れたが決まったのは 0件／どれくらい当たるか（120日以内にテレビに出た割合） 算出前。決まった件数が0件の間は「算出前」と書きます。</p>
 </section>
-<section class="sec">
-<div class="sec-head"><h2>予報の答え合わせ</h2><p>判定確定 0件／到達率 算出前</p></div>
-<div class="honest" style="margin-top:0">
-<p class="nums">的中 <b>0件</b>／はずれ確定 <b>0件</b>／判定待ち <b>24件</b>／120日以内テレビ報道到達率 <b>算出前</b></p>
-<p>最初の判定が確定するのは、登録から120日の窓が閉じる2027年3月末以降です。それまでは到達率を出しません。</p>
-</div>
-<div class="rulebox"><h3>「的中にしない」と記録した例</h3>
-<p>ピックルボール（予報No.4）：テレビ朝日『つながるピックル』（2026年11月29日放送回）で扱われましたが、スポーツ専門のミニ番組で、判定の対象であるニュース・情報番組の紹介には当たらないため、的中にしませんでした。</p>
-<p>ノロウイルス家庭内対策（予報No.19）：フジテレビ『ノンストップ！』（2026年12月3日放送）で家庭対策は確認できましたが、予報の主題である「塩素系消毒の濃度」への言及が確認できなかったため、的中にしませんでした。</p>
-<p>迷った場合は、自社に不利な側に倒すのがルールです（<a href="rule.html">判定のルール</a>）。</p></div>
+<section class="sec"><div class="sec-head"><h2>漏らした到達（18件）</h2><p>予報しなかったのに、テレビに出たもの</p></div>
+<table class="tbl"><tr><th>放送日</th><th>項目</th><th>番組</th><th>記録</th></tr>
+<tr><td>2026-11-29</td><td>宇宙水道局（天地人、衛星データ×AIの漏水診断）</td><td>がっちりマンデー!!</td><td>漏らしていた</td></tr>
+<tr><td>2026-11-29</td><td>タレスカAI面接（Preferred Networks）</td><td>がっちりマンデー!!</td><td>漏らしていた</td></tr>
+<tr><td>2026-11-30</td><td>アドベントカレンダー2026（LUSH／DEAN &amp; DELUCA等）</td><td>めざましテレビ「イマドキ」</td><td>漏らしていた</td></tr>
+<tr><td>2026-11-30</td><td>じゅ〜しぃおむすび（日本アクセス Delcy）</td><td>ZIP!</td><td>漏らしていた</td></tr>
+<tr><td>2026-11-30</td><td>マルチグリルクッカー GRISIA〈グリシア〉（タイガー魔法瓶）</td><td>THE TIME,「プチマーケ」</td><td>漏らしていた</td></tr>
+<tr><td>2026-12-01</td><td>最新セルフネイル事情（mt french nail seal／フィンガースーツ）</td><td>THE TIME,「プチマーケ」</td><td>漏らしていた</td></tr>
+<tr><td>2026-12-01</td><td>ごま福堂の金ごま商品</td><td>ヒルナンデス！</td><td>漏らしていた</td></tr>
+<tr><td>2026-12-01</td><td>カインズの掃除・収納グッズ</td><td>やすとも・友近のキメツケ！（関西ローカル）</td><td>漏らしていた</td></tr>
+<tr><td>2026-12-02</td><td>ポケビー（POKEVee）次世代ビデオ通信トランシーバー</td><td>めざましテレビ「ココ調」おもちゃランキング1位</td><td>漏らしていた</td></tr>
+<tr><td>2026-12-02</td><td>キラ★ガチャシール ぷっくりドロップ（タカラトミー）</td><td>めざましテレビ「ココ調」同2位</td><td>漏らしていた</td></tr>
+<tr><td>2026-12-02</td><td>にっこり梨（栃木県の大玉ナシ）</td><td>ヒルナンデス！栃木バスツアー</td><td>漏らしていた</td></tr>
+<tr><td>2026-12-02</td><td>家政婦マコのポリ袋調理</td><td>DayDay.</td><td>漏らしていた</td></tr>
+<tr><td>2026-12-03</td><td>赤箱ビューティクリーム（牛乳石鹸）</td><td>ヒルナンデス！売上1位クイズ</td><td>漏らしていた</td></tr>
+<tr><td>2026-12-03</td><td>TECHOCOアイコンスタンプ「綾野」（NOLTY）</td><td>ヒルナンデス！売上1位クイズ</td><td>漏らしていた</td></tr>
+<tr><td>2026-12-04</td><td>コンビニの中華ロボ（ローソンの炒め調理ロボット）</td><td>めざましテレビ／THE TIME,</td><td>漏らしていた</td></tr>
+<tr><td>2026-12-05</td><td>USJ冬イベント『ユニバーサル・ホリデー・ワンダーズ』</td><td>王様のブランチ「トレンド部」</td><td>漏らしていた</td></tr>
+<tr><td>2026-12-05</td><td>オードリー（AUDREY）東京駅グランスタ店のいちご菓子</td><td>土曜はナニする！？</td><td>漏らしていた</td></tr>
+<tr><td>2026-12-05</td><td>ディズニー・クリスマス2026</td><td>王様のブランチ午後の部</td><td>漏らしていた</td></tr>
+</table></section>
+<section class="sec"><div class="sec-head"><h2>兆しで捕捉（2件）</h2><p>兆しの段階で記録できていたもの。予報の的中とは別に数えます</p></div>
+<table class="tbl"><tr><th>放送日</th><th>項目</th><th>番組</th><th>記録</th></tr>
+<tr><td>2026-11-29</td><td>ピックルボール</td><td>つながるピックル（スポーツ・ミニ番組）</td><td>兆しで捕捉（予報No.4と同日登録。対象の情報番組ではないため予報の的中には数えない）（<a href="urikire.html#no4">予報台帳 No.4</a>）</td></tr>
+<tr><td>2026-12-03</td><td>ノロウイルス家庭内対策</td><td>ノンストップ！</td><td>兆しで捕捉（予報No.19。主題の塩素濃度は放送で確認できず、予報の的中にはしない）（<a href="urikire.html#no19">予報台帳 No.19</a>）</td></tr>
+</table></section>
+<section class="sec"><div class="sec-head"><h2>当たったか・外れたか（決まった0件）</h2><p>予報の結果が決まったもの</p></div>
+<table class="tbl"><tr><th>登録日</th><th>内容</th><th>番組</th><th>結果</th></tr>
+<tr><td colspan="4">まだありません。</td></tr>
+</table></section>
+<section class="honest">
+<p class="nums">予報 <b>24</b>件／逆引き <b>49</b>件／値上げ <b>7</b>発表／販売終了 <b>6</b>件／放送後の観測 <b>9</b>件</p>
+<p class="sub">当たった・外れたが決まったのは <b>0</b>件／どれくらい当たるか（120日以内にテレビに出た割合） <b>算出前</b>（2026年12月7日時点）</p>
+<p>まだ確定した実績は0件です。外れたら、外れたとここに書きます。漏らした件（予報しなかったのにテレビに出たもの）も、<a href="kekka.html">当たったか・外れたかのページ</a>で先に並べます。件数は毎日、観測のたびに増えます。</p>
 </section>
-
 <footer>
-<p><a href="index.html">トップ</a>｜<a href="urikire.html">テレビ売り切れ注意報（予報台帳）</a>｜<a href="neage.html">値上げ注意報</a>｜<a href="shuryo.html">販売終了注意報</a>｜<a href="timing.html">放送タイミング実測</a>｜<a href="gyakuhiki.html">テレビ到達の逆引き</a>｜<a href="kekka.html">答え合わせ</a>｜<a href="types.html">注意報の種類</a>｜<a href="rule.html">判定のルール</a>｜<a href="about.html">観測所について</a>｜<a href="business.html">会社の方へ</a></p>
-<p>このサイトは個人情報を集めません。情報は全員に同時公開し、先行販売はしません。</p>
+<p><a href="index.html">トップ</a>｜<a href="urikire.html">テレビ売り切れ注意報（予報台帳）</a>｜<a href="neage.html">値上げ注意報</a>｜<a href="shuryo.html">販売終了注意報</a>｜<a href="kairi.html">定価よりいくら高いか</a>｜<a href="nisebiki.html">本当にお得か</a>｜<a href="teiki.html">定期購入（結局いくら払うか）</a>｜<a href="review.html">レビューの実測検証</a>｜<a href="timing.html">放送タイミング実測</a>｜<a href="gyakuhiki.html">さっきテレビで見たやつ</a>｜<a href="kekka.html">当たったか・外れたか</a>｜<a href="types.html">注意報の種類</a>｜<a href="backnumber/index.html">バックナンバー</a>｜<a href="rule.html">判定のルール</a>｜<a href="about.html">観測所について</a>｜<a href="business.html">会社の方へ</a></p>
+<p>見張り：気になる予報は、<a href="urikire.html">予報台帳</a>から個別ページを開いて「見張る」を押すと、放送が決まったとき・売り切れを実測したとき・答え合わせが出たときに知らせる対象になります。通知の許可は<a href="index.html">トップ</a>から。</p>
+<p>段階の表示：<span class="chip">注意報</span> 兆しを観測中　<span class="chip red">警報</span> 放送が確定したときだけ出します</p>
+<p>このサイトは個人情報を集めません。見張りはブラウザ通知とカレンダー購読だけです。情報は全員に同時公開し、先行販売はしません。</p>
 <p>運営：レイクラム（買う側の観測所）／お金の出どころは売る側へのデータ販売で、買う側は無料です。</p>
 </footer>
 </div>
+
+<script src="/aio/yohou/js/push-subscribe.js"></script>
+<script src="/aio/yohou/js/watch.js"></script>
 </body>
 </html>

@@ -1,36 +1,106 @@
 {
- "generated_at": "2026-12-06T22:30:00+09:00",
+ "generated_at": "2026-12-07T04:54:24+09:00",
  "items": [
   {
    "id": "urikire-24",
-   "source_name": "Herald Business（BGFリテール発表）",
-   "source_url": "",
-   "state": "sign",
-   "state_label": "兆し（未上陸）",
    "title": "韓国CU「ピザチョルピョン（ピザソルギ／餅ピザ）」",
+   "state": "sign",
+   "state_label": "兆し",
    "updated_at": "2026-12-06",
+   "source_name": "Herald Business（2026-10-06、BGFリテール発表）（強）",
+   "source_url": "",
    "url": "urikire.html#no24"
   },
   {
    "id": "urikire-23",
-   "source_name": "USA TODAY（2026-12-04）",
-   "source_url": "",
+   "title": "米国Hapiko「Stickerbox」AI音声ステッカープリンター",
    "state": "sign",
    "state_label": "上昇",
-   "title": "米国Hapiko「Stickerbox」AI音声ステッカープリンター",
    "updated_at": "2026-12-05",
+   "source_name": "USA TODAY（2026-12-04）（強）",
+   "source_url": "",
    "url": "urikire.html#no23"
   },
   {
-   "id": "urikire-21",
-   "source_name": "Citizen Times／Desert Sun／Inc.（2026-12-01）",
-   "source_url": "",
+   "id": "urikire-22",
+   "title": "米国トレーダージョーズ「ジュエルトーン・ミニトート」（2026年ホリデー版）",
    "state": "sign",
    "state_label": "上昇",
+   "updated_at": "2026-12-04",
+   "source_name": "RGJ／Secret Los Angeles（2026-12-01〜02）（中〜強）",
+   "source_url": "",
+   "url": "urikire.html#no22"
+  },
+  {
+   "id": "urikire-21",
    "title": "米国スターバックス「ベアリスタ」2026年復刻＋サプライズボックス",
+   "state": "sign",
+   "state_label": "上昇",
    "updated_at": "2026-12-03",
+   "source_name": "Citizen Times／Desert Sun／Inc.（2026-12-01）＋Bloomberg発日本語ニュース（",
+   "source_url": "",
    "url": "urikire.html#no21"
+  },
+  {
+   "id": "urikire-20",
+   "title": "CU×MUZE オーディオブック・デザート（テキストヒップ）",
+   "state": "sign",
+   "state_label": "兆し",
+   "updated_at": "2026-12-03",
+   "source_name": "聯合ニュース／Newsis／Herald Business（2026-11-26、CU発表）（強）",
+   "source_url": "",
+   "url": "urikire.html#no20"
+  },
+  {
+   "id": "urikire-19",
+   "title": "ノロウイルス家庭内対策（塩素系消毒の濃度）",
+   "state": "sign",
+   "state_label": "兆し",
+   "updated_at": "2026-12-02",
+   "source_name": "豊中市教委発表・FNN報道（強）",
+   "source_url": "",
+   "url": "urikire.html#no19"
+  },
+  {
+   "id": "urikire-18",
+   "title": "Amazonカートボックス仕組み変更（新・最安値表示）",
+   "state": "sign",
+   "state_label": "兆し",
+   "updated_at": "2026-12-02",
+   "source_name": "朝日新聞／公取委認定（強）",
+   "source_url": "",
+   "url": "urikire.html#no18"
+  },
+  {
+   "id": "urikire-17",
+   "title": "韓国コンビニ いちごサンド オープンラン",
+   "state": "sign",
+   "state_label": "兆し",
+   "updated_at": "2026-12-02",
+   "source_name": "個人ブログ型まとめ単一（中）",
+   "source_url": "",
+   "url": "urikire.html#no17"
+  },
+  {
+   "id": "urikire-16",
+   "title": "맛피아 감자스틱（マッピア ポテトスティック）",
+   "state": "sign",
+   "state_label": "兆し",
+   "updated_at": "2026-12-02",
+   "source_name": "Wikitree／CU発表（強）",
+   "source_url": "",
+   "url": "urikire.html#no16"
+  },
+  {
+   "id": "urikire-15",
+   "title": "南大門スカーフ（한양사）",
+   "state": "sign",
+   "state_label": "未上陸",
+   "updated_at": "2026-12-01",
+   "source_name": "中央日報報道（強）",
+   "source_url": "",
+   "url": "urikire.html#no15"
   }
  ],
- "note": "2026年12月6日時点の予報台帳の実データ（全件 sign・判定確定0件）。"
+ "note": "2026年12月7日時点の予報台帳の実データ（判定確定0件）。"
 }

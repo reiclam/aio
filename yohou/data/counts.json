@@ -1,0 +1,85 @@
+{
+ "as_of": "2026-12-07",
+ "note": "値は台帳・CSVの実集計のみ（generate.py が再集計）。単位が違うものを合算した総数は作らない。",
+ "counts": {
+  "forecast_registered": {
+   "label": "予報の登録",
+   "unit": "件",
+   "value": 24,
+   "source": "aio-affiliate/site/data/trend_forecast.csv"
+  },
+  "judged": {
+   "label": "判定確定",
+   "unit": "件",
+   "value": 0,
+   "source": "forecast CSV の status 集計"
+  },
+  "arrival_rate_120d": {
+   "label": "120日以内テレビ報道到達率",
+   "value": null,
+   "display": "算出前",
+   "source": "判定確定0件のため算出前"
+  },
+  "reverse_lookup": {
+   "label": "テレビ到達の逆引き",
+   "unit": "件",
+   "value": 49,
+   "source": "aio-affiliate/site/data/trend_reverse.csv"
+  },
+  "reverse_captured_after_observation": {
+   "label": "観測開始後の捕捉",
+   "unit": "件",
+   "value": 2,
+   "source": "逆引きCSVの集計"
+  },
+  "reverse_missed": {
+   "label": "漏らした到達",
+   "unit": "件",
+   "value": 18,
+   "source": "逆引きCSVの集計"
+  },
+  "pre_broadcast_coverage_rate": {
+   "label": "事前カバー率",
+   "value": 10.0,
+   "display": "10.0%",
+   "source": "逆引きCSVの集計（観測開始後のうち放送前に記録があった割合＝捕捉/観測開始後）"
+  },
+  "forecast_id_linkage": {
+   "label": "予報IDの継承",
+   "unit": "件",
+   "value": 2,
+   "rate": 100.0,
+   "source": "逆引きCSVの捕捉記録に埋まった予報No.を機械抽出（分母は観測開始後の捕捉件数）"
+  },
+  "price_hike_announcements": {
+   "label": "値上げの公式発表",
+   "unit": "発表",
+   "value": 7,
+   "source": "neage_shuryo_ledger.md"
+  },
+  "discontinued": {
+   "label": "販売終了の記録",
+   "unit": "件",
+   "value": 6,
+   "source": "neage_shuryo_ledger.md"
+  },
+  "kairi_records": {
+   "label": "価格の乖離の記録",
+   "unit": "件",
+   "value": 2,
+   "source": "kairi_ledger.md"
+  },
+  "post_broadcast_observed": {
+   "label": "放送後の需要観測",
+   "unit": "件",
+   "value": 9,
+   "source": "post_broadcast_demand.md"
+  },
+  "timing_records": {
+   "label": "放送タイミングの実測",
+   "unit": "件",
+   "value": 0,
+   "source": "broadcast_timing.md の記録セクション"
+  }
+ }
+}

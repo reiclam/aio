@@ -9,28 +9,23 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="買い物の予報">
 <style>
 * { margin:0; padding:0; box-sizing:border-box; border-radius:0!important;}
 :root{
-  --ink:#1a1815;
-  --sub:#6f695d;
-  --hair:#ddd5c6;
-  --cream:#faf7f1;
-  --bronze:#8c6a3f;
-  --red:#b3001b;
-  --yellow:#ffd400;
+  --ink:#1a1815; --sub:#6f695d; --hair:#ddd5c6; --cream:#faf7f1; --bronze:#8c6a3f;
+  --red:#b3001b; --yellow:#ffd400;
   --serif:"Hiragino Mincho ProN","Hiragino Mincho Pro","YuMincho","Yu Mincho","Noto Serif JP","MS PMincho",serif;
   --sans:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif;
 }
 body { font-family:var(--sans); color:var(--ink); background:#fff; line-height:1.7;}
 a { color:inherit;}
-/* ===== 目次（ファーストビュー） ===== */
-.toc { min-height:100svh; display:flex; flex-direction:column; padding:0 16px;}
-.topbar { display:flex; justify-content:space-between; align-items:baseline; padding:14px 4px 10px; border-bottom:3px double var(--ink);}
+.topbar { display:flex; justify-content:space-between; align-items:baseline; padding:14px 16px 10px; border-bottom:3px double var(--ink); max-width:1120px; margin:0 auto;}
 .topbar .logo { font-family:var(--serif); font-size:21px; font-weight:600; letter-spacing:.3em;}
 .topbar .credit { font-size:9.5px; letter-spacing:.16em; color:var(--sub);}
+.wrap { max-width:1120px; margin:0 auto; padding:0 24px 72px;}
+.toc { min-height:100svh; display:flex; flex-direction:column; padding:0 16px; max-width:1120px; margin:0 auto;}
+.toc .topbar { width:100%; padding-left:4px; padding-right:4px;}
 .toc .lead { padding:14px 4px 12px; display:flex; justify-content:space-between; align-items:baseline; gap:12px;}
 .toc .lead h1 { font-family:var(--serif); font-size:24px; font-weight:600; letter-spacing:.05em; line-height:1.45;}
 .toc .lead .wk { font-size:10.5px; font-weight:700; letter-spacing:.22em; color:var(--bronze); white-space:nowrap;}
@@ -43,11 +38,11 @@ a { color:inherit;}
 .titem .txt { min-width:0;}
 .titem .name { font-family:var(--serif); font-size:15.5px; font-weight:600; line-height:1.4; letter-spacing:.02em;}
 .titem .one { font-size:11px; color:#4c473f; line-height:1.5;}
-.titem .chip { position:absolute; top:10px; left:10px; background:var(--yellow); color:var(--ink); padding:3px 11px; font-size:10.5px; font-weight:700; letter-spacing:.2em;}
-.titem .chip.plain { background:#fff; color:var(--ink); border:1px solid var(--ink);}
+.titem .chip { position:absolute; top:10px; left:10px;}
 .tocfoot { padding:10px 4px 14px; border-top:1px solid var(--hair); display:flex; justify-content:space-between; font-size:10.5px; letter-spacing:.14em; color:var(--sub);}
-/* ===== 以下、誌面 ===== */
-.wrap { max-width:1120px; margin:0 auto; padding:0 24px 72px;}
+.chip { background:var(--yellow); color:var(--ink); padding:3px 13px; font-size:11px; font-weight:700; letter-spacing:.22em; white-space:nowrap; flex:none;}
+.chip.red { background:var(--red); color:#fff;}
+.chip.plain { background:#fff; color:var(--ink); border:1px solid var(--ink);}
 .points { background:var(--cream); margin:30px 0 6px; padding:24px 30px 18px;}
 .points h2 { font-size:11px; letter-spacing:.3em; color:var(--bronze); font-weight:700; margin-bottom:8px;}
 .points ol { list-style:none;}
@@ -60,9 +55,6 @@ a { color:inherit;}
 .sec-head p { order:-1; font-size:11px; letter-spacing:.22em; color:var(--bronze);}
 .card { margin-bottom:44px; background:#fff; border-top:1px solid var(--ink); padding-top:13px;}
 .card .label { display:flex; justify-content:space-between; align-items:center; padding:0 0 11px; font-size:11px; font-weight:700; letter-spacing:.18em;}
-.chip { background:var(--yellow); color:var(--ink); padding:3px 13px; font-size:11px; font-weight:700; letter-spacing:.22em; white-space:nowrap; flex:none;}
-.chip.red { background:var(--red); color:#fff;}
-.chip.plain { background:#fff; color:var(--ink); border:1px solid var(--ink);}
 .card img.hero { width:100%; height:430px; object-fit:cover; display:block;}
 .card.lead img.hero { height:620px;}
 .card .body { padding:22px 6px 4px;}
@@ -90,20 +82,19 @@ a { color:inherit;}
 .types .row { display:flex; justify-content:space-between; gap:14px; padding:13px 4px; border-bottom:1px solid var(--hair); font-size:14px; align-items:baseline;}
 .types .row b { font-family:var(--serif); font-weight:600; font-size:16px; letter-spacing:.04em;}
 .types .st { font-size:11px; font-weight:700; letter-spacing:.18em; white-space:nowrap; color:var(--bronze);}
-.pwa { margin-top:56px; background:var(--cream); padding:30px 30px 24px;}
-.pwa h2 { font-family:var(--serif); font-size:26px; font-weight:600; letter-spacing:.06em; line-height:1.5;}
-.pwa .lead { margin-top:8px; font-size:14px; color:#33302a;}
-.pwa ol { list-style:none; margin-top:16px;}
-.pwa li { font-family:var(--serif); font-size:16.5px; font-weight:600; padding:11px 0; border-top:1px solid var(--hair); display:flex; align-items:baseline;}
-.pwa li b { font-family:var(--serif); font-size:27px; font-weight:600; color:var(--bronze); margin-right:16px; line-height:1; min-width:26px;}
-.pwa .btn { display:block; margin-top:20px; background:var(--ink); color:#fff; text-align:center; padding:15px 10px; font-size:14px; font-weight:700; letter-spacing:.22em; text-indent:.22em;}
-.pwa .fine { margin-top:16px; font-size:12px; line-height:1.9; color:#4c473f; list-style:none;}
-.pwa .fine li { font-family:var(--sans); font-weight:400; font-size:12px; padding:2px 0; border-top:none; display:block;}
+.tbl { width:100%; border-collapse:collapse; font-size:13.5px;}
+.tbl th,.tbl td { border-top:1px solid var(--hair); padding:10px 8px; text-align:left; vertical-align:top;}
+.tbl th { font-size:11px; letter-spacing:.16em; color:var(--bronze); border-top:none; white-space:nowrap;}
 .honest { margin-top:56px; background:var(--cream); padding:28px 30px; text-align:center;}
-.honest .nums { font-size:14px; font-weight:700; letter-spacing:.1em;}
+.honest .nums { font-size:14px; font-weight:700; letter-spacing:.08em; line-height:2.1;}
 .honest .nums b { font-family:var(--serif); font-size:25px; font-weight:600;}
-.honest .sub { font-size:12.5px; color:#4c473f; letter-spacing:.05em; margin-top:6px;}
+.honest .sub { font-size:12.5px; color:#4c473f; letter-spacing:.05em;}
 .honest p { margin-top:10px; font-size:13.5px; color:#33302a;}
+.issue { padding:34px 4px 6px;}
+.issue .vol { font-size:11px; font-weight:700; letter-spacing:.3em; color:var(--bronze);}
+.issue h1 { font-family:var(--serif); font-size:34px; font-weight:600; letter-spacing:.06em; line-height:1.45; margin:10px 0 8px;}
+.issue .period { font-size:12.5px; color:var(--sub); letter-spacing:.1em;}
+.issue .intro { margin-top:16px; font-size:14.5px; max-width:640px;}
 footer { margin-top:52px; border-top:3px double var(--ink); padding-top:18px; font-size:12px; letter-spacing:.06em; color:var(--sub); text-align:center;}
 footer p { margin-bottom:7px;}
 @media (max-width:720px) {
@@ -122,266 +113,138 @@ footer p { margin-bottom:7px;}
 .strip { grid-template-columns:1fr;}
 .cell img { height:230px;}
 .sec-head h2 { font-size:25px;}
-.pwa { padding:22px 18px 16px;}
-.pwa h2 { font-size:21px;}
-.pwa li { font-size:15px;}
 .honest { text-align:left;}
 footer { text-align:left;}
+.issue h1 { font-size:26px;}
+.tbl { font-size:12.5px;}
 }
 @media (min-width:721px){
-.toc { padding:0 44px;}
 .toc .lead h1 { font-size:31px;}
 .titem .name { font-size:19px;}
 .titem .one { font-size:12.5px;}
 }
+.push-guide{background:var(--cream);border-top:2px solid var(--ink);border-bottom:1px solid var(--ink);padding:2.2rem 1.2rem;margin:2.5rem 0;color:var(--ink);}
+.push-guide h2{font-family:var(--serif);font-size:1.55rem;line-height:1.5;margin:0 0 .4rem;}
+.push-guide .push-lead{font-size:.95rem;line-height:1.9;margin:0 0 1.4rem;}
+.push-guide ol{list-style:none;counter-reset:step;margin:0 0 1.4rem;padding:0;display:grid;gap:1rem;}
+.push-guide ol li{counter-increment:step;display:flex;gap:1rem;align-items:flex-start;line-height:1.8;font-size:.95rem;}
+.push-guide ol li::before{content:counter(step);font-family:var(--serif);font-size:2rem;line-height:1;color:var(--bronze);min-width:2rem;}
+.push-guide button{appearance:none;border:1px solid var(--ink);background:var(--ink);color:var(--cream);padding:.8rem 1.6rem;font-size:.95rem;letter-spacing:.08em;cursor:pointer;}
+.push-guide button[data-push-unsubscribe]{background:transparent;color:var(--ink);}
+.push-guide button[hidden]{display:none;}
+.push-guide .push-message{font-size:.9rem;line-height:1.8;margin:.9rem 0 0;}
+.push-guide .push-notes{font-size:.8rem;line-height:1.9;color:#444;border-top:1px solid var(--hair);margin-top:1.4rem;padding-top:1rem;}
+.push-guide .push-notes p{margin:.2rem 0;}
+.watch-btn{appearance:none;border:1px solid var(--ink);background:var(--cream);color:var(--ink);padding:.6rem 1.2rem;font-size:.9rem;letter-spacing:.06em;cursor:pointer;font-family:var(--sans);}
+.watch-btn.is-watching{background:var(--ink);color:var(--cream);}
+.watch-note{font-size:.78rem;line-height:1.8;color:#444;margin:.5rem 0 0;}
+.watch-area{margin:0 0 2.5rem;}
+.watch-area h3{font-family:var(--serif);font-size:19px;font-weight:600;margin-bottom:10px;}
+.watch-area ul{list-style:none;font-size:14px;}
+.watch-area li{padding:8px 0;border-top:1px solid var(--hair);}
+.watch-area p{font-size:13.5px;color:#4c473f;}
+.watch-area button{appearance:none;border:1px solid var(--ink);background:#fff;color:var(--ink);padding:.2rem .7rem;font-size:.78rem;cursor:pointer;margin-left:8px;}
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q47YB1JE17"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-Q47YB1JE17',{anonymize_ip:true});</script>
+<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script src="/aio/yohou/js/onesignal-init.js" defer></script>
+
 </head>
 <body>
 
-<!-- ===== 目次（ファーストビュー） ===== -->
 <section class="toc">
-  <div class="topbar">
-    <span class="logo">買い物の予報</span>
-    <span class="credit">by レイクラム</span>
-  </div>
+  <div class="topbar"><span class="logo">買い物の予報</span><span class="credit">by レイクラム</span></div>
   <div class="lead">
     <h1>今週の買い物は、<br>テレビに出る前に見る。</h1>
-    <span class="wk">今週の目次</span>
+    <span class="wk">今週の目次 ／ 第1号</span>
   </div>
   <div class="tgrid">
-    <a class="titem big" href="urikire.html">
-      <img src="img/bearista.jpg" alt="米国スターバックス「ベアリスタ」2026年復刻の実物">
-      <span class="chip">注意報</span>
-      <div class="bar"><span class="num">1</span><div class="txt"><p class="name">復刻「ベアリスタ」</p><p class="one">米国で即完売 ― 放送前に買うなら今</p></div></div>
-    </a>
-    <a class="titem" href="urikire.html">
-      <img src="img/buttertteok.jpg" alt="韓国で話題の餅スイーツ「バタートック」の実物">
-      <span class="chip">注意報</span>
-      <div class="bar"><span class="num">2</span><div class="txt"><p class="name">韓国の「バタートック」</p><p class="one">韓国で600万個。テレビに出る前に知らせる</p></div></div>
-    </a>
-    <a class="titem" href="gyakuhiki.html">
-      <img src="img/akabako.jpg" alt="牛乳石鹸 カウブランド赤箱ビューティクリームの実物">
-      <span class="chip plain">買わなくていい</span>
-      <div class="bar"><span class="num">3</span><div class="txt"><p class="name">テレビに出た「赤箱」</p><p class="one">定価770円 → 998〜1,760円に。今は買わなくていい</p></div></div>
-    </a>
+<a class="titem big" href="items/item_21_bearista.html">
+<img src="img/bearista.jpg" alt="米国スターバックス「ベアリスタ」2026年復刻の実物">
+<span class="chip">注意報</span>
+<div class="bar"><span class="num">1</span><div class="txt"><p class="name">米国スターバックス「ベアリスタ」2026年復刻＋サプライズボ…</p><p class="one">米国で即完売 ― 放送前に買うなら今</p></div></div>
+</a>
+<a class="titem" href="items/item_01_buttertteok.html">
+<img src="img/buttertteok.jpg" alt="韓国で話題の餅スイーツ「バタートック」の実物">
+<span class="chip">注意報</span>
+<div class="bar"><span class="num">2</span><div class="txt"><p class="name">バタートック（버터떡／バター餅）</p><p class="one">韓国で600万個。テレビに出る前に知らせる</p></div></div>
+</a>
+<a class="titem" href="gyakuhiki.html">
+<img src="img/akabako.jpg" alt="牛乳石鹸 カウブランド赤箱ビューティクリームの実物">
+<span class="chip plain">買わなくていい</span>
+<div class="bar"><span class="num">3</span><div class="txt"><p class="name">テレビに出た「赤箱」</p><p class="one">定価770円 → 998〜1,760円に。今は買わなくていい</p></div></div>
+</a>
   </div>
-  <div class="tocfoot">
-    <span>売り切れる前に、値上がる前に</span>
-    <span>個人情報は集めません</span>
-  </div>
+  <div class="tocfoot"><span>売り切れる前に、値上がる前に</span><span>個人情報は集めません</span></div>
 </section>
-
 <div class="wrap">
-
-<section class="points">
-<h2>この先のポイント</h2>
-<ol>
-<li><b>1</b>米国の復刻グッズ2件が即完売・転売化。日本のテレビに出る前に知らせます</li>
-<li><b>2</b>テレビに出た赤箱は、慌てて買わなくていい。プレミアム価格になっています</li>
-<li><b>3</b>放送後の実測では、110円のノートが約2〜3倍の出品に。記録を全部出します</li>
-</ol>
-</section>
-
+<section class="points"><h2>この先のポイント</h2><ol><li><b>1</b>米国の復刻グッズ2件が即完売・転売化。日本のテレビに出る前に知らせます</li><li><b>2</b>テレビに出た赤箱は、慌てて買わなくていい。プレミアム価格になっています</li><li><b>3</b>放送後の実測では、110円のノートが約2〜3倍の出品に。記録を全部出します</li></ol></section>
 <section class="sec">
-<div class="sec-head"><h2>今週の注意報</h2><p>種類の違う注意報を、同じ大きさで並べます</p></div>
-
-<article class="card lead">
-<div class="label"><span>テレビ売り切れ注意報 ― 転売ヤーより先に買うために</span><span class="chip">注意報</span></div>
-<img class="hero" src="img/bearista.jpg" alt="米国スターバックス「ベアリスタ」2026年復刻の実物">
-<div class="body">
-<h3>米国の復刻「ベアリスタ」、即完売でした。</h3>
-<ul class="facts">
-<li><span class="k">何が</span>米国スターバックス「ベアリスタ」2026年復刻＋サプライズボックス。復刻は即完売し、二次流通ではセット最高225ドル（米メディア報道）</li>
-<li><span class="k">予報</span>日本のテレビ報道への到達確率 50%（2026年12月3日、登録時に宣言。後から変えません）</li>
-<li><span class="k">根拠</span>米Citizen Times／Desert Sun／Inc. ほか（2026年12月1日）</li>
-</ul>
-<p class="verdict">結論：放送前に買うなら今 ― 正規ルートで買えるうちに。</p>
-<p class="src">出典：<a href="urikire.html">トレンド予報台帳</a> No.21／確認：2026年12月6日</p>
-</div>
-</article>
-
-<div class="grid">
-<article class="card">
-<div class="label"><span>テレビ売り切れ注意報</span><span class="chip">注意報</span></div>
-<img class="hero" src="img/tote.jpg" alt="米国トレーダージョーズ「ジュエルトーン・ミニトート」の実物">
-<div class="body">
-<h3>発売日に行列、完売しました。</h3>
-<ul class="facts">
-<li><span class="k">何が</span>米国トレーダージョーズ「ジュエルトーン・ミニトート」（2026年ホリデー版）。発売日（12月2日）に行列ができ、過去の同シリーズは二次流通で最大1,000ドル超</li>
-<li><span class="k">予報</span>日本のテレビ報道への到達確率 50%（2026年12月4日、登録時に宣言）</li>
-</ul>
-<p class="verdict">結論：放送前に買うなら今。</p>
-<p class="src">出典：<a href="urikire.html">トレンド予報台帳</a> No.22／確認：2026年12月6日</p>
-</div>
-</article>
-
-<article class="card">
-<div class="label"><span>テレビ売り切れ注意報</span><span class="chip">注意報</span></div>
-<img class="hero" src="img/stickerbox.jpg" alt="米国Hapiko「Stickerbox」AI音声ステッカープリンターの実物">
-<div class="body">
-<h3>今秋、2回完売しています。</h3>
-<ul class="facts">
-<li><span class="k">何が</span>米国Hapiko「Stickerbox」AI音声ステッカープリンター。今秋2回完売し、TIME Best Inventions of 2026に選出</li>
-<li><span class="k">予報</span>日本のテレビ報道への到達確率 50%（2026年12月5日、登録時に宣言）</li>
-</ul>
-<p class="verdict">結論：まだ待てる ― 日本発売は未定。米国の動きを観測中。</p>
-<p class="src">出典：<a href="urikire.html">トレンド予報台帳</a> No.23／確認：2026年12月6日</p>
-</div>
-</article>
-</div>
-
-<article class="card" style="margin-top:44px;">
-<div class="label"><span>買わなくていい ― プレミアム価格への注意</span><span class="chip plain">今は買わなくていい</span></div>
-<img class="hero" src="img/akabako.jpg" alt="牛乳石鹸 カウブランド赤箱ビューティクリームの実物">
-<div class="body">
-<h3>テレビに出ましたが、慌てて買わなくていい。</h3>
-<ul class="facts">
-<li><span class="k">何が</span>牛乳石鹸「カウブランド赤箱ビューティクリーム」。2026年12月3日、日本テレビ『ヒルナンデス！』で紹介</li>
-<li><span class="k">実測</span>放送後3日の確認では、ECで買える状態。ただし定価770円のところ、998円〜1,760円のプレミアム価格が中心（2026年12月6日確認）</li>
-<li><span class="k">理由</span>売り切れてはいない。高い値段で急いで買う理由はありません</li>
-</ul>
-<p class="verdict">結論：今は買わなくていい ― 定価で買える場所を待つ。</p>
-<p class="src">出典：<a href="gyakuhiki.html">放送後需要台帳</a>（2026年12月6日観測）</p>
-</div>
-</article>
-</section>
-
+<div class="sec-head"><h2>今週の注意報</h2><p>2026年12月7日〜2026年12月13日の週に登録した予報</p></div>
+<p>今週の新しい注意報は、まだありません。観測は毎日続けています。</p></section>
 <section class="sec">
-<div class="sec-head"><h2>実測 ― 放送のあとで起きたこと</h2><p>観測した数字だけを、分母と確認日つきで置きます</p></div>
-<div class="strip">
-<div class="cell">
-<img src="img/passnote.jpg" alt="ダイソー「パスワード管理ノート」の実物">
-<div class="in">
-<p class="name">ダイソー「パスワード管理ノート」</p>
-<p class="big">110円 → 約2〜3倍</p>
-<p class="note">放送後の出品120件以上、「品薄」を掲げる出品も（メルカリ実測／2026年12月6日）</p>
-</div>
-</div>
-<div class="cell">
-<img src="img/kira.webp" alt="タカラトミー「キラ★ガチャシール ぷっくりドロップ DXセット」の実物">
-<div class="in">
-<p class="name">キラ★ガチャシール ぷっくりドロップ DXセット</p>
-<p class="big">入荷時期は未定</p>
-<p class="note">2026年12月2日『めざましテレビ』紹介。公式ストアが購入者への回答で明言（2026年12月3日）</p>
-</div>
-</div>
-<div class="cell">
-<img src="img/pokevee.jpg" alt="ポケビー（POKEVee）次世代ビデオ通信トランシーバーの実物">
-<div class="in">
-<p class="name">ポケビー（POKEVee）</p>
-<p class="big">売り切れ表示</p>
-<p class="note">2026年12月2日『めざましテレビ』紹介。楽天ビック等で売り切れ表示（2026年12月6日確認）。放送後の急増かどうかは確認できず</p>
-</div>
-</div>
+<div class="sec-head"><h2>実測 ― 放送のあとで起きたこと</h2><p>観測した記録だけを、判定と確認日つきで置きます</p></div>
+<div class="strip"><div class="cell"><img src="img/pokevee.jpg" alt="ポケビー（POKEVee）の実物"><div class="in">
+<p class="name">オードリー（AUDREY）東京駅グランスタ店のいちご菓子（グレイシア等）</p>
+<p class="big">確認できず</p>
+<p class="note">確認できず（放送後の公式の完売告知は見つからず）（2026-12-05 関西テレビ・フジテレビ『土曜はナニする）</p></div></div>
+<div class="cell"><img src="img/kira.webp" alt="タカラトミー「キラ★ガチャシール ぷっくりドロップ DXセット」の実物"><div class="in">
+<p class="name">東京ディズニーリゾート『ディズニー・クリスマス2026』</p>
+<p class="big">確認できず</p>
+<p class="note">確認できず（放送後のオリエンタルランド公式の完売告知は見つからず。12月週末チケットの事前完売は例年の常態として解説記事が伝えるが、放送後の新規変動ではない）（2026-12-05 TBS『王様のブランチ』午後の部）</p></div></div>
+<div class="cell"><div class="in">
+<p class="name">USJ冬イベント『ユニバーサル・ホリデー・ワンダーズ ～Discover U!!</p>
+<p class="big">確認できず</p>
+<p class="note">確認できず（放送後のUSJ公式のチケット完売等の告知は見つからず）（2026-12-05 TBS『王様のブランチ』トレンド部）</p></div></div>
 </div>
 </section>
-
 <section class="sec">
 <div class="sec-head"><h2>注意報の種類</h2><p>買い物の場面ごとに、先回りして知らせる注意報を用意します</p></div>
-<div class="types">
-<div class="row"><span><b>テレビ売り切れ注意報</b> ― テレビで紹介されて売り切れる前に知らせる（転売ヤー対策）</span><span class="st">観測中</span></div>
-<div class="row"><span><b><a href="neage.html">値上げ注意報</a></b> ― メーカーの値上げ発表を毎日見て、上がる前に知らせる</span><span class="st">観測中（7件）</span></div>
-<div class="row"><span><b><a href="shuryo.html">販売終了注意報</a></b> ― 生産終了・廃番の発表を、終わる前に知らせる</span><span class="st">観測中（6件）</span></div>
-<div class="row"><span><b>偽値引きの記録</b> ― 価格の履歴を記録して、本当の値下げかを表示する</span><span class="st">準備中</span></div>
-<div class="row"><span><b>定期購入の注意報</b> ― 解約条件と総額を、買う前に計算して出す（落とし穴図鑑と接続）</span><span class="st">資産あり</span></div>
-<div class="row"><span><b>価格の乖離表示</b> ― 正規価格と二次流通価格の差を見せる</span><span class="st">実例あり</span></div>
-<div class="row"><span><b>レビューの実測検証</b> ― 買って確かめた記録だけを出す</span><span class="st">型あり</span></div>
-<div class="row"><span><b><a href="timing.html">放送タイミング実測</a></b> ― テレビに出たあと、何分で売り切れるかを分単位で測る</span><span class="st">観測中</span></div>
-</div>
+<div class="types"><div class="row"><span><b><a href="urikire.html">テレビ売り切れ注意報</a></b> ― テレビで紹介されて売り切れる前に知らせる（転売ヤー対策）</span><span class="st">観測中（24件）</span></div><div class="row"><span><b><a href="neage.html">値上げ注意報</a></b> ― メーカーの値上げ発表を毎日見て、上がる前に知らせる</span><span class="st">観測中（7発表）</span></div><div class="row"><span><b><a href="shuryo.html">販売終了注意報</a></b> ― 生産終了・廃番の発表を、終わる前に知らせる</span><span class="st">観測中（6件）</span></div><div class="row"><span><b><a href="nisebiki.html">本当にお得か</a></b> ― 価格の履歴を記録して、普段はいくらか・本当の値下げかを表示する</span><span class="st">観測中（判定0件）</span></div><div class="row"><span><b><a href="teiki.html">定期購入（結局いくら払うか）</a></b> ― 解約条件と総額を、買う前に計算して出す（落とし穴図鑑と接続）</span><span class="st">型の記録4件</span></div><div class="row"><span><b><a href="kairi.html">定価よりいくら高いか</a></b> ― 定価と二次流通価格の差を、金額で見せる</span><span class="st">記録2件</span></div><div class="row"><span><b><a href="review.html">レビューの実測検証</a></b> ― 買って確かめた記録だけを出す</span><span class="st">検証0件・観測中</span></div><div class="row"><span><b><a href="timing.html">放送タイミング実測</a></b> ― テレビに出たあと、何分で売り切れるかを分単位で測る</span><span class="st">実測0件</span></div></div>
 </section>
-
 <section class="push-guide" aria-labelledby="push-guide-title">
-  <style>
-    .push-guide{background:#faf7f1;border-top:2px solid #1a1a1a;border-bottom:1px solid #1a1a1a;padding:2.2rem 1.2rem;margin:2.5rem 0;font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;color:#1a1a1a}
-    .push-guide h2{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:1.55rem;line-height:1.5;margin:0 0 .4rem}
-    .push-guide .push-lead{font-size:.95rem;line-height:1.9;margin:0 0 1.4rem}
-    .push-guide ol{list-style:none;counter-reset:step;margin:0 0 1.4rem;padding:0;display:grid;gap:1rem}
-    .push-guide ol li{counter-increment:step;display:flex;gap:1rem;align-items:flex-start;line-height:1.8;font-size:.95rem}
-    .push-guide ol li::before{content:counter(step);font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:2rem;line-height:1;color:#8a6d3b;min-width:2rem}
-    .push-guide button{appearance:none;border:1px solid #1a1a1a;background:#1a1a1a;color:#faf7f1;padding:.8rem 1.6rem;font-size:.95rem;letter-spacing:.08em;cursor:pointer;border-radius:0}
-    .push-guide button[data-push-unsubscribe]{background:transparent;color:#1a1a1a}
-    .push-guide .push-message{font-size:.9rem;line-height:1.8;margin:.9rem 0 0}
-    .push-guide .push-notes{font-size:.8rem;line-height:1.9;color:#444;border-top:1px solid #cbbfa5;margin-top:1.4rem;padding-top:1rem}
-    .push-guide .push-notes p{margin:.2rem 0}
-  </style>
-
   <h2 id="push-guide-title">新しい注意報を、アプリのように受け取る。</h2>
   <p class="push-lead">
-    ホーム画面に置いておくと、新しい注意報・警報・答え合わせが出たときに、通知でそっと知らせます。
-    名前もメールアドレスもいりません。見張った物と大切な新着だけ、根拠と日時を添えて、原則1回だけ送ります。
+    ホーム画面に置いて、下のボタンで通知を許可すると、新しい注意報・警報・答え合わせが出たときに知らせる設定ができます。
+    名前もメールアドレスもいりません。見張った物と大切な新着だけ、根拠と日時を添えて、原則1回だけ送る設計です。
   </p>
-
   <ol>
     <li>共有ボタンから「ホーム画面に追加」を押す</li>
     <li>ホーム画面のアイコンから開く</li>
-    <li>下のボタンで「通知を受け取る」を押して、許可する</li>
+    <li>下のボタンで「通知を受け取る」を押し、ブラウザの確認で許可する</li>
   </ol>
-
   <button type="button" data-push-subscribe>通知を受け取る</button>
   <button type="button" data-push-unsubscribe hidden>通知を止める</button>
-  <p class="push-message" data-push-message aria-live="polite"></p>
-
+  <p class="push-message" data-push-message aria-live="polite">通知の設定を確認しています。</p>
+  <noscript><p class="push-message">通知の設定には JavaScript が必要です。</p></noscript>
   <div class="push-notes">
-    <p><strong>いまは配信の準備中です。</strong>ボタンは先に置いてありますが、通知が届くようになるのは準備が整ってからです。整ったらここでお知らせします。</p>
-    <p>iPhoneでは、ホーム画面に追加したアイコンから開いたときだけ通知が届きます（通常のSafariのタブでは届きません）。Androidとパソコンでは、そのまま受け取れます。</p>
+    <p>iPhoneとiPadでは、iOS 16.4以降で、ホーム画面に追加したアイコンから開いたときだけ通知が届きます。通常のSafariのタブでは届きません。Androidとパソコンでは、そのまま受け取れます。</p>
+    <p>ボタンを押すまでは通知を送りません。押した後も、ブラウザで許可した場合だけ購読されます。</p>
     <p>見張りリストは、あなたの端末の中だけに保存されます。こちらに届くのは「何件の予報に、何人が見張りを付けているか」の合計だけです。</p>
     <p>知らせる情報は、サイトへの公開と同時に送ります。誰かに先に送ることはありません。</p>
     <p>止めたいときは、上のボタンのほか、ホーム画面のアイコンを消すか、端末の設定でこのサイトの通知を切ってください。端末を変えると見張りは引き継がれません。</p>
   </div>
 </section>
-
-<section class="watch-area" aria-label="見張っている物">
-  <style>
-    .watch-area{margin:2.5rem 0;font-family:var(--sans);color:var(--ink)}
-    .watch-area h2{font-family:var(--serif);font-size:24px;font-weight:600;letter-spacing:.06em;border-bottom:3px double var(--ink);padding-bottom:10px;margin-bottom:16px}
-    .watch-area [data-watch-changes]{background:var(--cream);border:1px solid var(--ink);padding:16px 20px;margin-bottom:16px}
-    .watch-area [data-watch-changes] h3{font-family:var(--serif);font-size:17px;margin-bottom:8px}
-    .watch-area ul{list-style:none}
-    .watch-area li{padding:6px 0;border-top:1px solid var(--hair);font-size:14px}
-    .watch-area [data-watch-list]{font-size:14px}
-    .watch-area [data-watch-list] button{appearance:none;border:1px solid var(--ink);background:#fff;color:var(--ink);padding:2px 10px;font-size:12px;cursor:pointer;border-radius:0;margin-left:8px}
-  </style>
-  <h2>見張っている物</h2>
-  <section data-watch-changes hidden aria-label="見張っている物の変化">
-    <h3>見張っている物に、変化がありました。</h3>
-    <ul data-watch-changes-list></ul>
-  </section>
-  <div data-watch-list></div>
-  <p style="font-size:12px;color:#4c473f;margin-top:10px;">見張りは、各注意報の個別ページにある「見張る」ボタンから付けられます。リストはこの端末の中だけに保存されます。</p>
+<section class="watch-area" data-watch-changes hidden aria-label="見張っている物の変化">
+  <h3>見張っている物に、変化がありました。</h3>
+  <ul data-watch-changes-list></ul>
 </section>
-
-
-<section style="background:#faf7f1;padding:30px;margin-top:44px;">
-  <p style="font-size:11px;letter-spacing:.22em;color:#8c6a3f;margin-bottom:6px;">カレンダーで受け取る</p>
-  <h2 style="font-family:'Hiragino Mincho ProN','YuMincho',serif;font-size:22px;font-weight:600;margin-bottom:12px;">放送予定を、カレンダーに入れておく。</h2>
-  <p style="font-size:14px;line-height:1.8;max-width:720px;">テレビで紹介される日が分かった商品は、放送予定のカレンダーに入ります。お使いのカレンダーアプリで購読すると、放送の前に予定として見られます。登録に名前やメールアドレスは要りません。やめるときは、カレンダーアプリで購読を消すだけです。</p>
-  <ol style="font-size:14px;line-height:2;margin:14px 0 0 20px;">
-    <li>下のURLをコピーする</li>
-    <li>カレンダーアプリの「照会カレンダーを追加」に貼る</li>
-    <li>それで終わりです</li>
-  </ol>
-  <p style="font-size:13px;background:#fff;border:1px solid #ddd5c6;padding:10px 14px;margin-top:16px;word-break:break-all;">https://reiclam.com/aio/yohou/cal/broadcast.ics</p>
-  <p style="font-size:12px;color:#6f695d;margin-top:10px;">iPhone：設定アプリではなく、カレンダーアプリの「カレンダーを追加」から登録できます。／Googleカレンダー：「他のカレンダー」の「URLで追加」。予定は毎朝の観測で更新されます。</p>
-</section>
-
+<div class="watch-area" data-watch-list></div>
 <section class="honest">
 <p class="nums">予報 <b>24</b>件／逆引き <b>49</b>件／値上げ <b>7</b>発表／販売終了 <b>6</b>件／放送後の観測 <b>9</b>件</p>
-<p class="sub">判定確定 <b>0</b>件／120日以内テレビ報道到達率 <b>算出前</b>（2026年12月6日時点）</p>
-<p>まだ確定した実績は0件です。外れたら、外れたとここに書きます。漏らした件（予報しなかったのにテレビに出たもの）も、<a href="kekka.html">答え合わせのページ</a>で先に並べます。件数は毎日、観測のたびに増えます。</p>
+<p class="sub">当たった・外れたが決まったのは <b>0</b>件／どれくらい当たるか（120日以内にテレビに出た割合） <b>算出前</b>（2026年12月7日時点）</p>
+<p>まだ確定した実績は0件です。外れたら、外れたとここに書きます。漏らした件（予報しなかったのにテレビに出たもの）も、<a href="kekka.html">当たったか・外れたかのページ</a>で先に並べます。件数は毎日、観測のたびに増えます。</p>
 </section>
-
 <footer>
-<p><a href="index.html">トップ</a>｜<a href="urikire.html">テレビ売り切れ注意報（予報台帳）</a>｜<a href="neage.html">値上げ注意報</a>｜<a href="shuryo.html">販売終了注意報</a>｜<a href="timing.html">放送タイミング実測</a>｜<a href="gyakuhiki.html">テレビ到達の逆引き</a>｜<a href="kekka.html">答え合わせ</a>｜<a href="types.html">注意報の種類</a>｜<a href="rule.html">判定のルール</a>｜<a href="about.html">観測所について</a>｜<a href="business.html">会社の方へ</a>｜<a href="backnumber/index.html">バックナンバー</a></p>
-
+<p><a href="index.html">トップ</a>｜<a href="urikire.html">テレビ売り切れ注意報（予報台帳）</a>｜<a href="neage.html">値上げ注意報</a>｜<a href="shuryo.html">販売終了注意報</a>｜<a href="kairi.html">定価よりいくら高いか</a>｜<a href="nisebiki.html">本当にお得か</a>｜<a href="teiki.html">定期購入（結局いくら払うか）</a>｜<a href="review.html">レビューの実測検証</a>｜<a href="timing.html">放送タイミング実測</a>｜<a href="gyakuhiki.html">さっきテレビで見たやつ</a>｜<a href="kekka.html">当たったか・外れたか</a>｜<a href="types.html">注意報の種類</a>｜<a href="backnumber/index.html">バックナンバー</a>｜<a href="rule.html">判定のルール</a>｜<a href="about.html">観測所について</a>｜<a href="business.html">会社の方へ</a></p>
+<p>見張り：気になる予報は、<a href="urikire.html">予報台帳</a>から個別ページを開いて「見張る」を押すと、放送が決まったとき・売り切れを実測したとき・答え合わせが出たときに知らせる対象になります。通知の許可は<a href="index.html">トップ</a>から。</p>
 <p>段階の表示：<span class="chip">注意報</span> 兆しを観測中　<span class="chip red">警報</span> 放送が確定したときだけ出します</p>
 <p>このサイトは個人情報を集めません。見張りはブラウザ通知とカレンダー購読だけです。情報は全員に同時公開し、先行販売はしません。</p>
 <p>運営：レイクラム（買う側の観測所）／お金の出どころは売る側へのデータ販売で、買う側は無料です。</p>
 </footer>
-
 </div>
-<script src="js/onesignal-init.js" defer></script>
-<script src="js/push-subscribe.js" defer></script>
-<script src="js/watch.js" defer></script>
+
+<script src="/aio/yohou/js/push-subscribe.js"></script>
+<script src="/aio/yohou/js/watch.js"></script>
 </body>
 </html>
