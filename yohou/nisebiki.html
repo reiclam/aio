@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>偽値引きの記録｜買い物の予報</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; border-radius:0!important;}
+:root{
+  --ink:#1a1815; --sub:#6f695d; --hair:#ddd5c6; --cream:#faf7f1; --bronze:#8c6a3f; --red:#b3001b;
+  --serif:"Hiragino Mincho ProN","Hiragino Mincho Pro","YuMincho","Yu Mincho","Noto Serif JP","MS PMincho",serif;
+  --sans:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif;
+}
+body { font-family:var(--sans); color:var(--ink); background:#fff; line-height:1.7;}
+.topbar { display:flex; justify-content:space-between; align-items:baseline; padding:14px 20px 10px; border-bottom:3px double var(--ink); max-width:1120px; margin:0 auto;}
+.topbar .logo { font-family:var(--serif); font-size:21px; font-weight:600; letter-spacing:.3em;}
+.topbar .credit { font-size:9.5px; letter-spacing:.16em; color:var(--sub);}
+.wrap { max-width:1120px; margin:0 auto; padding:0 24px 64px;}
+.lead { padding:26px 4px 6px; display:flex; justify-content:space-between; align-items:baseline; gap:12px;}
+.lead h1 { font-family:var(--serif); font-size:30px; font-weight:600; letter-spacing:.05em; line-height:1.45;}
+.lead .wk { font-size:10.5px; font-weight:700; letter-spacing:.22em; color:var(--bronze); white-space:nowrap;}
+.points { background:var(--cream); margin:22px 0 6px; padding:24px 30px 18px;}
+.points h2 { font-size:11px; letter-spacing:.3em; color:var(--bronze); font-weight:700; margin-bottom:8px;}
+.points ol { list-style:none;}
+.points li { font-family:var(--serif); font-size:17px; font-weight:600; padding:11px 0; border-top:1px solid var(--hair); display:flex; align-items:baseline;}
+.points li:first-child { border-top:none;}
+.points li b { font-family:var(--serif); font-size:29px; font-weight:600; color:var(--bronze); margin-right:16px; line-height:1; min-width:26px;}
+.sec { margin-top:48px;}
+.sec-head { border-bottom:3px double var(--ink); padding-bottom:10px; margin-bottom:24px;}
+.sec-head h2 { font-family:var(--serif); font-size:28px; font-weight:600; letter-spacing:.1em;}
+.sec-head p { font-size:11px; letter-spacing:.22em; color:var(--bronze); margin-bottom:3px;}
+.card { border-top:1px solid var(--ink); padding-top:12px;}
+.card h3 { font-family:var(--serif); font-size:21px; font-weight:600; line-height:1.55; margin:12px 0 8px;}
+.card p { font-size:14px;}
+.card .verdict2 { margin-top:12px; font-family:var(--serif); font-size:16px; font-weight:600; border-left:3px solid var(--ink); padding-left:14px;}
+table.ledger { width:100%; border-collapse:collapse; font-size:13.5px;}
+table.ledger th { text-align:left; font-size:11px; letter-spacing:.18em; color:var(--bronze); border-bottom:3px double var(--ink); padding:8px 10px 8px 0;}
+table.ledger td { border-bottom:1px solid var(--hair); padding:12px 10px 12px 0; vertical-align:top;}
+table.ledger td.maker { font-family:var(--serif); font-weight:600; font-size:15px; white-space:nowrap;}
+table.ledger a { color:var(--bronze);}
+.honest { margin-top:52px; background:var(--cream); padding:26px 30px; text-align:center;}
+.honest .nums { font-size:14px; font-weight:700; letter-spacing:.08em;}
+.honest .nums b { font-family:var(--serif); font-size:24px; font-weight:600;}
+.honest p { margin-top:9px; font-size:13.5px; color:#33302a;}
+footer { margin-top:44px; border-top:3px double var(--ink); padding-top:16px; font-size:12px; color:var(--sub); text-align:center;}
+@media (max-width:720px){
+  .lead { flex-direction:column; align-items:flex-start; gap:4px;}
+  .lead h1 { font-size:22px;}
+  .points { padding:20px 18px 12px;}
+  .points li { font-size:15px;}
+  .honest { text-align:left;}
+  footer { text-align:left;}
+  table.ledger td.maker { white-space:normal;}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <span class="logo">買い物の予報</span>
+  <span class="credit">by レイクラム</span>
+</div>
+
+<div class="wrap">
+
+<div class="lead">
+  <h1>その「通常価格」、本当にあった価格ですか。</h1>
+  <span class="wk">偽値引きの記録</span>
+</div>
+
+<section class="points">
+<h2>この先のポイント</h2>
+<ol>
+<li><b>1</b>比べる価格に根拠が無い値引きは、消費者庁が措置命令を出しています（実例3件を下に記録）</li>
+<li><b>2</b>本当の値下げかどうかは、価格の履歴でしか確かめられません。履歴の観測を2026年12月6日に始めました</li>
+<li><b>3</b>履歴が1点しかない物は、まだ判定しません。判定は、履歴がたまってからです</li>
+</ol>
+</section>
+
+<section class="sec">
+<div class="sec-head"><p>HOW WE JUDGE</p><h2>判定の物差し</h2></div>
+<article class="card">
+<h3>8週間の履歴と、比べる価格を突き合わせます</h3>
+<p>消費者庁の価格表示ガイドラインでは、比べる価格が「過去の販売価格」の場合、セール開始からさかのぼる8週間のうち過半の期間、その価格で売られていたかが目安になります。根拠のない「通常価格」や「○％オフ」は、景品表示法の有利誤認に当たるおそれがあります。だから私たちは、まず毎朝の価格を記録し、履歴と表示を突き合わせた結果だけをここに出します。</p>
+<p class="verdict2">割引率ではなく、払う金額そのもので比べるのが一番確実です。</p>
+</article>
+</section>
+
+<section class="sec">
+<div class="sec-head"><p>OFFICIAL RECORD</p><h2>公的処分の記録（物差しの実例）</h2></div>
+<table class="ledger">
+<tr><th>日付</th><th>事業者</th><th>消費者庁の措置命令の内容</th></tr>
+<tr>
+  <td class="maker">2025年9月12日</td><td>株式会社ジャパネットたかた</td>
+  <td>将来の販売価格を比べる価格とした表示への措置命令</td>
+</tr>
+<tr>
+  <td class="maker">2025年11月28日</td><td>株式会社ツルハグループマーチャンダイジング</td>
+  <td>通販サイトの79商品の「通常価格」表示への措置命令</td>
+</tr>
+<tr>
+  <td class="maker">2026年11月6日</td><td>H.I.S.Mobile株式会社</td>
+  <td>割引率の基準とした価格に、提供の実績がなかった表示などへの措置命令</td>
+</tr>
+</table>
+</section>
+
+<section class="sec">
+<div class="sec-head"><p>LEDGER</p><h2>価格履歴の観測対象</h2></div>
+<table class="ledger">
+<tr><th>商品</th><th>基準の価格</th><th>基準点の記録（2026年12月6日）</th><th>判定</th></tr>
+<tr>
+  <td class="maker">牛乳石鹸 赤箱ビューティクリーム</td><td>定価770円</td>
+  <td>楽天市場 998〜1,760円／メルカリ単品 899〜1,588円</td><td>履歴1点のみ・判定しない</td>
+</tr>
+<tr>
+  <td class="maker">明治 エッセル スーパーカップ 超バニラ＜冬＞</td><td>希望小売価格194円</td>
+  <td>2027年1月1日から205円に改定予定（明治公式発表）。改定前後の表示の変化を追います</td><td>履歴1点のみ・判定しない</td>
+</tr>
+<tr>
+  <td class="maker">ダイソー パスワード管理ノート</td><td>定価110円</td>
+  <td>メルカリ1冊換算 約260〜350円</td><td>履歴1点のみ・判定しない</td>
+</tr>
+</table>
+</section>
+
+<section class="honest">
+<p class="nums">観測開始 <b>2026年12月6日</b> ／ 観測対象 <b>3件</b> ／ 偽値引きの判定 <b>0件</b></p>
+<p>観測は始めたばかりです。「本当の値下げだった／そうではなかった」の判定は、数週間分の履歴がたまってから、根拠と一緒にここに出します。履歴が無い段階で判定したように見せることはしません。</p>
+</section>
+
+<footer>買い物の予報｜偽値引きの記録 ― 値引きは、履歴で確かめる。</footer>
+
+</div>
+</body>
+</html>

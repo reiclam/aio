@@ -1,0 +1,174 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Reiclam Yohou//Broadcast Schedule//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:買い物の予報｜放送予定
+X-WR-TIMEZONE:Asia/Tokyo
+BEGIN:VEVENT
+UID:20261207-premium@yohou.reiclam
+DTSTAMP:20261206T133000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:【放送予定】ノンストップ！「いいものプレミ
+ アム」ホカロン あったかパンツ 3点セット
+DESCRIPTION:テレビ通販コーナーの放送予定（販売元ディ
+ ノス公式スケジュールで確認）。放送後に在庫と価格
+ の動きを観測します。予告なく変更・休止になる場合
+ があります。
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261208-premium@yohou.reiclam
+DTSTAMP:20261206T133000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:【放送予定】ノンストップ！「いいものプレミ
+ アム」日本料理「鈴なり」監修プレミアムおせち
+DESCRIPTION:テレビ通販コーナーの放送予定（販売元ディ
+ ノス公式スケジュールで確認）。放送後に在庫と価格
+ の動きを観測します。予告なく変更・休止になる場合
+ があります。
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261209-premium@yohou.reiclam
+DTSTAMP:20261206T133000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:【放送予定】ノンストップ！「いいものプレミ
+ アム」ピカットロンプロ ホイップ＆ミスト
+DESCRIPTION:テレビ通販コーナーの放送予定（販売元ディ
+ ノス公式スケジュールで確認）。放送後に在庫と価格
+ の動きを観測します。予告なく変更・休止になる場合
+ があります。
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-premium@yohou.reiclam
+DTSTAMP:20261206T133000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:【放送予定】ノンストップ！「いいものプレミ
+ アム」温感枕 ヌクネックピロー
+DESCRIPTION:テレビ通販コーナーの放送予定（販売元ディ
+ ノス公式スケジュールで確認）。放送後に在庫と価格
+ の動きを観測します。予告なく変更・休止になる場合
+ があります。
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-premium@yohou.reiclam
+DTSTAMP:20261206T133000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:【放送予定】ノンストップ！「いいものプレミ
+ アム」純プラチナ大粒ダイヤネックレス 1ct
+DESCRIPTION:テレビ通販コーナーの放送予定（販売元ディ
+ ノス公式スケジュールで確認）。放送後に在庫と価格
+ の動きを観測します。予告なく変更・休止になる場合
+ があります。
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-satapla@yohou.reiclam
+DTSTAMP:20261206T133000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:【放送予定】サタプラ「冬チョコレート」ラン
+ キング（メルティーキッス／ポッキー登場）
+DESCRIPTION:番組表の番組内容文で確認した放送予定。ラ
+ ンキングの対象商品リストは放送前には公開されませ
+ ん。放送後に逆引きで記録します。
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-gatchiri@yohou.reiclam
+DTSTAMP:20261206T133000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:【放送予定】がっちりマンデー!!（7:30〜）「儲
+ かる赤！」小糸製作所テールランプ／シヤチハタ朱肉
+ ／ポテライト
+DESCRIPTION:番組表の番組内容文で確認した放送予定。放
+ 送後に在庫と価格の動きを観測します。
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-premium@yohou.reiclam
+DTSTAMP:20261206T133000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:【放送予定】ノンストップ！「いいものプレミ
+ アム」ヒートループ（R）ハイパー 掛け敷きセット
+DESCRIPTION:テレビ通販コーナーの放送予定（販売元ディ
+ ノス公式スケジュールで確認）。放送後に在庫と価格
+ の動きを観測します。予告なく変更・休止になる場合
+ があります。
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-premium@yohou.reiclam
+DTSTAMP:20261206T133000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:【放送予定】ノンストップ！「いいものプレミ
+ アム」マイヤークイッカークッキング
+DESCRIPTION:テレビ通販コーナーの放送予定（販売元ディ
+ ノス公式スケジュールで確認）。放送後に在庫と価格
+ の動きを観測します。予告なく変更・休止になる場合
+ があります。
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-premium@yohou.reiclam
+DTSTAMP:20261206T133000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:【放送予定】ノンストップ！「いいものプレミ
+ アム」ふみころん（ルネサンス開発）
+DESCRIPTION:テレビ通販コーナーの放送予定（販売元ディ
+ ノス公式スケジュールで確認）。放送後に在庫と価格
+ の動きを観測します。予告なく変更・休止になる場合
+ があります。
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-premium@yohou.reiclam
+DTSTAMP:20261206T133000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:【放送予定】ノンストップ！「いいものプレミ
+ アム」mindoo 水拭き掃除機 アクアエックス プラス
+DESCRIPTION:テレビ通販コーナーの放送予定（販売元ディ
+ ノス公式スケジュールで確認）。放送後に在庫と価格
+ の動きを観測します。予告なく変更・休止になる場合
+ があります。
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-premium@yohou.reiclam
+DTSTAMP:20261206T133000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:【放送予定】ノンストップ！「いいものプレミ
+ アム」スタイリーフェイス
+DESCRIPTION:テレビ通販コーナーの放送予定（販売元ディ
+ ノス公式スケジュールで確認）。放送後に在庫と価格
+ の動きを観測します。予告なく変更・休止になる場合
+ があります。
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

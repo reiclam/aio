@@ -20,6 +20,7 @@
   --cream:#faf7f1;
   --bronze:#8c6a3f;
   --red:#b3001b;
+  --yellow:#ffd400;
   --serif:"Hiragino Mincho ProN","Hiragino Mincho Pro","YuMincho","Yu Mincho","Noto Serif JP","MS PMincho",serif;
   --sans:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif;
 }
@@ -42,7 +43,7 @@ a { color:inherit;}
 .titem .txt { min-width:0;}
 .titem .name { font-family:var(--serif); font-size:15.5px; font-weight:600; line-height:1.4; letter-spacing:.02em;}
 .titem .one { font-size:11px; color:#4c473f; line-height:1.5;}
-.titem .chip { position:absolute; top:10px; left:10px; background:var(--ink); color:#fff; padding:3px 11px; font-size:10.5px; font-weight:700; letter-spacing:.2em;}
+.titem .chip { position:absolute; top:10px; left:10px; background:var(--yellow); color:var(--ink); padding:3px 11px; font-size:10.5px; font-weight:700; letter-spacing:.2em;}
 .titem .chip.plain { background:#fff; color:var(--ink); border:1px solid var(--ink);}
 .tocfoot { padding:10px 4px 14px; border-top:1px solid var(--hair); display:flex; justify-content:space-between; font-size:10.5px; letter-spacing:.14em; color:var(--sub);}
 /* ===== 以下、誌面 ===== */
@@ -59,8 +60,8 @@ a { color:inherit;}
 .sec-head p { order:-1; font-size:11px; letter-spacing:.22em; color:var(--bronze);}
 .card { margin-bottom:44px; background:#fff; border-top:1px solid var(--ink); padding-top:13px;}
 .card .label { display:flex; justify-content:space-between; align-items:center; padding:0 0 11px; font-size:11px; font-weight:700; letter-spacing:.18em;}
-.chip { background:var(--ink); color:#fff; padding:3px 13px; font-size:11px; font-weight:700; letter-spacing:.22em; white-space:nowrap; flex:none;}
-.chip.red { background:var(--red);}
+.chip { background:var(--yellow); color:var(--ink); padding:3px 13px; font-size:11px; font-weight:700; letter-spacing:.22em; white-space:nowrap; flex:none;}
+.chip.red { background:var(--red); color:#fff;}
 .chip.plain { background:#fff; color:var(--ink); border:1px solid var(--ink);}
 .card img.hero { width:100%; height:430px; object-fit:cover; display:block;}
 .card.lead img.hero { height:620px;}
@@ -101,6 +102,7 @@ a { color:inherit;}
 .honest { margin-top:56px; background:var(--cream); padding:28px 30px; text-align:center;}
 .honest .nums { font-size:14px; font-weight:700; letter-spacing:.1em;}
 .honest .nums b { font-family:var(--serif); font-size:25px; font-weight:600;}
+.honest .sub { font-size:12.5px; color:#4c473f; letter-spacing:.05em; margin-top:6px;}
 .honest p { margin-top:10px; font-size:13.5px; color:#33302a;}
 footer { margin-top:52px; border-top:3px double var(--ink); padding-top:18px; font-size:12px; letter-spacing:.06em; color:var(--sub); text-align:center;}
 footer p { margin-bottom:7px;}
@@ -350,13 +352,27 @@ footer { text-align:left;}
 </section>
 
 
+<section style="background:#faf7f1;padding:30px;margin-top:44px;">
+  <p style="font-size:11px;letter-spacing:.22em;color:#8c6a3f;margin-bottom:6px;">カレンダーで受け取る</p>
+  <h2 style="font-family:'Hiragino Mincho ProN','YuMincho',serif;font-size:22px;font-weight:600;margin-bottom:12px;">放送予定を、カレンダーに入れておく。</h2>
+  <p style="font-size:14px;line-height:1.8;max-width:720px;">テレビで紹介される日が分かった商品は、放送予定のカレンダーに入ります。お使いのカレンダーアプリで購読すると、放送の前に予定として見られます。登録に名前やメールアドレスは要りません。やめるときは、カレンダーアプリで購読を消すだけです。</p>
+  <ol style="font-size:14px;line-height:2;margin:14px 0 0 20px;">
+    <li>下のURLをコピーする</li>
+    <li>カレンダーアプリの「照会カレンダーを追加」に貼る</li>
+    <li>それで終わりです</li>
+  </ol>
+  <p style="font-size:13px;background:#fff;border:1px solid #ddd5c6;padding:10px 14px;margin-top:16px;word-break:break-all;">https://reiclam.com/aio/yohou/cal/broadcast.ics</p>
+  <p style="font-size:12px;color:#6f695d;margin-top:10px;">iPhone：設定アプリではなく、カレンダーアプリの「カレンダーを追加」から登録できます。／Googleカレンダー：「他のカレンダー」の「URLで追加」。予定は毎朝の観測で更新されます。</p>
+</section>
+
 <section class="honest">
-<p class="nums">予報 <b>24件</b>／判定確定 <b>0件</b>／120日以内テレビ報道到達率 <b>算出前</b></p>
-<p>まだ確定した実績は0件です。外れたら、外れたとここに書きます。漏らした件（予報しなかったのにテレビに出たもの）も、<a href="kekka.html">答え合わせのページ</a>で先に並べます。</p>
+<p class="nums">予報 <b>24</b>件／逆引き <b>49</b>件／値上げ <b>7</b>発表／販売終了 <b>6</b>件／放送後の観測 <b>9</b>件</p>
+<p class="sub">判定確定 <b>0</b>件／120日以内テレビ報道到達率 <b>算出前</b>（2026年12月6日時点）</p>
+<p>まだ確定した実績は0件です。外れたら、外れたとここに書きます。漏らした件（予報しなかったのにテレビに出たもの）も、<a href="kekka.html">答え合わせのページ</a>で先に並べます。件数は毎日、観測のたびに増えます。</p>
 </section>
 
 <footer>
-<p><a href="index.html">トップ</a>｜<a href="urikire.html">テレビ売り切れ注意報（予報台帳）</a>｜<a href="neage.html">値上げ注意報</a>｜<a href="shuryo.html">販売終了注意報</a>｜<a href="timing.html">放送タイミング実測</a>｜<a href="gyakuhiki.html">テレビ到達の逆引き</a>｜<a href="kekka.html">答え合わせ</a>｜<a href="types.html">注意報の種類</a>｜<a href="rule.html">判定のルール</a>｜<a href="about.html">観測所について</a>｜<a href="business.html">会社の方へ</a></p>
+<p><a href="index.html">トップ</a>｜<a href="urikire.html">テレビ売り切れ注意報（予報台帳）</a>｜<a href="neage.html">値上げ注意報</a>｜<a href="shuryo.html">販売終了注意報</a>｜<a href="timing.html">放送タイミング実測</a>｜<a href="gyakuhiki.html">テレビ到達の逆引き</a>｜<a href="kekka.html">答え合わせ</a>｜<a href="types.html">注意報の種類</a>｜<a href="rule.html">判定のルール</a>｜<a href="about.html">観測所について</a>｜<a href="business.html">会社の方へ</a>｜<a href="backnumber/index.html">バックナンバー</a></p>
 
 <p>段階の表示：<span class="chip">注意報</span> 兆しを観測中　<span class="chip red">警報</span> 放送が確定したときだけ出します</p>
 <p>このサイトは個人情報を集めません。見張りはブラウザ通知とカレンダー購読だけです。情報は全員に同時公開し、先行販売はしません。</p>

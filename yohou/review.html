@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>レビューの実測検証｜買い物の予報</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; border-radius:0!important;}
+:root{
+  --ink:#1a1815; --sub:#6f695d; --hair:#ddd5c6; --cream:#faf7f1; --bronze:#8c6a3f; --red:#b3001b;
+  --serif:"Hiragino Mincho ProN","Hiragino Mincho Pro","YuMincho","Yu Mincho","Noto Serif JP","MS PMincho",serif;
+  --sans:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif;
+}
+body { font-family:var(--sans); color:var(--ink); background:#fff; line-height:1.7;}
+.topbar { display:flex; justify-content:space-between; align-items:baseline; padding:14px 20px 10px; border-bottom:3px double var(--ink); max-width:1120px; margin:0 auto;}
+.topbar .logo { font-family:var(--serif); font-size:21px; font-weight:600; letter-spacing:.3em;}
+.topbar .credit { font-size:9.5px; letter-spacing:.16em; color:var(--sub);}
+.wrap { max-width:1120px; margin:0 auto; padding:0 24px 64px;}
+.lead { padding:26px 4px 6px; display:flex; justify-content:space-between; align-items:baseline; gap:12px;}
+.lead h1 { font-family:var(--serif); font-size:30px; font-weight:600; letter-spacing:.05em; line-height:1.45;}
+.lead .wk { font-size:10.5px; font-weight:700; letter-spacing:.22em; color:var(--bronze); white-space:nowrap;}
+.points { background:var(--cream); margin:22px 0 6px; padding:24px 30px 18px;}
+.points h2 { font-size:11px; letter-spacing:.3em; color:var(--bronze); font-weight:700; margin-bottom:8px;}
+.points ol { list-style:none;}
+.points li { font-family:var(--serif); font-size:17px; font-weight:600; padding:11px 0; border-top:1px solid var(--hair); display:flex; align-items:baseline;}
+.points li:first-child { border-top:none;}
+.points li b { font-family:var(--serif); font-size:29px; font-weight:600; color:var(--bronze); margin-right:16px; line-height:1; min-width:26px;}
+.sec { margin-top:48px;}
+.sec-head { border-bottom:3px double var(--ink); padding-bottom:10px; margin-bottom:24px;}
+.sec-head h2 { font-family:var(--serif); font-size:28px; font-weight:600; letter-spacing:.1em;}
+.sec-head p { font-size:11px; letter-spacing:.22em; color:var(--bronze); margin-bottom:3px;}
+.grid { display:grid; grid-template-columns:1fr 1fr; gap:32px;}
+.card { border-top:1px solid var(--ink); padding-top:12px;}
+.card img { width:100%; height:300px; object-fit:cover; display:block;}
+.card .chip { display:inline-block; background:var(--red); color:#fff; padding:3px 12px; font-size:11px; font-weight:700; letter-spacing:.2em; margin-bottom:10px;}
+.card h3 { font-family:var(--serif); font-size:21px; font-weight:600; line-height:1.55; margin:12px 0 8px;}
+.card p { font-size:14px;}
+.card .verdict2 { margin-top:12px; font-family:var(--serif); font-size:16px; font-weight:600; border-left:3px solid var(--ink); padding-left:14px;}
+.card .src { margin-top:10px; font-size:12px; color:var(--sub);}
+table.ledger { width:100%; border-collapse:collapse; font-size:13.5px;}
+table.ledger th { text-align:left; font-size:11px; letter-spacing:.18em; color:var(--bronze); border-bottom:3px double var(--ink); padding:8px 10px 8px 0;}
+table.ledger td { border-bottom:1px solid var(--hair); padding:12px 10px 12px 0; vertical-align:top;}
+table.ledger td.maker { font-family:var(--serif); font-weight:600; font-size:15px; white-space:nowrap;}
+table.ledger a { color:var(--bronze);}
+.honest { margin-top:52px; background:var(--cream); padding:26px 30px; text-align:center;}
+.honest .nums { font-size:14px; font-weight:700; letter-spacing:.08em;}
+.honest .nums b { font-family:var(--serif); font-size:24px; font-weight:600;}
+.honest p { margin-top:9px; font-size:13.5px; color:#33302a;}
+footer { margin-top:44px; border-top:3px double var(--ink); padding-top:16px; font-size:12px; color:var(--sub); text-align:center;}
+@media (max-width:720px){
+  .lead { flex-direction:column; align-items:flex-start; gap:4px;}
+  .lead h1 { font-size:22px;}
+  .grid { grid-template-columns:1fr;}
+  .points { padding:20px 18px 12px;}
+  .points li { font-size:15px;}
+  .honest { text-align:left;}
+  footer { text-align:left;}
+  table.ledger td.maker { white-space:normal;}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <span class="logo">買い物の予報</span>
+  <span class="credit">by レイクラム</span>
+</div>
+
+<div class="wrap">
+
+<div class="lead">
+  <h1>レビューは、買って確かめた記録だけ。</h1>
+  <span class="wk">レビューの実測検証</span>
+</div>
+
+<section class="points">
+<h2>この先のポイント</h2>
+<ol>
+<li><b>1</b>レビューの中には、買われたもの（サクラ・やらせ）が混ざります。書いた人の言葉だけでは見分けがつきません</li>
+<li><b>2</b>だから、実際に買って、レビューの主張と実物を突き合わせた記録だけをここに出します</li>
+<li><b>3</b>検証は2026年12月6日に開始。検証済みはまだ0件で、最初の1件を観測中です</li>
+</ol>
+</section>
+
+<section class="sec">
+<div class="sec-head"><p>HOW WE VERIFY</p><h2>検証の4手順</h2></div>
+<table class="ledger">
+<tr><th>手順</th><th>やること</th></tr>
+<tr><td class="maker">1 買う</td><td>検証する商品を実際に購入し、購入日と価格を記録する</td></tr>
+<tr><td class="maker">2 主張を記録</td><td>レビューで繰り返し言われている主張を、確かめる前に書き留める。後から選び直さない</td></tr>
+<tr><td class="maker">3 確かめる</td><td>実物で主張どおりか確かめる。確かめられない主張は「確認できず」と書く</td></tr>
+<tr><td class="maker">4 判定を出す</td><td>一致・不一致を根拠つきで公開する。一致したものも、同じ重さで出す</td></tr>
+</table>
+</section>
+
+<section class="sec">
+<div class="sec-head"><p>WATCHING</p><h2>観測中の第1候補</h2></div>
+<div class="grid">
+  <article class="card">
+    <img src="img/akabako.jpg" alt="牛乳石鹸 赤箱ビューティクリームの実物">
+    <span class="chip">観測中・未検証</span>
+    <h3>牛乳石鹸「赤箱ビューティクリーム」</h3>
+    <p>2026年12月3日のテレビ紹介の前後で、二次流通の価格が定価770円の約1.2〜2倍に動いた商品です（価格の乖離表示で記録済み）。レビューの主張を実物で確かめる第1候補にしています。</p>
+    <p class="verdict2">まだ買って確かめていないので、この商品のレビューが正しいとも、間違っているとも書きません。</p>
+    <p class="src">状態：2026年12月6日時点で未検証</p>
+  </article>
+  <article class="card">
+    <h3>判定の型は、お買い物AIオピニオンと共通です</h3>
+    <p>買う・待つ・買わないを判定し、答え合わせまで公開する買う側のAI「お買い物AIオピニオン」と同じ物差しで検証します。判定は盛らず、外れたら外れたと出すのが、この観測所の決めごとです。</p>
+    <p class="verdict2">伝聞の転載はしません。出せるのは、買って確かめた記録だけです。</p>
+    <p class="src">接続する資産：お買い物AIオピニオンの判定台帳</p>
+  </article>
+</div>
+</section>
+
+<section class="honest">
+<p class="nums">観測開始 <b>2026年12月6日</b> ／ 検証済み <b>0件</b> ／ 観測中の候補 <b>1件</b></p>
+<p>検証済みはまだ0件です。0件の間は、検証したように見せる棚は作りません。最初の検証が終わったら、主張と実物の突き合わせをそのままここに出します。</p>
+</section>
+
+<footer>買い物の予報｜レビューの実測検証 ― 買って確かめた記録だけを出す。</footer>
+
+</div>
+</body>
+</html>

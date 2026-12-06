@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>定期購入の注意報｜買い物の予報</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; border-radius:0!important;}
+:root{
+  --ink:#1a1815; --sub:#6f695d; --hair:#ddd5c6; --cream:#faf7f1; --bronze:#8c6a3f; --red:#b3001b;
+  --serif:"Hiragino Mincho ProN","Hiragino Mincho Pro","YuMincho","Yu Mincho","Noto Serif JP","MS PMincho",serif;
+  --sans:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif;
+}
+body { font-family:var(--sans); color:var(--ink); background:#fff; line-height:1.7;}
+.topbar { display:flex; justify-content:space-between; align-items:baseline; padding:14px 20px 10px; border-bottom:3px double var(--ink); max-width:1120px; margin:0 auto;}
+.topbar .logo { font-family:var(--serif); font-size:21px; font-weight:600; letter-spacing:.3em;}
+.topbar .credit { font-size:9.5px; letter-spacing:.16em; color:var(--sub);}
+.wrap { max-width:1120px; margin:0 auto; padding:0 24px 64px;}
+.lead { padding:26px 4px 6px; display:flex; justify-content:space-between; align-items:baseline; gap:12px;}
+.lead h1 { font-family:var(--serif); font-size:30px; font-weight:600; letter-spacing:.05em; line-height:1.45;}
+.lead .wk { font-size:10.5px; font-weight:700; letter-spacing:.22em; color:var(--bronze); white-space:nowrap;}
+.points { background:var(--cream); margin:22px 0 6px; padding:24px 30px 18px;}
+.points h2 { font-size:11px; letter-spacing:.3em; color:var(--bronze); font-weight:700; margin-bottom:8px;}
+.points ol { list-style:none;}
+.points li { font-family:var(--serif); font-size:17px; font-weight:600; padding:11px 0; border-top:1px solid var(--hair); display:flex; align-items:baseline;}
+.points li:first-child { border-top:none;}
+.points li b { font-family:var(--serif); font-size:29px; font-weight:600; color:var(--bronze); margin-right:16px; line-height:1; min-width:26px;}
+.sec { margin-top:48px;}
+.sec-head { border-bottom:3px double var(--ink); padding-bottom:10px; margin-bottom:24px;}
+.sec-head h2 { font-family:var(--serif); font-size:28px; font-weight:600; letter-spacing:.1em;}
+.sec-head p { font-size:11px; letter-spacing:.22em; color:var(--bronze); margin-bottom:3px;}
+.grid { display:grid; grid-template-columns:1fr 1fr; gap:32px;}
+.card { border-top:1px solid var(--ink); padding-top:12px;}
+.card .chip { display:inline-block; background:var(--red); color:#fff; padding:3px 12px; font-size:11px; font-weight:700; letter-spacing:.2em; margin-bottom:10px;}
+.card h3 { font-family:var(--serif); font-size:21px; font-weight:600; line-height:1.55; margin:12px 0 8px;}
+.card p { font-size:14px;}
+.card .verdict2 { margin-top:12px; font-family:var(--serif); font-size:16px; font-weight:600; border-left:3px solid var(--ink); padding-left:14px;}
+.card .src { margin-top:10px; font-size:12px; color:var(--sub);}
+table.ledger { width:100%; border-collapse:collapse; font-size:13.5px;}
+table.ledger th { text-align:left; font-size:11px; letter-spacing:.18em; color:var(--bronze); border-bottom:3px double var(--ink); padding:8px 10px 8px 0;}
+table.ledger td { border-bottom:1px solid var(--hair); padding:12px 10px 12px 0; vertical-align:top;}
+table.ledger td.maker { font-family:var(--serif); font-weight:600; font-size:15px; white-space:nowrap;}
+table.ledger a { color:var(--bronze);}
+.honest { margin-top:52px; background:var(--cream); padding:26px 30px; text-align:center;}
+.honest .nums { font-size:14px; font-weight:700; letter-spacing:.08em;}
+.honest .nums b { font-family:var(--serif); font-size:24px; font-weight:600;}
+.honest p { margin-top:9px; font-size:13.5px; color:#33302a;}
+footer { margin-top:44px; border-top:3px double var(--ink); padding-top:16px; font-size:12px; color:var(--sub); text-align:center;}
+@media (max-width:720px){
+  .lead { flex-direction:column; align-items:flex-start; gap:4px;}
+  .lead h1 { font-size:22px;}
+  .grid { grid-template-columns:1fr;}
+  .points { padding:20px 18px 12px;}
+  .points li { font-size:15px;}
+  .honest { text-align:left;}
+  footer { text-align:left;}
+  table.ledger td.maker { white-space:normal;}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <span class="logo">買い物の予報</span>
+  <span class="credit">by レイクラム</span>
+</div>
+
+<div class="wrap">
+
+<div class="lead">
+  <h1>初回の安さではなく、総額で見る。</h1>
+  <span class="wk">定期購入の注意報</span>
+</div>
+
+<section class="points">
+<h2>この先のポイント</h2>
+<ol>
+<li><b>1</b>「初回500円」の契約が、解約できず3回で20,500円になる計算です（落とし穴図鑑の型）</li>
+<li><b>2</b>見るのは2つだけ。全回分の支払総額と、解約の条件。この2つが見えなければ、まだ買わない</li>
+<li><b>3</b>型の記録は4件。個別の商品の実測は、これから公式の契約条件を確認できた順に足します</li>
+</ol>
+</section>
+
+<section class="sec">
+<div class="sec-head"><p>SUBSCRIPTION ALERT</p><h2>定期購入の落とし穴の型</h2></div>
+<div class="grid">
+  <article class="card">
+    <span class="chip">ピンチレベル 85</span>
+    <h3>500円のつもりが、定期購入</h3>
+    <p>初回500円につられて注文したら、毎月届く契約だった。2回目から1万円。解約できず3回受け取ると、500円＋10,000円×2回で総額20,500円。「500円の買い物」ではなく「2万円の契約」です。</p>
+    <p class="verdict2">注文前に、総額と解約条件を見る。この2つが見えなければ、まだ買わない。</p>
+    <p class="src">落とし穴図鑑 No.021（消費者庁のチラシの事例01と一致）</p>
+  </article>
+  <article class="card">
+    <span class="chip">ピンチレベル 80</span>
+    <h3>縛りなしの、締め切りあり</h3>
+    <p>「回数の縛りなし」と書いてあるのに、解約できる期限は次回発送の直前まで。気づいたときは、もう1回分が確定していた、という型です。</p>
+    <p class="verdict2">申し込む前に、解約の期限が「いつまで」かを確認する。</p>
+    <p class="src">落とし穴図鑑 No.023</p>
+  </article>
+  <article class="card">
+    <span class="chip">ピンチレベル 75</span>
+    <h3>入会3秒、退会30分</h3>
+    <p>申し込みはネットで3秒。解約は電話のみ、受付は平日の昼だけ。入る速さと出る速さが違うのが、この型の正体です。</p>
+    <p class="verdict2">入会する前に、退会の方法を先に調べる。電話のみなら、それが答え。</p>
+    <p class="src">落とし穴図鑑 No.022</p>
+  </article>
+  <article class="card">
+    <span class="chip">国の事例</span>
+    <h3>解約に、もう一段の手続き</h3>
+    <p>解約に電話だけでなくSNSの登録まで必要だった。カウントダウン表示に焦って注文したら、5回目まで解約できない契約だった。消費者庁の啓発チラシに載っている実例です。</p>
+    <p class="verdict2">解約の手順が何段あるか、最低何回まで解約できないかを先に見る。</p>
+    <p class="src">消費者庁「ネット通販の落とし穴」チラシの事例</p>
+  </article>
+</div>
+</section>
+
+<section class="sec">
+<div class="sec-head"><p>HOW TO CALCULATE</p><h2>総額の計算の型</h2></div>
+<table class="ledger">
+<tr><th>見るもの</th><th>計算・確認のしかた</th></tr>
+<tr><td class="maker">支払総額</td><td>初回価格 ＋ 2回目以降の価格 ×（最低継続回数 − 1）＋ 送料 × 回数</td></tr>
+<tr><td class="maker">解約の方法</td><td>ネットで完結するか、電話のみか。受付時間も含めて確認する</td></tr>
+<tr><td class="maker">解約の期限</td><td>次回発送の何日前までか。「縛りなし」でも期限はあることが多い</td></tr>
+<tr><td class="maker">縛りの回数</td><td>最低何回受け取らないと解約できないか。特典つきは条件が変わることがある</td></tr>
+</table>
+</section>
+
+<section class="honest">
+<p class="nums">根拠の資産 <b>落とし穴図鑑 1,130件</b> ／ 型の記録 <b>4件</b> ／ 個別商品の実測 <b>0件</b></p>
+<p>ここに載せたのは「型」の記録です。個別の商品や店の名前は、公式の契約条件を原文で確認できたものだけを、これから実測として足していきます。確認できていない店を名指しすることはしません。</p>
+</section>
+
+<footer>買い物の予報｜定期購入の注意報 ― 初回の価格ではなく、契約の総額で選ぶ。</footer>
+
+</div>
+</body>
+</html>

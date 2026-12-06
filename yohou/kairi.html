@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>価格の乖離表示｜買い物の予報</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; border-radius:0!important;}
+:root{
+  --ink:#1a1815; --sub:#6f695d; --hair:#ddd5c6; --cream:#faf7f1; --bronze:#8c6a3f; --red:#b3001b;
+  --serif:"Hiragino Mincho ProN","Hiragino Mincho Pro","YuMincho","Yu Mincho","Noto Serif JP","MS PMincho",serif;
+  --sans:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif;
+}
+body { font-family:var(--sans); color:var(--ink); background:#fff; line-height:1.7;}
+.topbar { display:flex; justify-content:space-between; align-items:baseline; padding:14px 20px 10px; border-bottom:3px double var(--ink); max-width:1120px; margin:0 auto;}
+.topbar .logo { font-family:var(--serif); font-size:21px; font-weight:600; letter-spacing:.3em;}
+.topbar .credit { font-size:9.5px; letter-spacing:.16em; color:var(--sub);}
+.wrap { max-width:1120px; margin:0 auto; padding:0 24px 64px;}
+.lead { padding:26px 4px 6px; display:flex; justify-content:space-between; align-items:baseline; gap:12px;}
+.lead h1 { font-family:var(--serif); font-size:30px; font-weight:600; letter-spacing:.05em; line-height:1.45;}
+.lead .wk { font-size:10.5px; font-weight:700; letter-spacing:.22em; color:var(--bronze); white-space:nowrap;}
+.points { background:var(--cream); margin:22px 0 6px; padding:24px 30px 18px;}
+.points h2 { font-size:11px; letter-spacing:.3em; color:var(--bronze); font-weight:700; margin-bottom:8px;}
+.points ol { list-style:none;}
+.points li { font-family:var(--serif); font-size:17px; font-weight:600; padding:11px 0; border-top:1px solid var(--hair); display:flex; align-items:baseline;}
+.points li:first-child { border-top:none;}
+.points li b { font-family:var(--serif); font-size:29px; font-weight:600; color:var(--bronze); margin-right:16px; line-height:1; min-width:26px;}
+.sec { margin-top:48px;}
+.sec-head { border-bottom:3px double var(--ink); padding-bottom:10px; margin-bottom:24px;}
+.sec-head h2 { font-family:var(--serif); font-size:28px; font-weight:600; letter-spacing:.1em;}
+.sec-head p { font-size:11px; letter-spacing:.22em; color:var(--bronze); margin-bottom:3px;}
+.grid { display:grid; grid-template-columns:1fr 1fr; gap:32px;}
+.card { border-top:1px solid var(--ink); padding-top:12px;}
+.card img { width:100%; height:300px; object-fit:cover; display:block;}
+.card .chip { display:inline-block; background:var(--red); color:#fff; padding:3px 12px; font-size:11px; font-weight:700; letter-spacing:.2em; margin-bottom:10px;}
+.card h3 { font-family:var(--serif); font-size:21px; font-weight:600; line-height:1.55; margin:12px 0 8px;}
+.card p { font-size:14px;}
+.card .verdict2 { margin-top:12px; font-family:var(--serif); font-size:16px; font-weight:600; border-left:3px solid var(--ink); padding-left:14px;}
+.card .src { margin-top:10px; font-size:12px; color:var(--sub);}
+table.ledger { width:100%; border-collapse:collapse; font-size:13.5px;}
+table.ledger th { text-align:left; font-size:11px; letter-spacing:.18em; color:var(--bronze); border-bottom:3px double var(--ink); padding:8px 10px 8px 0;}
+table.ledger td { border-bottom:1px solid var(--hair); padding:12px 10px 12px 0; vertical-align:top;}
+table.ledger td.maker { font-family:var(--serif); font-weight:600; font-size:15px; white-space:nowrap;}
+table.ledger a { color:var(--bronze);}
+.honest { margin-top:52px; background:var(--cream); padding:26px 30px; text-align:center;}
+.honest .nums { font-size:14px; font-weight:700; letter-spacing:.08em;}
+.honest .nums b { font-family:var(--serif); font-size:24px; font-weight:600;}
+.honest p { margin-top:9px; font-size:13.5px; color:#33302a;}
+footer { margin-top:44px; border-top:3px double var(--ink); padding-top:16px; font-size:12px; color:var(--sub); text-align:center;}
+@media (max-width:720px){
+  .lead { flex-direction:column; align-items:flex-start; gap:4px;}
+  .lead h1 { font-size:22px;}
+  .grid { grid-template-columns:1fr;}
+  .points { padding:20px 18px 12px;}
+  .points li { font-size:15px;}
+  .honest { text-align:left;}
+  footer { text-align:left;}
+  table.ledger td.maker { white-space:normal;}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <span class="logo">買い物の予報</span>
+  <span class="credit">by レイクラム</span>
+</div>
+
+<div class="wrap">
+
+<div class="lead">
+  <h1>定価と、いまの値段の差を見せる。</h1>
+  <span class="wk">価格の乖離表示</span>
+</div>
+
+<section class="points">
+<h2>この先のポイント</h2>
+<ol>
+<li><b>1</b>定価110円のノートが、約2〜3倍で売られていました（2026年12月6日の実測）</li>
+<li><b>2</b>定価770円のクリームは、約1.2〜2倍。テレビで紹介された後に動いた価格です</li>
+<li><b>3</b>跳ねた価格で買う前に、まず定価を知る。それだけで、買う場所と時期を選べます</li>
+</ol>
+</section>
+
+<section class="sec">
+<div class="sec-head"><p>PRICE GAP</p><h2>定価から離れた価格の記録</h2></div>
+<div class="grid">
+  <article class="card">
+    <img src="img/passnote.jpg" alt="ダイソー パスワード管理ノートの実物">
+    <span class="chip">乖離 約2〜3倍</span>
+    <h3>ダイソー「パスワード管理ノート」<br>定価110円 → 1冊あたり約260〜350円</h3>
+    <p>2026年11月27日に『ノンストップ！』で紹介された後、メルカリで販売中120件以上を確認しました（12月6日の実測）。1冊330〜460円、2冊480〜699円などの出品が中心で、「品薄」を掲げる出品もありました。話題の始まりはSNSで、テレビだけが理由とは言えません。</p>
+    <p class="verdict2">110円の物です。店頭に戻るまで待つ、という選び方があります。</p>
+    <p class="src">実測：2026年12月6日（メルカリの出品確認）</p>
+  </article>
+  <article class="card">
+    <img src="img/akabako.jpg" alt="牛乳石鹸 赤箱ビューティクリームの実物">
+    <span class="chip">乖離 約1.2〜2倍</span>
+    <h3>牛乳石鹸「赤箱ビューティクリーム」<br>定価770円 → 899〜1,760円</h3>
+    <p>2026年12月3日に『ヒルナンデス！』で紹介されました。メルカリでは単品899〜1,588円、楽天市場では998〜1,760円で売られていて、売り切れにはなっていません（12月6日の実測）。もともと秋冬限定で品薄になりやすい商品で、価格の動きが放送だけのせいかは切り分けられていません。</p>
+    <p class="verdict2">買える状態です。払う額は、定価と比べてから決められます。</p>
+    <p class="src">実測：2026年12月6日（メルカリ・楽天市場の表示確認）</p>
+  </article>
+</div>
+</section>
+
+<section class="sec">
+<div class="sec-head"><p>LEDGER</p><h2>乖離の台帳</h2></div>
+<table class="ledger">
+<tr><th>商品</th><th>定価</th><th>実測した価格（2026年12月6日）</th><th>乖離</th><th>きっかけ</th></tr>
+<tr>
+  <td class="maker">ダイソー パスワード管理ノート</td><td>110円</td>
+  <td>メルカリ 1冊換算 約260〜350円（販売中120件以上）</td><td>約2〜3倍</td>
+  <td>2026年11月27日『ノンストップ！』で紹介</td>
+</tr>
+<tr>
+  <td class="maker">牛乳石鹸 赤箱ビューティクリーム</td><td>770円</td>
+  <td>メルカリ単品 899〜1,588円／楽天市場 998〜1,760円</td><td>約1.2〜2倍</td>
+  <td>2026年12月3日『ヒルナンデス！』で紹介（品薄は放送前から）</td>
+</tr>
+<tr>
+  <td class="maker">キラ★ガチャシールDXセット</td><td>確認できず</td>
+  <td>オークファン成約 5,900円の記録あり</td><td>計算しない</td>
+  <td>定価が確認できないため、乖離率は出しません</td>
+</tr>
+</table>
+</section>
+
+<section class="honest">
+<p class="nums">観測開始 <b>2026年12月6日</b> ／ 乖離を記録できた商品 <b>2件</b></p>
+<p>価格は実測した日の記録です。いまも同じ価格とは限りません。定価が確認できない商品は、倍率を計算せず「確認できず」と書きます。新しい実測は毎朝の観測で足していきます。</p>
+</section>
+
+<footer>買い物の予報｜価格の乖離表示 ― 定価を知れば、跳ねた価格で買わずに済む。</footer>
+
+</div>
+</body>
+</html>
