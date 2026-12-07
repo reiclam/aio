@@ -76,8 +76,27 @@
           autoResubscribe: true,
           notifyButton: { enable: false },
           welcomeNotification: { disable: true },
+          // Slidedown の文面はここで日本語に固定する。
+          // prompts を空にすると OneSignal 側の既定文面（英語:
+          // "Subscribe to our notifications..." / Later / Subscribe）が
+          // 出てしまうため、必ず text を指定する（2026-12-07 修正）。
+          // autoPrompt: false で自動表示はせず、サイトのボタンから
+          // Slidedown.promptPush() で手動表示する時だけこの文面が出る。
           promptOptions: {
-            slidedown: { prompts: [] },
+            slidedown: {
+              prompts: [
+                {
+                  type: "push",
+                  autoPrompt: false,
+                  text: {
+                    actionMessage:
+                      "テレビで紹介される前に、お知らせします。売り切れそうな時だけ、静かにお伝えします。",
+                    acceptButton: "登録する",
+                    cancelButton: "あとで",
+                  },
+                },
+              ],
+            },
           },
         });
       }

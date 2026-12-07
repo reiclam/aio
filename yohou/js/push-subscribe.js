@@ -99,7 +99,19 @@
     }
 
     withOneSignal(async function (OneSignal) {
-      await OneSignal.User.PushSubscription.optIn();
+      // 日本語文面を指定した Slidedown（onesignal-init.js の promptOptions）を
+      // 明示的に表示する。optIn() を直接呼ぶと OneSignal 側の既定文面が
+      // 出る場合があるため、Slidedown が使える時はそちらを優先する
+      // （2026-12-07 修正）。「登録する」を押した先のブラウザ許可画面は
+      // ブラウザ標準の表示で、サイト側では変えられない。
+      if (
+        OneSignal.Slidedown &&
+        typeof OneSignal.Slidedown.promptPush === "function"
+      ) {
+        await OneSignal.Slidedown.promptPush();
+      } else {
+        await OneSignal.User.PushSubscription.optIn();
+      }
       cachedOptedIn = OneSignal.User.PushSubscription.optedIn;
       if (cachedOptedIn) trackEvent("push_subscribed");
       render();
