@@ -1,16 +1,32 @@
-/* プッシュ購読のボタン制御（案内ブロック push-guide.html と対で使う）
+/* プッシュ購読ボタンの制御（OneSignal 本番用）
  *
- * 担うこと:
- *   - 端末・開き方の判定（iPhoneで通常タブのときは「ホーム画面に追加」が
- *     先に必要だと正直に案内する。隠さない）
- *   - 購読の開始（通知許可の請求）／解除
- *   - 許可状態に合わせたボタンの表示切り替え
+ * 対になる案内ブロック: components/push-guide.html
  *
- * 担わないこと:
- *   - 許可を迫る再表示。断られたらそのままにし、解除・再開は利用者の操作だけ。
+ * 方針:
+ *   - 購読は利用者がボタンを押したときだけ開始する。
+ *   - iPhone / iPad では、通常の Safari タブで通知許可を求めない。
+ *     ホーム画面に追加した Web アプリとして開いた場合だけ案内する。
+ *   - 拒否された利用者に、許可を迫る再表示はしない。
+ *   - SDK の読み込み中・失敗を「準備中」とは表示しない。状態をそのまま書く。
+ *   - 計測（2026-12-07 追加）: ボタン押下で GA4 イベント push_subscribe_click、
+ *     購読成立で push_subscribed を送る（gtag がある場合のみ）。
+ *     購読者数の正本は OneSignal 側であり、このイベントは押下の観測用。
  */
 (function () {
   "use strict";
+
+  var cachedOptedIn = null;
+
+  // GA4 イベント計測（タグが無いページでは何もしない）
+  function trackEvent(name) {
+    try {
+      if (typeof window.gtag === "function") {
+        window.gtag("event", name, { event_category: "push" });
+      }
+    } catch (e) {
+      /* 計測の失敗で購読の動きを止めない */
+    }
+  }
 
   function isIOS() {
     return (
@@ -18,27 +34,35 @@
       (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1)
     );
   }
+
   function isStandalone() {
     return (
       window.matchMedia("(display-mode: standalone)").matches ||
       window.navigator.standalone === true
     );
   }
+
   function pushSupported() {
     return "Notification" in window && "serviceWorker" in navigator;
   }
 
-  // 状態: unconfigured / need_home (iOS通常タブ) / unsupported /
-  //       default（未許可） / granted / denied
+  // 状態:
+  // unavailable / loading / need_home / unsupported /
+  // default（未購読） / granted（購読中） / denied（ブラウザで拒否）
   function detectState() {
-    if (window.__yohouPushConfigured === false) return "unconfigured";
+    if (window.__yohouPushConfigured === false) return "unavailable";
+    if (window.__yohouOneSignalFailed) return "unavailable";
     if (!pushSupported()) {
       if (isIOS() && !isStandalone()) return "need_home";
       return "unsupported";
     }
     if (isIOS() && !isStandalone()) return "need_home";
-    if (Notification.permission === "granted") return "granted";
     if (Notification.permission === "denied") return "denied";
+    if (Notification.permission === "granted" && cachedOptedIn === false) {
+      return "default";
+    }
+    if (Notification.permission === "granted") return "granted";
+    if (!window.__yohouOneSignalReady) return "loading";
     return "default";
   }
 
@@ -48,15 +72,36 @@
   }
 
   async function subscribe() {
-    // iOS通常タブでは許可ダイアログ自体が出ないので、先に案内へ戻す
-    if (detectState() === "need_home") {
+    trackEvent("push_subscribe_click");
+    var state = detectState();
+
+    if (state === "need_home") {
       showMessage(
-        "iPhoneでは、ホーム画面に追加したアイコンから開いたときだけ通知が届きます。上の手順1〜2のあと、もう一度このボタンを押してください。"
+        "iPhoneでは、ホーム画面に追加したアイコンから開いたときだけ通知が届きます。手順1〜2のあと、もう一度このボタンを押してください。"
       );
       return;
     }
+    if (state === "loading") {
+      showMessage("通知の設定を確認しています。少し待ってから、もう一度押してください。");
+      return;
+    }
+    if (state === "unavailable") {
+      showMessage("通知サービスへ接続できませんでした。通信状態を確認して、ページを開き直してください。");
+      return;
+    }
+    if (state === "unsupported") {
+      showMessage("このブラウザでは通知を受け取れません。新しい注意報はこのサイトで確認できます。");
+      return;
+    }
+    if (state === "denied") {
+      showMessage("通知はブラウザの設定で止まっています。再開するときは、端末の設定でこのサイトの通知を許可してください。");
+      return;
+    }
+
     withOneSignal(async function (OneSignal) {
       await OneSignal.User.PushSubscription.optIn();
+      cachedOptedIn = OneSignal.User.PushSubscription.optedIn;
+      if (cachedOptedIn) trackEvent("push_subscribed");
       render();
     });
   }
@@ -64,59 +109,89 @@
   async function unsubscribe() {
     withOneSignal(async function (OneSignal) {
       await OneSignal.User.PushSubscription.optOut();
+      cachedOptedIn = OneSignal.User.PushSubscription.optedIn;
       render();
     });
   }
 
   var MESSAGES = {
-    unconfigured: "通知の準備をしています。始まったらここでお知らせします。",
+    unavailable:
+      "通知サービスへ接続できませんでした。通信状態を確認して、ページを開き直してください。",
+    loading: "通知の設定を確認しています。",
     unsupported:
       "このブラウザでは通知を受け取れません。新しい注意報はこのサイトで確認できます。",
     denied:
       "通知は止まっています。再開したいときは、端末の設定でこのサイトの通知を許可してください。",
-    granted: "通知を受け取っています。止めたいときは下のボタンからいつでも止められます。",
+    granted:
+      "通知を受け取っています。新しい注意報・警報・答え合わせを、サイトへの公開と同時に送ります。",
+    default:
+      "まだ通知は送っていません。下のボタンを押すと、ブラウザの許可画面が出ます。",
   };
 
   function showMessage(text) {
-    var el = document.querySelector("[data-push-message]");
-    if (el) el.textContent = text;
+    document.querySelectorAll("[data-push-message]").forEach(function (el) {
+      el.textContent = text;
+    });
   }
 
   function render() {
     var state = detectState();
-    document
-      .querySelectorAll("[data-push-subscribe]")
-      .forEach(function (btn) {
-        btn.hidden = !(state === "default" || state === "need_home");
-      });
-    document
-      .querySelectorAll("[data-push-unsubscribe]")
-      .forEach(function (btn) {
-        btn.hidden = state !== "granted";
-      });
-    if (MESSAGES[state]) showMessage(MESSAGES[state]);
-    else if (state === "need_home")
+
+    document.querySelectorAll("[data-push-subscribe]").forEach(function (btn) {
+      btn.hidden = !(
+        state === "default" ||
+        state === "need_home" ||
+        state === "loading" ||
+        state === "unavailable"
+      );
+      btn.disabled = state === "loading";
+      btn.textContent = "通知を受け取る";
+    });
+
+    document.querySelectorAll("[data-push-unsubscribe]").forEach(function (btn) {
+      btn.hidden = state !== "granted";
+      btn.textContent = "通知を止める";
+    });
+
+    if (state === "need_home") {
       showMessage(
         "iPhoneでは、ホーム画面に追加したアイコンから開いたときだけ通知が届きます。"
       );
-    else showMessage("");
+    } else if (MESSAGES[state]) {
+      showMessage(MESSAGES[state]);
+    } else {
+      showMessage("");
+    }
   }
 
   document.addEventListener("DOMContentLoaded", function () {
-    document
-      .querySelectorAll("[data-push-subscribe]")
-      .forEach(function (btn) {
-        btn.addEventListener("click", subscribe);
+    document.querySelectorAll("[data-push-subscribe]").forEach(function (btn) {
+      btn.addEventListener("click", subscribe);
+    });
+    document.querySelectorAll("[data-push-unsubscribe]").forEach(function (btn) {
+      btn.addEventListener("click", unsubscribe);
+    });
+
+    // SDK の実際の購読状態を読み、ブラウザ許可だけで「購読中」と誤表示しない。
+    withOneSignal(function (OneSignal) {
+      cachedOptedIn = OneSignal.User.PushSubscription.optedIn;
+      OneSignal.User.PushSubscription.addEventListener("change", function () {
+        cachedOptedIn = OneSignal.User.PushSubscription.optedIn;
+        render();
       });
-    document
-      .querySelectorAll("[data-push-unsubscribe]")
-      .forEach(function (btn) {
-        btn.addEventListener("click", unsubscribe);
-      });
+      render();
+    });
+
     render();
   });
+
+  document.addEventListener("yohou:onesignal-ready", render);
+  document.addEventListener("yohou:onesignal-failed", render);
   document.addEventListener("yohou:push-change", render);
 
-  // watch.js から状態判定を再利用できるように公開
-  window.YohouPush = { detectState: detectState, subscribe: subscribe, unsubscribe: unsubscribe };
+  window.YohouPush = {
+    detectState: detectState,
+    subscribe: subscribe,
+    unsubscribe: unsubscribe,
+  };
 })();

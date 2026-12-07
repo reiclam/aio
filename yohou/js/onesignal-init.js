@@ -1,56 +1,110 @@
-/* OneSignal 初期化（全ページ共通で読み込む）
+/* OneSignal 初期化（「買い物の予報」本番用）
  *
- * 使い方:
- *   <script src="js/onesignal-init.js" defer></script>
- *   を各ページの </body> 直前に入れる。App ID は下記の定数を
- *   OneSignal管理画面で発行された値に差し替える（setup_onesignal.md 手順4）。
+ * 配置先: https://reiclam.com/aio/yohou/js/onesignal-init.js
+ * 読み込み方: snippets/head-onesignal.html を全ページの <head> に1回だけ入れる。
+ *
+ * 確定仕様:
+ *   - App: 買い物の予報
+ *   - App ID: 01f97f4b-c608-41b5-b72e-6941bdddb678
+ *   - OneSignal の Site URL / 購読オリジン: https://reiclam.com
+ *   - Service Worker: /aio/yohou/OneSignalSDKWorker.js
+ *   - Service Worker scope: /aio/yohou/
+ *
+ * serviceWorkerPath は OneSignal 公式 Custom Code の指定どおり、
+ * サイトルートからの相対パスで、先頭スラッシュを付けない。
  *
  * 個人情報ゼロ:
- *   - external_id（外部ID連携）は使わない。メール・電話番号の登録もしない。
- *   - 購読は OneSignal が発行する匿名の購読IDのみ。
+ *   - external_id / login() は使わない。
+ *   - メール、電話番号、氏名は SDK に渡さない。
+ *   - 購読は OneSignal が発行する匿名の購読IDだけを使う。
  */
 (function () {
   "use strict";
 
-  // ▼ 本実装時に差し替える（プレースホルダのままでは購読は始まらない）
-  var ONESIGNAL_APP_ID = "REPLACE_WITH_ONESIGNAL_APP_ID";
+  var ONESIGNAL_APP_ID = "01f97f4b-c608-41b5-b72e-6941bdddb678";
+  var ONESIGNAL_SDK_URL =
+    "https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js";
+  var SERVICE_WORKER_PATH = "aio/yohou/OneSignalSDKWorker.js";
+  var SERVICE_WORKER_SCOPE = "/aio/yohou/";
 
-  if (!ONESIGNAL_APP_ID || ONESIGNAL_APP_ID.indexOf("REPLACE_") === 0) {
-    // App ID 未設定の間は SDK を読み込まない（案内ブロック側は
-    // push-subscribe.js が「準備中」表示に切り替える）。
-    window.__yohouPushConfigured = false;
-    return;
-  }
   window.__yohouPushConfigured = true;
-
+  window.__yohouOneSignalAppId = ONESIGNAL_APP_ID;
+  window.__yohouOneSignalReady = false;
+  window.__yohouOneSignalFailed = false;
   window.OneSignalDeferred = window.OneSignalDeferred || [];
-  var script = document.createElement("script");
-  script.src = "https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js";
-  script.defer = true;
-  document.head.appendChild(script);
+
+  function notifyState(name) {
+    document.dispatchEvent(new CustomEvent(name));
+  }
+
+  function markFailed() {
+    if (window.__yohouOneSignalReady) return;
+    window.__yohouOneSignalFailed = true;
+    notifyState("yohou:onesignal-failed");
+    notifyState("yohou:push-change");
+  }
+
+  // head のスニペットで SDK 本体が既に入っている場合は追加しない。
+  // テンプレート側で init だけが入った場合の保険として、無い場合だけ読み込む。
+  if (!document.querySelector('script[src*="OneSignalSDK.page.js"]')) {
+    var sdk = document.createElement("script");
+    sdk.src = ONESIGNAL_SDK_URL;
+    sdk.defer = true;
+    (document.head || document.documentElement).appendChild(sdk);
+  }
+
+  var failTimer = window.setTimeout(markFailed, 20000);
+
+  // 二重に読み込まれても OneSignal.init() はページ内で1回だけ実行する。
+  if (window.__yohouOneSignalInitQueued) return;
+  window.__yohouOneSignalInitQueued = true;
 
   window.OneSignalDeferred.push(async function (OneSignal) {
-    await OneSignal.init({
-      appId: ONESIGNAL_APP_ID,
-      // Service Worker の置き場所（yohou/ 直下）とスコープ
-      serviceWorkerPath: "OneSignalSDKWorker.js",
-      serviceWorkerParam: { scope: "./" },
-      // 購読はサイト内のボタンからだけ始める（自動ポップアップは出さない）
-      autoRegister: false,
-      autoResubscribe: true,
-      notifyButton: { enable: false },
-      welcomeNotification: { disable: true },
-      promptOptions: {
-        // ブラウザ標準の許可ダイアログの前に出す説明も使わない。
-        // 説明は誌面内の案内ブロック（push-guide.html）が担う。
-        slidedown: { prompts: [] },
-      },
-    });
-    // 購読状態の変化を push-subscribe.js / watch.js へ知らせる
-    OneSignal.User.PushSubscription.addEventListener("change", function (event) {
-      document.dispatchEvent(
-        new CustomEvent("yohou:push-change", { detail: event })
-      );
-    });
+    try {
+      if (!window.__yohouOneSignalInitStarted) {
+        window.__yohouOneSignalInitStarted = true;
+        await OneSignal.init({
+          appId: ONESIGNAL_APP_ID,
+
+          // reiclam.com 直下はコーポレートサイトの領域なので使わない。
+          // Worker 本体は /aio/yohou/ に置き、その配下だけを scope にする。
+          serviceWorkerPath: SERVICE_WORKER_PATH,
+          serviceWorkerParam: { scope: SERVICE_WORKER_SCOPE },
+
+          // 購読開始はサイト内の明示ボタンだけ。自動ポップアップは出さない。
+          autoRegister: false,
+          autoResubscribe: true,
+          notifyButton: { enable: false },
+          welcomeNotification: { disable: true },
+          promptOptions: {
+            slidedown: { prompts: [] },
+          },
+        });
+      }
+
+      window.clearTimeout(failTimer);
+      window.__yohouOneSignalReady = true;
+      window.__yohouOneSignalFailed = false;
+      notifyState("yohou:onesignal-ready");
+      notifyState("yohou:push-change");
+
+      if (!window.__yohouPushChangeListenerAdded) {
+        window.__yohouPushChangeListenerAdded = true;
+        OneSignal.User.PushSubscription.addEventListener(
+          "change",
+          function (event) {
+            document.dispatchEvent(
+              new CustomEvent("yohou:push-change", { detail: event })
+            );
+          }
+        );
+      }
+    } catch (error) {
+      window.clearTimeout(failTimer);
+      markFailed();
+      if (window.console && console.error) {
+        console.error("OneSignal initialization failed", error);
+      }
+    }
   });
 })();

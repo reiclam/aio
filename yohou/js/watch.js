@@ -1,4 +1,4 @@
-/* 見張り機能（端末内だけで完結する）
+/* 見張り機能（端末内だけで完結する／OneSignal 本番パッケージ用）
  *
  * 設計（個人情報ゼロ）:
  *   - 見張りリストは localStorage（キー: yohou.watch.v1）にだけ保存する。
@@ -19,7 +19,8 @@
 
   var LIST_KEY = "yohou.watch.v1"; // [{id, title, addedAt}]
   var SEEN_KEY = "yohou.watch.seen.v1"; // {id: state}
-  var FEED_URL = "data/watch-feed.json";
+  // トップ／個別ページ／バックナンバーでも同じフィードを指すよう絶対パスにする。
+  var FEED_URL = "/aio/yohou/data/watch-feed.json";
   // プッシュ対象の状態（フィード側の state と一致させる）
   var NOTIFY_STATES = ["broadcast_set", "soldout_measured", "judged_hit", "judged_miss", "judged_leak"];
 
