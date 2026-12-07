@@ -157,8 +157,15 @@ footer { text-align:left;}
 <section class="issue">
 <p class="vol">更新記録 ／ CHANGE LOG</p>
 <h1>直したこと、外れたこと、まだ終わっていないこと。</h1>
-<p class="period">このサイトを更新した回ごとに、仮説・やったこと・結果を、うまくいかなかった回も含めて載せます。12回分（達成 5／一部達成 6／未完・外れ・失敗 1）。確認は2026-12-07時点です。</p>
+<p class="period">このサイトを更新した回ごとに、仮説・やったこと・結果を、うまくいかなかった回も含めて載せます。13回分（達成 5／一部達成 6／未完・外れ・失敗 2）。確認は2026-12-07時点です。</p>
 </section>
+<article class="card">
+<div class="label"><span>2026-12-07 18:55</span><span class="chip plain">未完</span></div>
+<div class="body"><ul class="facts">
+<li><span class="k">仮説</span>公開手順の本番確認は、一時的な接続エラー（503）を1回で失敗扱いにしているため、実際は公開できているのに「公開未確認」と報告してしまう。再試行を入れれば、誤った未確認報告が減る。</li>
+<li><span class="k">やったこと</span>本番確認を、200以外のとき10秒おきに最大3回まで再試行する形に直した（構文検査は合格）。あわせて、AIへの相談文で拾われなかった理由を切り分ける「5分類」の定義が手元の資料に見当たらないことを確認し、定義の確認待ちとして記録した。それまでは暫定の分類で運用する。</li>
+<li><span class="k">結果</span>直した手順での実測は、次の公開まで待ち。5分類は暫定分類のままで、切り分けの精度は未確認。</li>
+</ul></div></article>
 <article class="card">
 <div class="label"><span>2026-12-07 18:40</span><span class="chip plain">一部達成</span></div>
 <div class="body"><ul class="facts">
