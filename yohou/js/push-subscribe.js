@@ -17,6 +17,18 @@
 
   var cachedOptedIn = null;
 
+  // 自動表示ポップアップの抑止ガード（2026-12-07 追加）:
+  // このアプリは OneSignal のサーバー側設定が優先される「typical」統合で、
+  // サーバー側の自動表示（autoPrompt）が英語の既定文面のまま有効になっている。
+  // init の promptOptions では止められないことを本番で実測したため、
+  // Slidedown の入れ物は標準で不可視にし、サイトのボタンから開いた時だけ
+  // 表示する。文面自体は promptPush 呼び出し時の text 指定で日本語にする。
+  var guardStyle = document.createElement("style");
+  guardStyle.textContent =
+    "#onesignal-slidedown-container{visibility:hidden !important;}" +
+    "html.yohou-prompt-open #onesignal-slidedown-container{visibility:visible !important;}";
+  (document.head || document.documentElement).appendChild(guardStyle);
+
   // GA4 イベント計測（タグが無いページでは何もしない）
   function trackEvent(name) {
     try {
@@ -112,7 +124,11 @@
         // サーバー側設定（英語の既定文面）が init の promptOptions より
         // 優先されるため、promptPush の slidedownPromptOptions.text で
         // 上書きしないと英語が出る（2026-12-07 本番で実測して特定）。
+        // force: true は、サーバー側の自動表示が先に出ていた場合でも
+        // サイトのボタンから日本語文面で出し直すため。
+        document.documentElement.classList.add("yohou-prompt-open");
         await OneSignal.Slidedown.promptPush({
+          force: true,
           slidedownPromptOptions: {
             text: {
               actionMessage:
@@ -195,6 +211,16 @@
     });
     document.querySelectorAll("[data-push-unsubscribe]").forEach(function (btn) {
       btn.addEventListener("click", unsubscribe);
+    });
+
+    // ポップアップが閉じたらガードを戻し、以後そのページで自動表示が
+    // 描画されても見えない状態を保つ。
+    withOneSignal(function (OneSignal) {
+      if (OneSignal.Slidedown && OneSignal.Slidedown.addEventListener) {
+        OneSignal.Slidedown.addEventListener("slidedownClosed", function () {
+          document.documentElement.classList.remove("yohou-prompt-open");
+        });
+      }
     });
 
     // SDK の実際の購読状態を読み、ブラウザ許可だけで「購読中」と誤表示しない。
