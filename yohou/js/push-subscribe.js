@@ -29,6 +29,36 @@
     "html.yohou-prompt-open #onesignal-slidedown-container{visibility:visible !important;}";
   (document.head || document.documentElement).appendChild(guardStyle);
 
+  // 文面の最終ガード（2026-12-07 追加）: サーバー側の自動表示が先に
+  // 描画されると promptPush の text 指定が競合で負ける場合があるため、
+  // Slidedown が描画されたら英語の既定文面を日本語へ書き換える。
+  // 書き換え後は英語パターンに一致しなくなるため、監視は収束する。
+  var JP_SLIDEDOWN_TEXT = {
+    "Subscribe to our notifications for the latest news and updates. You can disable anytime.":
+      "テレビで紹介される前に、お知らせします。売り切れそうな時だけ、静かにお伝えします。",
+    Subscribe: "登録する",
+    Later: "あとで",
+  };
+  function localizeSlidedown() {
+    var container = document.querySelector("#onesignal-slidedown-container");
+    if (!container) return;
+    var walker = document.createTreeWalker(container, NodeFilter.SHOW_TEXT);
+    var nodes = [];
+    while (walker.nextNode()) nodes.push(walker.currentNode);
+    nodes.forEach(function (node) {
+      var key = node.nodeValue.trim();
+      if (Object.prototype.hasOwnProperty.call(JP_SLIDEDOWN_TEXT, key)) {
+        node.nodeValue = JP_SLIDEDOWN_TEXT[key];
+      }
+    });
+  }
+  var slidedownObserver = new MutationObserver(localizeSlidedown);
+  slidedownObserver.observe(document.documentElement, {
+    childList: true,
+    subtree: true,
+    characterData: true,
+  });
+
   // GA4 イベント計測（タグが無いページでは何もしない）
   function trackEvent(name) {
     try {
