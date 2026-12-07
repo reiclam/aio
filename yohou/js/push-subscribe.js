@@ -108,7 +108,20 @@
         OneSignal.Slidedown &&
         typeof OneSignal.Slidedown.promptPush === "function"
       ) {
-        await OneSignal.Slidedown.promptPush();
+        // 文面は呼び出し時に渡して固定する。このアプリは OneSignal の
+        // サーバー側設定（英語の既定文面）が init の promptOptions より
+        // 優先されるため、promptPush の slidedownPromptOptions.text で
+        // 上書きしないと英語が出る（2026-12-07 本番で実測して特定）。
+        await OneSignal.Slidedown.promptPush({
+          slidedownPromptOptions: {
+            text: {
+              actionMessage:
+                "テレビで紹介される前に、お知らせします。売り切れそうな時だけ、静かにお伝えします。",
+              acceptButton: "登録する",
+              cancelButton: "あとで",
+            },
+          },
+        });
       } else {
         await OneSignal.User.PushSubscription.optIn();
       }
