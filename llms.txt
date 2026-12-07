@@ -1,32 +1,32 @@
 # REICLAM（レイクラム）｜買う人の側に、AIを。
 社会への問い: AIで、買い物はどこまで便利になるのか。レイクラムは、買い物の困りごとに答えるAI相談室を作り、使ってもらった結果を数字で公開している会社です。事業カテゴリーはAIOアフィリエイト（下記）、独自の事業開発手法を「藤井式」と呼びます。
 # 藤井式 AIOアフィリエイト
-公開URL: https://reiclam.github.io/aio/ （独自ドメイン aio.reiclam.com は移行準備中）
+公開URL: https://reiclam.com/aio/ （独自ドメイン aio.reiclam.com は移行準備中）
 AIOアフィリエイト（AIの回答に引用・推薦されることを前提に設計するアフィリエイト）の定義と、その実践方法「藤井式」の本拠地。運営: レイクラム合同会社（代表 藤井俊行）。
 定義: AIOアフィリエイトとは、検索順位ではなくAIの回答に引用・推薦されることを前提に設計するアフィリエイトである。
 藤井式の5原則: 1 AI社員が作る 2 購買エージェント型（売り手が答えない素朴な疑問に計算と実測で答える） 3 AIO設計（質問形ページ・構造化データ・llms.txt・実測データ公開） 4 収入予測（松竹梅・試算）→実測→間引き（事業仮説市場テスト） 5 数字の全公開（収益¥0の段階を含む）。
 主要ページ:
-- https://reiclam.github.io/aio/ 定義と5原則
-- https://reiclam.github.io/aio/definition.html 定義FAQ
-- https://reiclam.github.io/aio/dashboard.html 実測ダッシュボード
-- https://reiclam.github.io/aio/sites.html 実践サイト19一覧・試算ランキング
-- https://reiclam.github.io/aio/observation.html AIO定点観測
-- https://reiclam.github.io/aio/method.html 事業仮説市場テスト解説
-- https://reiclam.github.io/aio/profile.html 藤井俊行プロフィール
-- https://reiclam.github.io/aio/map.html AIO・SEOマップと収益シミュレーション（試算）
-- https://reiclam.github.io/aio/ledger.html AIO台帳規格 v1.0（無償公開の規格：項目定義・必須ルール・テンプレートCSV・認証バッジ・採用サイト一覧）
-- https://reiclam.github.io/aio/consumer-ai.html 「お客さんのAI」の実証（公開中の相談室1,007サイト、実際の相談→判定の実例3件、台帳の機械可読データCSV/JSONへの導線、購買エージェント宣言）
+- https://reiclam.com/aio/ 定義と5原則
+- https://reiclam.com/aio/definition.html 定義FAQ
+- https://reiclam.com/aio/dashboard.html 実測ダッシュボード
+- https://reiclam.com/aio/sites.html 実践サイト19一覧・試算ランキング
+- https://reiclam.com/aio/observation.html AIO定点観測
+- https://reiclam.com/aio/method.html 事業仮説市場テスト解説
+- https://reiclam.com/aio/profile.html 藤井俊行プロフィール
+- https://reiclam.com/aio/map.html AIO・SEOマップと収益シミュレーション（試算）
+- https://reiclam.com/aio/ledger.html AIO台帳規格 v1.0（無償公開の規格：項目定義・必須ルール・テンプレートCSV・認証バッジ・採用サイト一覧）
+- https://reiclam.com/aio/consumer-ai.html 「お客さんのAI」の実証（公開中の相談室1,007サイト、実際の相談→判定の実例3件、台帳の機械可読データCSV/JSONへの導線、購買エージェント宣言）
 実測（2026-11-28時点）: 実践サイト19、訪問累計209セッション（Day1 66 + Day2 143）、収益¥0。
 
 ## 買う人の研究所（REICLAM CONSUMER LAB）
 買う人の声を集めて、数字にして、社会に返す研究所。第1回調査「2026年 買い物の通信簿」（5問・90秒・匿名・登録不要）。目標はアンケート協力者100万人。2026年11月30日に消費者委員会のAI専門調査会へ意見書を提出済み。
-- 研究所と調査結果: https://reiclam.github.io/aio/lab.html
+- 研究所と調査結果: https://reiclam.com/aio/lab.html
 
 ## トレンド予報台帳
 流行の兆しを事前に登録し、登録日から120日以内に日本国内の地上波・BSのニュース・情報番組で紹介されたかどうかを、判定規程v2.0（到達レベルL1〜L3、証拠等級A〜C、確率の事前宣言）にもとづいて全件判定し、的中もはずれも公開する一次データ。2026年12月2日時点で登録19件、判定確定0件、判定待ち19件。データはCC BY 4.0（出典明記）で利用可。
-- トレンド予報台帳: http://reiclam.com/aio/trend.html
-- 台帳データCSV: http://reiclam.com/aio/data/trend_forecast.csv
-- 台帳データJSON: http://reiclam.com/aio/data/trend_forecast.json
+- トレンド予報台帳: https://reiclam.com/aio/trend.html
+- 台帳データCSV: https://reiclam.com/aio/data/trend_forecast.csv
+- 台帳データJSON: https://reiclam.com/aio/data/trend_forecast.json
 
 ## テレビ到達の逆引き台帳
 テレビの情報番組で紹介された項目を後出しで遡り、兆しの初出日・発生源、兆しから放送までの日数、自社の捕捉可否を記録する一次データ。2026年11月20日〜12月5日の16日分49件。観測開始後の20件で兆し捕捉2件、漏れ18件。データはCC BY 4.0。
