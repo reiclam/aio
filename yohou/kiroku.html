@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>更新記録｜買い物の予報</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#faf7f1">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="買い物の予報">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; border-radius:0!important;}
+:root{
+  --ink:#1a1815; --sub:#6f695d; --hair:#ddd5c6; --cream:#faf7f1; --bronze:#8c6a3f;
+  --red:#b3001b; --yellow:#ffd400;
+  --serif:"Hiragino Mincho ProN","Hiragino Mincho Pro","YuMincho","Yu Mincho","Noto Serif JP","MS PMincho",serif;
+  --sans:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif;
+}
+body { font-family:var(--sans); color:var(--ink); background:#fff; line-height:1.7;}
+a { color:inherit;}
+.topbar { display:flex; justify-content:space-between; align-items:baseline; padding:14px 16px 10px; border-bottom:3px double var(--ink); max-width:1120px; margin:0 auto;}
+.topbar .logo { font-family:var(--serif); font-size:21px; font-weight:600; letter-spacing:.3em;}
+.topbar .credit { font-size:9.5px; letter-spacing:.16em; color:var(--sub);}
+.wrap { max-width:1120px; margin:0 auto; padding:0 24px 72px;}
+.toc { min-height:100svh; display:flex; flex-direction:column; padding:0 16px; max-width:1120px; margin:0 auto;}
+.toc .topbar { width:100%; padding-left:4px; padding-right:4px;}
+.toc .lead { padding:14px 4px 12px; display:flex; justify-content:space-between; align-items:baseline; gap:12px;}
+.toc .lead h1 { font-family:var(--serif); font-size:24px; font-weight:600; letter-spacing:.05em; line-height:1.45;}
+.toc .lead .wk { font-size:10.5px; font-weight:700; letter-spacing:.22em; color:var(--bronze); white-space:nowrap;}
+.tgrid { flex:1; display:grid; grid-template-columns:1.25fr 1fr; grid-template-rows:1fr 1fr; gap:10px; padding-bottom:10px; min-height:0;}
+.titem { position:relative; overflow:hidden; background:#eee7da; display:block; text-decoration:none;}
+.titem.big { grid-row:1 / 3;}
+.titem img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block;}
+.titem .bar { position:absolute; left:0; right:0; bottom:0; background:rgba(255,255,255,.94); padding:8px 12px 9px; display:flex; align-items:baseline; gap:10px;}
+.titem .num { font-family:var(--serif); font-size:24px; font-weight:600; color:var(--bronze); line-height:1; flex:none;}
+.titem .txt { min-width:0;}
+.titem .name { font-family:var(--serif); font-size:15.5px; font-weight:600; line-height:1.4; letter-spacing:.02em;}
+.titem .one { font-size:11px; color:#4c473f; line-height:1.5;}
+.titem .chip { position:absolute; top:10px; left:10px;}
+.tocfoot { padding:10px 4px 14px; border-top:1px solid var(--hair); display:flex; justify-content:space-between; font-size:10.5px; letter-spacing:.14em; color:var(--sub);}
+.chip { background:var(--yellow); color:var(--ink); padding:3px 13px; font-size:11px; font-weight:700; letter-spacing:.22em; white-space:nowrap; flex:none;}
+.chip.red { background:var(--red); color:#fff;}
+.chip.plain { background:#fff; color:var(--ink); border:1px solid var(--ink);}
+.points { background:var(--cream); margin:30px 0 6px; padding:24px 30px 18px;}
+.points h2 { font-size:11px; letter-spacing:.3em; color:var(--bronze); font-weight:700; margin-bottom:8px;}
+.points ol { list-style:none;}
+.points li { font-family:var(--serif); font-size:17px; font-weight:600; padding:11px 0; border-top:1px solid var(--hair); display:flex; align-items:baseline;}
+.points li:first-child { border-top:none;}
+.points li b { font-family:var(--serif); font-size:29px; font-weight:600; color:var(--bronze); margin-right:16px; line-height:1; min-width:26px;}
+.sec { margin-top:56px;}
+.sec-head { display:flex; flex-direction:column; gap:3px; border-bottom:3px double var(--ink); padding-bottom:10px; margin-bottom:26px;}
+.sec-head h2 { font-family:var(--serif); font-size:31px; font-weight:600; letter-spacing:.1em;}
+.sec-head p { order:-1; font-size:11px; letter-spacing:.22em; color:var(--bronze);}
+.card { margin-bottom:44px; background:#fff; border-top:1px solid var(--ink); padding-top:13px;}
+.card .label { display:flex; justify-content:space-between; align-items:center; padding:0 0 11px; font-size:11px; font-weight:700; letter-spacing:.18em;}
+.card img.hero { width:100%; height:430px; object-fit:cover; display:block;}
+.card.lead img.hero { height:620px;}
+.card .body { padding:22px 6px 4px;}
+.card h3 { font-family:var(--serif); font-size:29px; font-weight:600; line-height:1.5; letter-spacing:.03em; margin-bottom:14px;}
+.facts { list-style:none; font-size:15px;}
+.facts li { padding:8px 0; border-top:1px solid var(--hair);}
+.facts li:first-child { border-top:none;}
+.facts .k { font-weight:900; margin-right:10px; font-size:12px; letter-spacing:.14em; color:var(--bronze);}
+.verdict { margin-top:18px; font-family:var(--serif); font-size:19px; font-weight:600; letter-spacing:.03em; border-left:3px solid var(--ink); padding-left:16px;}
+.src { margin-top:13px; font-size:11px; letter-spacing:.1em; color:var(--sub);}
+.grid { display:grid; grid-template-columns:1fr 1fr; gap:36px;}
+.grid .card { margin-bottom:0;}
+.grid .card img.hero { height:350px;}
+.grid .card h3 { font-size:22px;}
+.grid .facts { font-size:14px;}
+.grid .verdict { font-size:16px;}
+.strip { display:grid; grid-template-columns:repeat(3,1fr); gap:28px;}
+.cell { border-top:1px solid var(--ink); padding-top:12px;}
+.cell img { width:100%; height:235px; object-fit:cover; display:block;}
+.cell .in { padding:14px 2px 0;}
+.cell .name { font-family:var(--serif); font-size:15px; font-weight:600; line-height:1.55;}
+.cell .big { font-family:var(--serif); font-size:33px; font-weight:600; line-height:1.3; margin:7px 0 3px; letter-spacing:.02em;}
+.cell .note { font-size:12px; color:#4c473f;}
+.types { border-top:1px solid var(--ink);}
+.types .row { display:flex; justify-content:space-between; gap:14px; padding:13px 4px; border-bottom:1px solid var(--hair); font-size:14px; align-items:baseline;}
+.types .row b { font-family:var(--serif); font-weight:600; font-size:16px; letter-spacing:.04em;}
+.types .st { font-size:11px; font-weight:700; letter-spacing:.18em; white-space:nowrap; color:var(--bronze);}
+.tbl { width:100%; border-collapse:collapse; font-size:13.5px;}
+.tbl th,.tbl td { border-top:1px solid var(--hair); padding:10px 8px; text-align:left; vertical-align:top;}
+.tbl th { font-size:11px; letter-spacing:.16em; color:var(--bronze); border-top:none; white-space:nowrap;}
+.honest { margin-top:56px; background:var(--cream); padding:28px 30px; text-align:center;}
+.honest .nums { font-size:14px; font-weight:700; letter-spacing:.08em; line-height:2.1;}
+.honest .nums b { font-family:var(--serif); font-size:25px; font-weight:600;}
+.honest .sub { font-size:12.5px; color:#4c473f; letter-spacing:.05em;}
+.honest p { margin-top:10px; font-size:13.5px; color:#33302a;}
+.issue { padding:34px 4px 6px;}
+.issue .vol { font-size:11px; font-weight:700; letter-spacing:.3em; color:var(--bronze);}
+.issue h1 { font-family:var(--serif); font-size:34px; font-weight:600; letter-spacing:.06em; line-height:1.45; margin:10px 0 8px;}
+.issue .period { font-size:12.5px; color:var(--sub); letter-spacing:.1em;}
+.issue .intro { margin-top:16px; font-size:14.5px; max-width:640px;}
+footer { margin-top:52px; border-top:3px double var(--ink); padding-top:18px; font-size:12px; letter-spacing:.06em; color:var(--sub); text-align:center;}
+footer p { margin-bottom:7px;}
+@media (max-width:720px) {
+.toc .lead h1 { font-size:20px;}
+.titem .name { font-size:13.5px;}
+.titem .one { font-size:10px;}
+.titem .num { font-size:19px;}
+.points { padding:20px 18px 12px;}
+.points li { font-size:15px;}
+.card .label { font-size:10px; letter-spacing:.1em; gap:10px;}
+.chip { padding:3px 9px; letter-spacing:.14em;}
+.card img.hero { height:300px;}
+.card.lead img.hero { height:400px;}
+.card h3 { font-size:23px;}
+.grid { grid-template-columns:1fr;}
+.strip { grid-template-columns:1fr;}
+.cell img { height:230px;}
+.sec-head h2 { font-size:25px;}
+.honest { text-align:left;}
+footer { text-align:left;}
+.issue h1 { font-size:26px;}
+.tbl { font-size:12.5px;}
+}
+@media (min-width:721px){
+.toc .lead h1 { font-size:31px;}
+.titem .name { font-size:19px;}
+.titem .one { font-size:12.5px;}
+}
+.push-guide{background:var(--cream);border-top:2px solid var(--ink);border-bottom:1px solid var(--ink);padding:2.2rem 1.2rem;margin:2.5rem 0;color:var(--ink);}
+.push-guide h2{font-family:var(--serif);font-size:1.55rem;line-height:1.5;margin:0 0 .4rem;}
+.push-guide .push-lead{font-size:.95rem;line-height:1.9;margin:0 0 1.4rem;}
+.push-guide ol{list-style:none;counter-reset:step;margin:0 0 1.4rem;padding:0;display:grid;gap:1rem;}
+.push-guide ol li{counter-increment:step;display:flex;gap:1rem;align-items:flex-start;line-height:1.8;font-size:.95rem;}
+.push-guide ol li::before{content:counter(step);font-family:var(--serif);font-size:2rem;line-height:1;color:var(--bronze);min-width:2rem;}
+.push-guide button{appearance:none;border:1px solid var(--ink);background:var(--ink);color:var(--cream);padding:.8rem 1.6rem;font-size:.95rem;letter-spacing:.08em;cursor:pointer;}
+.push-guide button[data-push-unsubscribe]{background:transparent;color:var(--ink);}
+.push-guide button[hidden]{display:none;}
+.push-guide .push-message{font-size:.9rem;line-height:1.8;margin:.9rem 0 0;}
+.push-guide .push-notes{font-size:.8rem;line-height:1.9;color:#444;border-top:1px solid var(--hair);margin-top:1.4rem;padding-top:1rem;}
+.push-guide .push-notes p{margin:.2rem 0;}
+.watch-btn{appearance:none;border:1px solid var(--ink);background:var(--cream);color:var(--ink);padding:.6rem 1.2rem;font-size:.9rem;letter-spacing:.06em;cursor:pointer;font-family:var(--sans);}
+.watch-btn.is-watching{background:var(--ink);color:var(--cream);}
+.watch-note{font-size:.78rem;line-height:1.8;color:#444;margin:.5rem 0 0;}
+.watch-area{margin:0 0 2.5rem;}
+.watch-area h3{font-family:var(--serif);font-size:19px;font-weight:600;margin-bottom:10px;}
+.watch-area ul{list-style:none;font-size:14px;}
+.watch-area li{padding:8px 0;border-top:1px solid var(--hair);}
+.watch-area p{font-size:13.5px;color:#4c473f;}
+.watch-area button{appearance:none;border:1px solid var(--ink);background:#fff;color:var(--ink);padding:.2rem .7rem;font-size:.78rem;cursor:pointer;margin-left:8px;}
+</style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Q47YB1JE17"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-Q47YB1JE17',{anonymize_ip:true});</script>
+<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script src="/aio/yohou/js/onesignal-init.js" defer></script>
+
+</head>
+<body>
+
+<div class="topbar"><span class="logo">買い物の予報</span><span class="credit">by レイクラム</span></div>
+<div class="wrap">
+<section class="issue">
+<p class="vol">更新記録 ／ CHANGE LOG</p>
+<h1>直したこと、外れたこと、まだ終わっていないこと。</h1>
+<p class="period">このサイトを更新した回ごとに、仮説・やったこと・結果を、うまくいかなかった回も含めて載せます。10回分（達成 5／一部達成 4／未完・外れ・失敗 1）。確認は2026-12-07時点です。</p>
+</section>
+<article class="card">
+<div class="label"><span>2026-12-07 18:23</span><span class="chip">達成</span></div>
+<div class="body"><ul class="facts">
+<li><span class="k">仮説</span>ホカロンの売り切れは、放送当日の夕方にかけて広がる。同じ色名の表記で比べれば、増えた数を測れる。</li>
+<li><span class="k">やったこと</span>主販路の公式ページで、ホカロン・鈴なりおせち（放送前夜）・ピカットロン（前倒し）の価格と在庫を確認し、放送タイミングの台帳に記録。生成→検証→公開→本番確認まで同じ回で行った。</li>
+<li><span class="k">結果</span>ホカロンの売り切れは3件から6件に増えた（標準丈のライトグレー3L・チャコールM、短丈のチャコール3Lがお取り寄せ中から売り切れへ）。価格9,900円は不変。鈴なりとピカットロンは価格・在庫とも変化なし。</li>
+</ul></div></article>
+<article class="card">
+<div class="label"><span>2026-12-07 17:23</span><span class="chip">達成</span></div>
+<div class="body"><ul class="facts">
+<li><span class="k">仮説</span>ホカロンの色名が前回記録と合わないのは、表記の違いが原因で、商品ページの選択肢と照らせば同一バリエーションの増減を判定できる。</li>
+<li><span class="k">やったこと</span>商品ページの色選択肢と在庫確認ページを照合。前回記録の旧表記は現行ページに存在しないと分かったため、旧表記との対応付けはやめ、16:25以降の3色表記（ライトグレー・チャコール・ベージュ）を基準に固定した。</li>
+<li><span class="k">結果</span>同じ表記での比較が初めて可能になり、短丈チャコール3Lの売り切れが解消（全体で売り切れ4件から3件）。価格は不変。</li>
+</ul></div></article>
+<article class="card">
+<div class="label"><span>2026-12-07 16:23</span><span class="chip plain">一部達成</span></div>
+<div class="body"><ul class="facts">
+<li><span class="k">仮説</span>ピカットロンの2リットル・4リットルの個別在庫は、在庫確認ページを開けば取れる。</li>
+<li><span class="k">やったこと</span>ピカットロン3サイズの個別在庫を確認し、ホカロンの在庫内訳（標準丈・短丈の全30バリエーション）も記録。</li>
+<li><span class="k">結果</span>ピカットロンは3サイズとも在庫あり・価格不変で、未確認の項目は0件になった。ホカロンは色名が前回記録と一致せず、色名ごとの増減は断定できなかったため、件数だけで記録した（次回の宿題として残した）。</li>
+</ul></div></article>
+<article class="card">
+<div class="label"><span>2026-12-07 15:19〜15:31</span><span class="chip plain">未完</span></div>
+<div class="body"><ul class="facts">
+<li><span class="k">仮説</span>AIに相談文を実際に投げた実測が0件のまま止まっている原因は、品質採点が先に進み、実投げに届いていないこと。実際に投げれば、受け皿の改善順を実測で決められる。</li>
+<li><span class="k">やったこと</span>理想マップの区分Aの相談文7件を、AIの回答経路2種で投げ、回答原文14件を保存した。最初は14件を同時に投げて全件が空になったため、6件ずつに分けて再実行した。</li>
+<li><span class="k">結果</span>14件を取得。このサイトが引用・推薦された件数は0件／14件。ただし使えた経路は検索機能が弱く、実際の検索つきAIの代わりとしては不十分。検索つき経路での実投げは未実施で、検証待ちとして残している。ページ側で直すべき欠けは、この実測からは特定できなかった。</li>
+</ul></div></article>
+<article class="card">
+<div class="label"><span>2026-12-07 15:23</span><span class="chip plain">一部達成</span></div>
+<div class="body"><ul class="facts">
+<li><span class="k">仮説</span>放送タイミングの当日追跡が、朝や昼の記録で止まっているため、同じ日の価格・在庫の変化を取りこぼしている。</li>
+<li><span class="k">やったこと</span>本日放送のホカロン、明日放送の鈴なりおせち、12/9放送のピカットロンの価格・在庫を確認して台帳へ追記し、公開した。</li>
+<li><span class="k">結果</span>ホカロンは価格9,900円のまま、標準丈の一部で売り切れ表示を初めて確認（12:24〜15:26の間と幅で記録。分単位は断定しない）。鈴なりは変化なし。ピカットロンの2・4リットル個別在庫は、確認ページが開けず未確認のまま。</li>
+</ul></div></article>
+<article class="card">
+<div class="label"><span>2026-12-07 14:23</span><span class="chip plain">一部達成</span></div>
+<div class="body"><ul class="facts">
+<li><span class="k">仮説</span>12/11放送のダイヤネックレスと12/15放送のマイヤーは、商品ページを探せば放送前の基準価格を記録できる。</li>
+<li><span class="k">やったこと</span>公式ページで2件を実地確認。マイヤーは放送分が3.0L版か4.0L版か同定できないため、2つとも基準として記録（3.0L版19,800円・4.0L版33,000円）。</li>
+<li><span class="k">結果</span>マイヤーは基準を記録。ダイヤネックレスは公式ページ自体が未公開で、基準を取れなかった（公式サイト内検索3語がいずれも0件）。取れなかった理由を台帳に明記した。これで対象10件のうち空欄は0件になった（8件記録・2件は取得不能の理由つき）。</li>
+</ul></div></article>
+<article class="card">
+<div class="label"><span>2026-12-07 13:23</span><span class="chip">達成</span></div>
+<div class="body"><ul class="facts">
+<li><span class="k">仮説</span>放送前日に慌てて基準を取る構造が、記録漏れの原因。前倒しで取れば、記録できる件数が増える。</li>
+<li><span class="k">やったこと</span>12/14・12/16・12/17・12/18放送の4件の基準価格・在庫を前倒しで取得して記録。12/10放送のヌクネックピローは商品ページが放送日まで公開されておらず、取得できない理由を記録した。</li>
+<li><span class="k">結果</span>放送タイミングの実測は3件から7件へ（対象10件）。</li>
+</ul></div></article>
+<article class="card">
+<div class="label"><span>2026-12-07 12:23</span><span class="chip plain">一部達成</span></div>
+<div class="body"><ul class="facts">
+<li><span class="k">仮説</span>通知の仕組みは、完成した部品が本番に反映されないまま止まっている。本番を直せば購読が始まる。</li>
+<li><span class="k">やったこと</span>本番の通知用ファイル4点が旧版のまま（設定値が仮のまま）で、通知が始まらない状態だったため、完成版に差し替えて公開。あわせて、本日放送ホカロンの放送後の価格・在庫を記録した。</li>
+<li><span class="k">結果</span>本番ファイル4点が完成版と一致することを確認。パソコンのブラウザでは、初期化と「見張る」ボタンの動作、見張りリストへの保存を確認。ただし通知の許可ダイアログは確認用の環境で表示されず、購読が完了するところまでは未確認。スマホ実機での確認は残っている。ホカロンは放送後も9,900円・買える状態で、価格変化なし。</li>
+</ul></div></article>
+<article class="card">
+<div class="label"><span>2026-12-07 06:55</span><span class="chip">達成（公開手順の誤りという失敗を含む）</span></div>
+<div class="body"><ul class="facts">
+<li><span class="k">仮説</span>放送タイミングの確認対象を「放送前後3日以内」に絞り、主販路の公式ページを優先すれば、放送開始前に基準を記録できる。</li>
+<li><span class="k">やったこと</span>本日放送ホカロンの基準を公式ページで取得して記録し、公開した。このとき、公開の手順の本番確認部分に文法の誤りがあり、公開後の確認が止まった。確認は手作業で代替し、その後、公開前の構文チェックと、実行開始時点の版を最後まで使う方式を足した。</li>
+<li><span class="k">結果</span>放送前の基準記録で、放送タイミングの実測が0件から1件になった。観測から本番確認まで3分。公開の手順の誤りは、同じ誤りが起きにくい形に直した。</li>
+</ul></div></article>
+<article class="card">
+<div class="label"><span>2026-12-07 04:55</span><span class="chip">達成</span></div>
+<div class="body"><ul class="facts">
+<li><span class="k">仮説</span>台帳の変更を秒単位で見分けられれば、未反映の差分を早く拾える。</li>
+<li><span class="k">やったこと</span>台帳11ファイルの内容の指紋と前回公開時の状態を保存する土台を作った。同日の本日放送ホカロンは、同一商品の基準価格を確認できず「確認できず」と記録した（別商品の価格は当てはめない）。</li>
+<li><span class="k">結果</span>次回から、変更の有無を指紋の比較で先に判定できる。この回の公開はなし。</li>
+</ul></div></article>
+
+<section class="honest">
+<p class="nums">予報 <b>24</b>件／逆引き <b>49</b>件／値上げ <b>7</b>発表／販売終了 <b>6</b>件／放送後の観測 <b>9</b>件</p>
+<p class="sub">当たった・外れたが決まったのは <b>0</b>件／どれくらい当たるか（120日以内にテレビに出た割合） <b>算出前</b>（2026年12月7日時点）</p>
+<p>まだ確定した実績は0件です。外れたら、外れたとここに書きます。漏らした件（予報しなかったのにテレビに出たもの）も、<a href="kekka.html">当たったか・外れたかのページ</a>で先に並べます。件数は毎日、観測のたびに増えます。</p>
+</section>
+<footer>
+<p><a href="index.html">トップ</a>｜<a href="urikire.html">テレビ売り切れ注意報（予報台帳）</a>｜<a href="neage.html">値上げ注意報</a>｜<a href="shuryo.html">販売終了注意報</a>｜<a href="kairi.html">定価よりいくら高いか</a>｜<a href="nisebiki.html">本当にお得か</a>｜<a href="teiki.html">定期購入（結局いくら払うか）</a>｜<a href="review.html">レビューの実測検証</a>｜<a href="timing.html">放送タイミング実測</a>｜<a href="gyakuhiki.html">さっきテレビで見たやつ</a>｜<a href="kekka.html">当たったか・外れたか</a>｜<a href="types.html">注意報の種類</a>｜<a href="kiroku.html">更新記録</a>｜<a href="backnumber/index.html">バックナンバー</a>｜<a href="rule.html">判定のルール</a>｜<a href="about.html">観測所について</a>｜<a href="business.html">会社の方へ</a></p>
+<p>見張り：気になる予報は、<a href="urikire.html">予報台帳</a>から個別ページを開いて「見張る」を押すと、放送が決まったとき・売り切れを実測したとき・答え合わせが出たときに知らせる対象になります。通知の許可は<a href="index.html">トップ</a>から。</p>
+<p>段階の表示：<span class="chip">注意報</span> 兆しを観測中　<span class="chip red">警報</span> 放送が確定したときだけ出します</p>
+<p>このサイトは個人情報を集めません。見張りはブラウザ通知とカレンダー購読だけです。情報は全員に同時公開し、先行販売はしません。</p>
+<p>運営：レイクラム（買う側の観測所）／お金の出どころは売る側へのデータ販売で、買う側は無料です。</p>
+</footer>
+</div>
+
+<script src="/aio/yohou/js/push-subscribe.js"></script>
+<script src="/aio/yohou/js/watch.js"></script>
+</body>
+</html>
