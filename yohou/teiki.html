@@ -126,6 +126,12 @@ footer p { margin-bottom:7px;}
 footer { text-align:left;}
 .issue h1 { font-size:26px;}
 .tbl { font-size:12.5px;}
+.tbl-stack, .tbl-stack tbody, .tbl-stack tr, .tbl-stack td { display:block; width:100%;}
+.tbl-stack tr:first-child { display:none;}
+.tbl-stack tr { border-top:2px solid var(--ink); padding:12px 0;}
+.tbl-stack td { border-top:none; padding:4px 0;}
+.tbl-stack td.tt { font-weight:700; font-size:15px;}
+.tbl-stack td[data-l]::before { content:attr(data-l); display:block; font-size:11px; letter-spacing:.12em; color:var(--bronze);}
 }
 @media (min-width:721px){
 .toc .lead h1 { font-size:31px;}
