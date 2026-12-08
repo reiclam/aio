@@ -1,5 +1,5 @@
 {
- "build_version": "2026-12-09T01:17:58+09:00-337ee95db2db3a8c",
+ "build_version": "2026-12-09T01:26:10+09:00-db53ce39f12564d8",
  "as_of": "2026-12-09",
  "note": "値は台帳・CSVの実集計のみ（generate.py が再集計）。単位が違うものを合算した総数は作らない。",
  "counts": {
@@ -75,6 +75,18 @@
    "unit": "件",
    "value": 9,
    "source": "post_broadcast_demand.md"
+  },
+  "post_broadcast_trajectory_complete": {
+   "label": "放送後需要の軌跡完結（売れる単位）",
+   "unit": "件",
+   "value": 2,
+   "source": "post_broadcast_demand.md の観測予定リスト（7日観測を実施済みのものだけ。途中の観測だけの仕掛かりとは混ぜない）"
+  },
+  "post_broadcast_in_progress": {
+   "label": "放送後需要の仕掛かり",
+   "unit": "件",
+   "value": 7,
+   "source": "post_broadcast_demand.md の観測予定リスト（7日観測が未実施のもの）"
   },
   "timing_records": {
    "label": "放送タイミングの実測",
