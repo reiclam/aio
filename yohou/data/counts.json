@@ -1,5 +1,5 @@
 {
- "build_version": "2026-12-09T04:26:36+09:00-101dc47ce24babca",
+ "build_version": "2026-12-09T05:26:44+09:00-c22f407404f6241b",
  "as_of": "2026-12-09",
  "note": "値は台帳・CSVの実集計のみ（generate.py が再集計）。単位が違うものを合算した総数は作らない。",
  "counts": {
@@ -87,6 +87,30 @@
    "unit": "件",
    "value": 7,
    "source": "post_broadcast_demand.md の観測予定リスト（7日観測が未実施のもの）"
+  },
+  "post_broadcast_day7_judged": {
+   "label": "7日観測の最終判定つき件数",
+   "unit": "件",
+   "value": 2,
+   "source": "post_broadcast_demand.md の7日観測の節の判定欄を全節通算で機械集計（証拠あり＋証拠なし＋確認できず）"
+  },
+  "post_broadcast_day7_evidence": {
+   "label": "7日観測の最終判定・需要急増の証拠あり",
+   "unit": "件",
+   "value": 0,
+   "source": "post_broadcast_demand.md の7日観測の節の判定欄を全節通算で機械集計"
+  },
+  "post_broadcast_day7_none": {
+   "label": "7日観測の最終判定・需要急増の証拠なし",
+   "unit": "件",
+   "value": 0,
+   "source": "post_broadcast_demand.md の7日観測の節の判定欄を全節通算で機械集計"
+  },
+  "post_broadcast_day7_unknown": {
+   "label": "7日観測の最終判定・確認できず",
+   "unit": "件",
+   "value": 2,
+   "source": "post_broadcast_demand.md の7日観測の節の判定欄を全節通算で機械集計"
   },
   "timing_records": {
    "label": "放送タイミングの実測",
