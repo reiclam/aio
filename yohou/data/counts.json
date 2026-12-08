@@ -1,6 +1,6 @@
 {
- "build_version": "2026-12-08T23:28:06+09:00-168252f6f804b824",
- "as_of": "2026-12-08",
+ "build_version": "2026-12-09T00:27:33+09:00-2d0ace4b9da379a4",
+ "as_of": "2026-12-09",
  "note": "値は台帳・CSVの実集計のみ（generate.py が再集計）。単位が違うものを合算した総数は作らない。",
  "counts": {
   "forecast_registered": {
@@ -91,13 +91,13 @@
   "timing_complete": {
    "label": "放送タイミングの完結記録（売れる単位）",
    "unit": "件",
-   "value": 1,
+   "value": 2,
    "source": "broadcast_timing.md の完結予定リスト（状態が完結のものだけ。基準だけの仕掛かりとは混ぜない）"
   },
   "timing_in_progress": {
    "label": "放送タイミングの仕掛かり",
    "unit": "件",
-   "value": 7,
+   "value": 6,
    "source": "broadcast_timing.md の完結予定リスト（状態が仕掛かり・未完結のもの）"
   },
   "timing_unavailable": {
