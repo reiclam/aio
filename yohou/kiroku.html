@@ -92,6 +92,7 @@ a { color:inherit;}
 .types .st { font-size:11px; font-weight:700; letter-spacing:.18em; white-space:nowrap; color:var(--bronze);}
 .tbl { width:100%; border-collapse:collapse; font-size:13.5px;}
 .tbl th,.tbl td { border-top:1px solid var(--hair); padding:10px 8px; text-align:left; vertical-align:top;}
+.fold { margin-top:6px; } .fold summary { cursor:pointer; color:var(--bronze); font-size:12px; }
 .tbl th { font-size:11px; letter-spacing:.16em; color:var(--bronze); border-top:none; white-space:nowrap;}
 .honest { margin-top:56px; background:var(--cream); padding:28px 30px; text-align:center;}
 .honest .nums { font-size:14px; font-weight:700; letter-spacing:.08em; line-height:2.1;}
@@ -165,7 +166,7 @@ footer { text-align:left;}
 <section class="issue">
 <p class="vol">更新記録 ／ CHANGE LOG</p>
 <h1>直したこと、外れたこと、まだ終わっていないこと。</h1>
-<p class="period">このサイトを更新した回ごとに、仮説・やったこと・結果を、うまくいかなかった回も含めて載せます。39回分（達成 6／一部達成 25／未完・外れ・失敗 8）。確認は2026-12-08時点です。</p>
+<p class="period">このサイトを更新した回ごとに、仮説・やったこと・結果を、うまくいかなかった回も含めて載せます。40回分（達成 6／一部達成 25／未完・外れ・失敗 9）。確認は2026-12-08時点です。</p>
 </section>
 <article class="card">
 <div class="label"><span>2026-12-08 05:24</span><span class="chip plain">一部達成</span></div>
@@ -439,6 +440,13 @@ footer { text-align:left;}
 <li><span class="k">仮説</span>訪問の中に機械的なアクセスが混ざっていると、成果の数字を読み誤る。除外ルールを計測の出力に組み込めば、成果と観測を分けて数えられる。</li>
 <li><span class="k">やったこと</span>訪問の取得に除外ルール（海外・直接・平均22秒以下・同じ1時間に3件以上が集中）を追加し、12/6〜12/8を再集計した。</li>
 <li><span class="k">結果</span>12セッションのうち5件（米国・12/7の同じ1時間）が除外対象で、除外後は7セッション（すべて日本・速報）。AIの回答画面を経由した訪問2件は除外されず残った。除外は人でないという断定ではなく、暫定ルール。</li>
+</ul></div></article>
+<article class="card">
+<div class="label"><span>2026-12-08 10:45</span><span class="chip plain">未完（見た目の変更のみ。成果改善は未確認）</span></div>
+<div class="body"><ul class="facts">
+<li><span class="k">仮説</span>AIの回答画面から来た訪問者が読む「放送タイミング実測」のページは、1つの欄に1時間ごとの経過が1,000字以上並んでいて、「買えるのか」の答えが埋もれている。結論と但し書きを先に見せ、経過を折りたためば、読み手が答えに着きやすくなる。</li>
+<li><span class="k">やったこと</span>長い欄を「結論と但し書き（先頭）＋経過（折りたたみ・本文は削らない）」の形に変更した。</li>
+<li><span class="k">結果</span>ホカロンの欄は先頭に「全体としては売り切れず。ただし標準丈の一部で売り切れ表示を確認」までが出て、1,048字の経過は折りたたみの中。滞在や訪問への効果はまだ測れていない（AIの回答画面経由の再訪を待つ）。</li>
 </ul></div></article>
 
 <section class="honest">
