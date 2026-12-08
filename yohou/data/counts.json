@@ -1,5 +1,5 @@
 {
- "build_version": "2026-12-09T06:28:51+09:00-5b3c86f968529aa3",
+ "build_version": "2026-12-09T07:25:12+09:00-d41b61e44b3a94f9",
  "as_of": "2026-12-09",
  "note": "値は台帳・CSVの実集計のみ（generate.py が再集計）。単位が違うものを合算した総数は作らない。",
  "counts": {
@@ -55,7 +55,7 @@
   "price_hike_announcements": {
    "label": "値上げの公式発表",
    "unit": "発表",
-   "value": 7,
+   "value": 8,
    "source": "neage_shuryo_ledger.md"
   },
   "discontinued": {
