@@ -1,6 +1,6 @@
 {
- "build_version": "2026-12-09T23:29:30+09:00-ce33c35e7578d85d",
- "as_of": "2026-12-09",
+ "build_version": "2026-12-10T00:30:35+09:00-1a7ddc8bbd7117c0",
+ "as_of": "2026-12-10",
  "note": "値は台帳・CSVの実集計のみ（generate.py が再集計）。単位が違うものを合算した総数は作らない。",
  "counts": {
   "forecast_registered": {
@@ -115,7 +115,7 @@
   "timing_records": {
    "label": "放送タイミングの実測",
    "unit": "件",
-   "value": 8,
+   "value": 9,
    "source": "broadcast_timing.md の記録セクション（価格・在庫の実記録があるものだけ）"
   },
   "timing_targets": {
@@ -127,13 +127,13 @@
   "timing_complete": {
    "label": "放送タイミングの完結記録（売れる単位）",
    "unit": "件",
-   "value": 2,
+   "value": 3,
    "source": "broadcast_timing.md の完結予定リスト（状態が完結のものだけ。基準だけの仕掛かりとは混ぜない）"
   },
   "timing_convergence_filled": {
    "label": "完結記録のうち収束率（価格変化率・在庫消失割合）記入済み",
    "unit": "件",
-   "value": 2,
+   "value": 3,
    "source": "broadcast_timing.md の完結項目の収束率欄（「記録なし」でないものだけ。完結時の収束率記入必須化の充足を機械集計）"
   },
   "timing_in_progress": {
@@ -145,7 +145,7 @@
   "timing_unavailable": {
    "label": "放送タイミングの取得不能",
    "unit": "件",
-   "value": 2,
+   "value": 1,
    "source": "broadcast_timing.md の完結予定リスト（状態が取得不能のもの）"
   },
   "passed_records": {
