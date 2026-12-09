@@ -1,5 +1,5 @@
 {
- "build_version": "2026-12-09T09:27:14+09:00-411d0cfbd4fccaf0",
+ "build_version": "2026-12-09T10:26:29+09:00-c865db61393232b7",
  "as_of": "2026-12-09",
  "note": "値は台帳・CSVの実集計のみ（generate.py が再集計）。単位が違うものを合算した総数は作らない。",
  "counts": {
@@ -147,6 +147,24 @@
    "unit": "件",
    "value": 2,
    "source": "broadcast_timing.md の完結予定リスト（状態が取得不能のもの）"
+  },
+  "passed_records": {
+   "label": "見送り台帳の対照群",
+   "unit": "件",
+   "value": 5,
+   "source": "passed_ledger.md の見送り項目（P番号つき行）を機械集計。選んだ群（予報）と選ばなかった群（対照群）の到達比較の分母"
+  },
+  "passed_arrived": {
+   "label": "対照群のうちテレビ到達済み",
+   "unit": "件",
+   "value": 1,
+   "source": "passed_ledger.md の「その後のテレビ到達の有無」欄が到達済みで始まる項目を機械集計"
+  },
+  "passed_not_arrived": {
+   "label": "対照群のうち到達なし（直近確認時点）",
+   "unit": "件",
+   "value": 4,
+   "source": "passed_ledger.md の「その後のテレビ到達の有無」欄が到達なしで始まる項目を機械集計"
   }
  }
 }
