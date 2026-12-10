@@ -1,5 +1,5 @@
 {
- "build_version": "2026-12-10T12:28:01+09:00-05d8a8a1977fa8c8",
+ "build_version": "2026-12-10T13:27:26+09:00-e694dc6ff89d39e2",
  "as_of": "2026-12-10",
  "note": "値は台帳・CSVの実集計のみ（generate.py が再集計）。単位が違うものを合算した総数は作らない。",
  "counts": {
@@ -75,6 +75,18 @@
    "unit": "件",
    "value": 2,
    "source": "kairi_ledger.md"
+  },
+  "nisebiki_subjects": {
+   "label": "偽値引きの価格履歴の観測対象",
+   "unit": "件",
+   "value": 3,
+   "source": "nisebiki_ledger.md の H番号つき節を機械集計"
+  },
+  "teiki_patterns": {
+   "label": "定期購入の型の記録",
+   "unit": "件",
+   "value": 4,
+   "source": "teiki_ledger.md の T番号つき節を機械集計"
   },
   "post_broadcast_observed": {
    "label": "放送後の需要観測",
