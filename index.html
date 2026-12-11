@@ -25,7 +25,7 @@ nav.toc a.gold{color:var(--gold)}
 .cover .shot img{width:100%;display:block}
 .cover .cap{font-size:12.5px;color:var(--sub);line-height:1.75;margin-top:12px}
 .cover .who{display:flex;gap:12px;align-items:center;margin-top:14px}
-.cover .who img{width:54px;height:54px;object-fit:cover;object-position:top;display:block;border:1px solid var(--line)}
+.cover .who img{width:84px;height:84px;object-fit:cover;object-position:top;display:block;border:1px solid var(--line)}
 .cover .case{border:1px solid var(--ink);background:#fff}
 .cover .case .ch{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding:10px 16px;font-size:11.5px;color:var(--sub);letter-spacing:.06em}
 .cover .case .cb{padding:20px 22px 22px}
@@ -57,6 +57,12 @@ nav.toc a.gold{color:var(--gold)}
 .bigband .kick{color:var(--gold);font-weight:900;letter-spacing:.3em;font-size:12.5px}
 .bigband .bignum{font-family:"Noto Serif JP",serif;font-weight:900;font-size:clamp(84px,14vw,168px);line-height:1.05;color:var(--navy)}
 .bigband .lab2{font-size:14.5px;color:var(--sub);max-width:640px;margin:10px auto 0}
+.heroportrait{margin-top:22px;border:1px solid var(--ink);background:#111;display:grid;grid-template-columns:400px 1fr}
+.heroportrait img{width:100%;height:100%;min-height:300px;object-fit:cover;object-position:center top;display:block}
+.heroportrait .hpcap{background:#111;color:#fff;padding:28px 30px;font-size:15px;line-height:1.9;display:flex;flex-direction:column;justify-content:center}
+.heroportrait .hpcap b{font-family:"Noto Serif JP",serif;font-size:26px;line-height:1.6}
+@media(max-width:820px){.heroportrait{display:block}.heroportrait img{height:210px;min-height:0;object-position:center 15%}.heroportrait .hpcap{padding:16px 20px}.heroportrait .hpcap b{font-size:17px}}
+
 section{padding:64px 0}
 section.tight{padding:40px 0}
 h2{font-family:"Noto Serif JP",serif;font-weight:900;font-size:clamp(26px,3.4vw,36px);color:var(--navy);margin-bottom:8px;line-height:1.4}
@@ -152,6 +158,7 @@ footer .flinks a{color:var(--ink);text-decoration:none;font-weight:700;margin-ri
 <div class="mast"><div class="date"><span>2026年12月5日（土）</span><span>買う人のための、実験の記録</span><span>南青山・東京</span></div><img src="assets/logo_wordmark.png" alt="REICLAM"><div class="tag">買う人の側に、AIを。</div></div>
 <nav class="toc"><a href="index.html">未来の買い物</a><a href="sites.html">AI相談室</a><a href="dashboard.html">実験結果</a><a href="index.html#today">今日の発見</a><a href="profile.html" class="gold">発行人について</a></nav>
 <main class="wrap">
+<div class="heroportrait"><img src="assets/fujii.jpg" alt="発行人 藤井俊行"><p class="hpcap"><b>まず答え：取り付け不可も、買わなくていいも、答えです。</b><br>発行人 藤井俊行（買い物研究家）が、判定と根拠を数字で公開しています。</p></div>
 <div class="cover">
 <div class="tx">
 <p class="no">FEATURE — 未来の買い物</p>
