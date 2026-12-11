@@ -1,5 +1,5 @@
 {
- "build_version": "2026-12-12T02:25:07+09:00-602b7e5ab5ba9e0f",
+ "build_version": "2026-12-12T03:25:19+09:00-811feaf65a1c752b",
  "as_of": "2026-12-12",
  "note": "値は台帳・CSVの実集計のみ（generate.py が再集計）。単位が違うものを合算した総数は作らない。",
  "counts": {
@@ -135,6 +135,12 @@
    "unit": "件",
    "value": 9,
    "source": "post_broadcast_demand.md の7日観測の節の判定欄を全節通算で機械集計"
+  },
+  "post_broadcast_day7_source_recorded": {
+   "label": "7日観測のうち確認した出所URLの記録がある件数",
+   "unit": "件",
+   "value": 4,
+   "source": "post_broadcast_demand.md の7日観測の節の各行に確認した出所URL（httpで始まる文字列）が含まれる行を全節通算で機械集計（2026-12-10追加の確認した出所URLの必須記録の充足を測る。URLが無い行は出典未記録として数えない）"
   },
   "timing_records": {
    "label": "放送タイミングの実測",
