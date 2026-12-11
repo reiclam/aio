@@ -1,5 +1,5 @@
 {
- "build_version": "2026-12-11T09:29:09+09:00-51d773dc8df0e578",
+ "build_version": "2026-12-11T10:31:26+09:00-c3fbcf89416a56a4",
  "as_of": "2026-12-11",
  "note": "値は台帳・CSVの実集計のみ（generate.py が再集計）。単位が違うものを合算した総数は作らない。",
  "counts": {
@@ -133,7 +133,7 @@
   "timing_records": {
    "label": "放送タイミングの実測",
    "unit": "件",
-   "value": 9,
+   "value": 10,
    "source": "broadcast_timing.md の記録セクション（価格・在庫の実記録があるものだけ）"
   },
   "timing_targets": {
@@ -157,13 +157,13 @@
   "timing_in_progress": {
    "label": "放送タイミングの仕掛かり",
    "unit": "件",
-   "value": 5,
+   "value": 6,
    "source": "broadcast_timing.md の完結予定リスト（状態が仕掛かり・未完結のもの）"
   },
   "timing_unavailable": {
    "label": "放送タイミングの取得不能",
    "unit": "件",
-   "value": 1,
+   "value": 0,
    "source": "broadcast_timing.md の完結予定リスト（状態が取得不能のもの）"
   },
   "passed_records": {
