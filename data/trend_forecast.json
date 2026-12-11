@@ -2,7 +2,7 @@
  "dataset": "レイクラム トレンド予報台帳",
  "publisher": "レイクラム合同会社",
  "methodology_version": "2.0",
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "license": "CC BY 4.0（出典明記）",
  "records": [
   {
@@ -556,6 +556,38 @@
    "evidence_grade": null,
    "late_broadcast_date": null,
    "methodology_version": "2.0"
+  },
+  {
+   "forecast_id": "TF-2026-0025",
+   "registered_date": "2026-12-12",
+   "target": "バレンタインチョコ（2027年シーズン：百貨店予約・締切と1粒単価）",
+   "category": "食品／スイーツ（季節）",
+   "origin": "国内・百貨店／専門誌（年間シーズン台帳S-02）",
+   "signal_type": "季節先行・締切駆動",
+   "evidence_basis": "年間シーズン台帳S-02のリサーチ（2026-12-12）：百貨店オンライン予約は12月中旬開始、1粒平均436円（2026年シーズン・帝国データバンク）（強）",
+   "stage_history": "兆し（季節先行・登録ウィンドウ内）",
+   "deadline_date": "2027-04-11",
+   "declared_probability_percent": 90,
+   "registration_period": "第1期（判定規程v2.0）",
+   "prior_broadcast_check": "実施（2026-12-12、Web検索で対象番組の過去180日の紹介実績なしを確認）",
+   "status": "pending",
+   "status_label": "判定待ち"
+  },
+  {
+   "forecast_id": "TF-2026-0026",
+   "registered_date": "2026-12-12",
+   "target": "謝恩会・卒業パーティープラン（2027年3月：会場プランと日程の埋まり）",
+   "category": "サービス／行事（季節）",
+   "origin": "国内・会場公式（年間シーズン台帳S-03）",
+   "signal_type": "季節先行・締切駆動",
+   "evidence_basis": "年間シーズン台帳S-03のリサーチ（2026-12-12）：2027年プラン価格帯1人6,500〜18,000円、締切は価格ではなく日程（中）",
+   "stage_history": "兆し（季節先行・登録ウィンドウ内）",
+   "deadline_date": "2027-04-11",
+   "declared_probability_percent": 90,
+   "registration_period": "第1期（判定規程v2.0）",
+   "prior_broadcast_check": "実施（2026-12-12、Web検索で対象番組の過去180日の紹介実績なしを確認）",
+   "status": "pending",
+   "status_label": "判定待ち"
   }
  ]
 }
