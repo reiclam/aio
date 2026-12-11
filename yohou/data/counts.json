@@ -1,5 +1,5 @@
 {
- "build_version": "2026-12-12T07:25:48+09:00-0b44cbf8651401fc",
+ "build_version": "2026-12-12T08:25:38+09:00-42ba525833eadbdf",
  "as_of": "2026-12-12",
  "note": "値は台帳・CSVの実集計のみ（generate.py が再集計）。単位が違うものを合算した総数は作らない。",
  "counts": {
@@ -8,6 +8,42 @@
    "unit": "件",
    "value": 26,
    "source": "aio-affiliate/site/data/trend_forecast.csv"
+  },
+  "forecast_prob_30": {
+   "label": "予報のうち到達確率30%宣言",
+   "unit": "件",
+   "value": 2,
+   "source": "trend_forecast.csv の declared_probability_percent を機械集計（登録時宣言・後から変更しない）"
+  },
+  "forecast_prob_50": {
+   "label": "予報のうち到達確率50%宣言",
+   "unit": "件",
+   "value": 3,
+   "source": "trend_forecast.csv の declared_probability_percent を機械集計（登録時宣言・後から変更しない）"
+  },
+  "forecast_prob_70": {
+   "label": "予報のうち到達確率70%宣言",
+   "unit": "件",
+   "value": 0,
+   "source": "trend_forecast.csv の declared_probability_percent を機械集計（登録時宣言・後から変更しない）"
+  },
+  "forecast_prob_90": {
+   "label": "予報のうち到達確率90%宣言",
+   "unit": "件",
+   "value": 2,
+   "source": "trend_forecast.csv の declared_probability_percent を機械集計（登録時宣言・後から変更しない）"
+  },
+  "forecast_prob_declared": {
+   "label": "予報のうち到達確率宣言あり",
+   "unit": "件",
+   "value": 7,
+   "source": "trend_forecast.csv の declared_probability_percent が空でないものを機械集計"
+  },
+  "forecast_prob_undeclared": {
+   "label": "予報のうち到達確率宣言なし（第0期）",
+   "unit": "件",
+   "value": 19,
+   "source": "trend_forecast.csv の declared_probability_percent が空のものを機械集計（第0期には後付けしない）"
   },
   "judged": {
    "label": "判定確定",
