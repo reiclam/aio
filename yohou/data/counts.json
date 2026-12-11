@@ -1,5 +1,5 @@
 {
- "build_version": "2026-12-11T21:25:47+09:00-737386402f92c55a",
+ "build_version": "2026-12-11T22:26:34+09:00-99c4a493c0b380ae",
  "as_of": "2026-12-11",
  "note": "値は台帳・CSVの実集計のみ（generate.py が再集計）。単位が違うものを合算した総数は作らない。",
  "counts": {
@@ -87,6 +87,12 @@
    "unit": "件",
    "value": 4,
    "source": "teiki_ledger.md の T番号つき節を機械集計"
+  },
+  "review_candidates": {
+   "label": "レビューの実測検証の観測対象の候補（未検証）",
+   "unit": "件",
+   "value": 1,
+   "source": "review_ledger.md の R-候補番号つき節を機械集計（検証済みとは混ぜない）"
   },
   "post_broadcast_observed": {
    "label": "放送後の需要観測",
