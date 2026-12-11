@@ -8,6 +8,7 @@
   - GA4タグ（googletagmanager）
   - meta description
   - canonical
+  - トップページへのリンク（左上ロゴの行き先。2026-12-12 藤井さんの指摘で追加）
 使い方: python3 publish_check.py [対象ディレクトリ]
 """
 import os
@@ -38,6 +39,10 @@ def main() -> int:
             with open(path, encoding="utf-8", errors="ignore") as f:
                 content = f.read()
             missing = [name for name, needle in CHECKS if needle not in content]
+            home_links = ('href="https://reiclam.com/aio/"', 'href="https://reiclam.com/aio/yohou/"',
+                          'href="https://reiclam.com/aio/ai-native/"', 'href="index.html"', 'href="../"')
+            if not any(h in content for h in home_links):
+                missing.append("toplink")
             if missing:
                 failures.append((os.path.relpath(path, root), missing))
     print(f"checked: {total} pages")
