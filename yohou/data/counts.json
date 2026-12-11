@@ -1,12 +1,12 @@
 {
- "build_version": "2026-12-12T07:24:44+09:00-eef4cad539bf246e",
+ "build_version": "2026-12-12T07:25:48+09:00-0b44cbf8651401fc",
  "as_of": "2026-12-12",
  "note": "値は台帳・CSVの実集計のみ（generate.py が再集計）。単位が違うものを合算した総数は作らない。",
  "counts": {
   "forecast_registered": {
    "label": "予報の登録",
    "unit": "件",
-   "value": 24,
+   "value": 26,
    "source": "aio-affiliate/site/data/trend_forecast.csv"
   },
   "judged": {

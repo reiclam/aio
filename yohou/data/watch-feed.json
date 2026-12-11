@@ -1,6 +1,26 @@
 {
- "generated_at": "2026-12-12T07:24:44+09:00",
+ "generated_at": "2026-12-12T07:25:48+09:00",
  "items": [
+  {
+   "id": "urikire-26",
+   "title": "謝恩会・卒業パーティープラン（2027年3月：会場プランと日程の埋まり）",
+   "state": "sign",
+   "state_label": "兆し",
+   "updated_at": "2026-12-12",
+   "source_name": "年間シーズン台帳S-03のリサーチ（2026-12-12）：2027年プラン価格帯1人6,500〜18,000円、締切は",
+   "source_url": "",
+   "url": "urikire.html#no26"
+  },
+  {
+   "id": "urikire-25",
+   "title": "バレンタインチョコ（2027年シーズン：百貨店予約・締切と1粒単価）",
+   "state": "sign",
+   "state_label": "兆し",
+   "updated_at": "2026-12-12",
+   "source_name": "年間シーズン台帳S-02のリサーチ（2026-12-12）：百貨店オンライン予約は12月中旬開始、1粒平均436円（20",
+   "source_url": "",
+   "url": "urikire.html#no25"
+  },
   {
    "id": "urikire-24",
    "title": "韓国CU「ピザチョルピョン（ピザソルギ／餅ピザ）」",
@@ -80,26 +100,6 @@
    "source_name": "個人ブログ型まとめ単一（中）",
    "source_url": "",
    "url": "urikire.html#no17"
-  },
-  {
-   "id": "urikire-16",
-   "title": "맛피아 감자스틱（マッピア ポテトスティック）",
-   "state": "sign",
-   "state_label": "兆し",
-   "updated_at": "2026-12-02",
-   "source_name": "Wikitree／CU発表（強）",
-   "source_url": "",
-   "url": "urikire.html#no16"
-  },
-  {
-   "id": "urikire-15",
-   "title": "南大門スカーフ（한양사）",
-   "state": "sign",
-   "state_label": "未上陸",
-   "updated_at": "2026-12-01",
-   "source_name": "中央日報報道（強）",
-   "source_url": "",
-   "url": "urikire.html#no15"
   }
  ],
  "note": "2026年12月12日時点の予報台帳の実データ（判定確定0件）。"
