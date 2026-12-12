@@ -1,5 +1,5 @@
 {
- "build_version": "2026-12-13T05:50:58+09:00-df9bbb69357ca837",
+ "build_version": "2026-12-13T06:28:11+09:00-3d6f465af33d3071",
  "as_of": "2026-12-13",
  "note": "値は台帳・CSVの実集計のみ（generate.py が再集計）。単位が違うものを合算した総数は作らない。",
  "counts": {
@@ -129,6 +129,12 @@
    "unit": "件",
    "value": 4,
    "source": "teiki_ledger.md の T番号つき節を機械集計"
+  },
+  "teiki_measured": {
+   "label": "定期購入の個別商品の実測",
+   "unit": "件",
+   "value": 0,
+   "source": "teiki_ledger.md の集計行「個別商品の実測」を機械集計（公式の契約条件を原文で確認できた商品だけ。型の記録＝事例とは混ぜない）"
   },
   "review_candidates": {
    "label": "レビューの実測検証の観測対象の候補（未検証）",
