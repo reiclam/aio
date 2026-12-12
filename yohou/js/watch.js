@@ -62,11 +62,24 @@
     });
   }
 
+  // GA4 イベント計測（2026-12-13 追加。命令A13：L2行動「見張り登録」の計測。
+  // タグが無いページでは何もしない。端末内のリスト自体は従来どおり送らない）
+  function trackEvent(name) {
+    try {
+      if (typeof window.gtag === "function") {
+        window.gtag("event", name, { event_category: "watch" });
+      }
+    } catch (e) {
+      /* 計測の失敗で見張りの動きを止めない */
+    }
+  }
+
   function addWatch(id, title) {
     var list = loadList();
     if (!list.some(function (w) { return w.id === id; })) {
       list.push({ id: id, title: title || id, addedAt: new Date().toISOString() });
       saveList(list);
+      trackEvent("watch_added");
     }
     setTag(id, true);
     renderButtons();

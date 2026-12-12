@@ -1,5 +1,5 @@
 {
- "build_version": "2026-12-13T05:27:26+09:00-7a8592825fd0b2b2",
+ "build_version": "2026-12-13T05:50:58+09:00-df9bbb69357ca837",
  "as_of": "2026-12-13",
  "note": "値は台帳・CSVの実集計のみ（generate.py が再集計）。単位が違うものを合算した総数は作らない。",
  "counts": {
@@ -261,6 +261,55 @@
    "unit": "件",
    "value": 46,
    "source": "seasonal_ledger.md の状態欄が未リサーチの項目を機械集計"
+  },
+  "solved_l3_total": {
+   "label": "助けた人数（L3・結果タップの匿名集計）",
+   "unit": "件",
+   "value": 0,
+   "display": null,
+   "source": "GA4イベント result_tap_bought＋result_tap_skipped の実集計（ga4_yohou_events.py。配線は2026-12-13公開、それ以前は構造的に0件）"
+  },
+  "solved_l3_bought": {
+   "label": "結果タップ「定価で買えた」",
+   "unit": "件",
+   "value": 0,
+   "display": null,
+   "source": "GA4イベント result_tap_bought の実集計（ga4_yohou_events.py）"
+  },
+  "solved_l3_skipped": {
+   "label": "結果タップ「買わずに済んだ」",
+   "unit": "件",
+   "value": 0,
+   "display": null,
+   "source": "GA4イベント result_tap_skipped の実集計（ga4_yohou_events.py）"
+  },
+  "solved_l2_total": {
+   "label": "問題解決に近づいた件数（L2行動）",
+   "unit": "件",
+   "value": 0,
+   "display": null,
+   "source": "GA4イベント push_subscribed＋watch_added＋official_click の実集計（ga4_yohou_events.py。カレンダー購読は取得の入口がサイトに無いため含まない）"
+  },
+  "solved_l2_push_subscribed": {
+   "label": "見張りの購読成立（L2）",
+   "unit": "件",
+   "value": 0,
+   "display": null,
+   "source": "GA4イベント push_subscribed の実集計（ga4_yohou_events.py）"
+  },
+  "solved_l2_watch_added": {
+   "label": "見張り登録（L2）",
+   "unit": "件",
+   "value": 0,
+   "display": null,
+   "source": "GA4イベント watch_added の実集計（ga4_yohou_events.py。配線は2026-12-13公開、それ以前は構造的に0件）"
+  },
+  "solved_l2_official_click": {
+   "label": "公式ページへの外部クリック（L2）",
+   "unit": "件",
+   "value": 0,
+   "display": null,
+   "source": "GA4イベント official_click の実集計（ga4_yohou_events.py。配線は2026-12-13公開、それ以前は構造的に0件）"
   }
  }
 }
