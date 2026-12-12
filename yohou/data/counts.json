@@ -1,6 +1,6 @@
 {
- "build_version": "2026-12-12T23:26:52+09:00-dca6608b2964f4a4",
- "as_of": "2026-12-12",
+ "build_version": "2026-12-13T00:27:12+09:00-363f74cf6361c795",
+ "as_of": "2026-12-13",
  "note": "値は台帳・CSVの実集計のみ（generate.py が再集計）。単位が違うものを合算した総数は作らない。",
  "counts": {
   "forecast_registered": {
@@ -117,6 +117,12 @@
    "unit": "件",
    "value": 3,
    "source": "nisebiki_ledger.md の H番号つき節を機械集計"
+  },
+  "nisebiki_judged": {
+   "label": "偽値引きの判定",
+   "unit": "件",
+   "value": 0,
+   "source": "nisebiki_ledger.md の H番号つき節の判定欄を機械集計（「判定しない」と明記された節は数えない）"
   },
   "teiki_patterns": {
    "label": "定期購入の型の記録",
