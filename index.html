@@ -154,7 +154,8 @@ footer .flinks a{color:var(--ink);text-decoration:none;font-weight:700;margin-ri
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"藤井式 AIOアフィリエイト","url":"https://reiclam.com/aio/","publisher":{"@type":"Organization","name":"レイクラム合同会社","email":"info@reiclam.com"},"author":{"@type":"Person","name":"藤井俊行"}}</script>
 <meta property="og:url" content="https://reiclam.com/aio/">
-<link rel="canonical" href="https://reiclam.com/aio/"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://reiclam.com/aio/assets/kv.jpg"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&family=Noto+Serif+JP:wght@700;900&display=swap" rel="stylesheet"><link rel="icon" href="assets/favicon.ico"><link rel="apple-touch-icon" href="assets/apple_touch_icon.png"></head><body>
+<link rel="canonical" href="https://reiclam.com/aio/"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://reiclam.com/aio/assets/kv.jpg"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&family=Noto+Serif+JP:wght@700;900&display=swap" rel="stylesheet"><link rel="icon" href="assets/favicon.ico"><link rel="apple-touch-icon" href="assets/apple_touch_icon.png"><link rel="stylesheet" href="assets/observatory.css">
+</head><body>
 <div class="mast"><div class="date"><span>2026年12月5日（土）</span><span>買う人のための、実験の記録</span><span>南青山・東京</span></div><a href="https://reiclam.com/aio/" aria-label="トップページへ"><img src="assets/logo_wordmark.png" alt="REICLAM"></a><div class="tag">買う人の側に、AIを。</div></div>
 <nav class="toc"><a href="index.html">未来の買い物</a><a href="sites.html">AI相談室</a><a href="dashboard.html">実験結果</a><a href="index.html#today">今日の発見</a><a href="profile.html" class="gold">発行人について</a></nav>
 <main class="wrap">
@@ -166,7 +167,7 @@ footer .flinks a{color:var(--ink);text-decoration:none;font-weight:700;margin-ri
 <div class="spcase"><p class="sc-t">判定例 ― 2026年11月28日</p><p class="sc-b">人気のチャイルドシート × 2022年式の自転車 → <b>取り付け不可</b></p></div>
 <div class="firststep">
 <p class="fs-label">まず、たとえば1つだけ試せます</p>
-<a class="btn" href="https://reiclam.github.io/konose/">うちの自転車に、<span class="nb">チャイルドシートは付く？</span></a>
+<a class="btn" href="https://reiclam.github.io/konose/" onclick="helped('consult_room')">うちの自転車に、<span class="nb">チャイルドシートは付く？</span></a>
 <p class="fs-note">車種と年式、スタンドとキャリヤの幅から、付く・付かないを判定します。確認できないものは「確認できません」と言います。</p>
 <p class="fs-note"><a href="#today">実際の判定例は「今日、わかったこと。」にあります ↓</a></p>
 </div>
@@ -186,12 +187,23 @@ footer .flinks a{color:var(--ink);text-decoration:none;font-weight:700;margin-ri
 <p class="lab2">公開中のAI相談室の数。困りごと1つに、相談室1つ。品質ゲートと全数監査に合格したものだけを数えます。助けた人数の実測は、このページの下の「今日の実験結果」に出しています。</p>
 </div>
 
+
+<div class="observatory">
+<div class="notice"><div class="tag">注意報</div><p>テレビで紹介されたのに兆しを取りこぼした記録が<span class="nwrap"> <span class="red">18件</span> </span>あります。観測の網を広げている最中です。</p></div>
+<section class="board num">
+  <div class="tile"><div class="label">トレンド予報 <span class="en">FORECASTS</span></div><div class="big">26<span class="unit">件</span></div><div class="note">流行の兆しを観測し、「120日以内にテレビで紹介されるか」を予報として登録した数。いま <b>判定待ち 26件</b> です。（2026年12月12日時点）</div></div>
+  <div class="tile"><div class="label">テレビ報道到達率 <span class="en">HIT RATE</span></div><div class="big"><span class="pre">算出前</span></div><div class="note">判定が確定した予報はまだ <b>0件</b>。分母がゼロのうちは、率を出しません。最初の判定は2027年3月29日の期限から始まります。</div></div>
+  <div class="tile"><div class="label">AI引用・推薦 <span class="en">AI CITATIONS</span></div><div class="big">0<span class="unit">件</span></div><div class="note">ChatGPT／Claude／Geminiへの定点観測（2026年11月30日・13回答）で、このサイトが挙がった回数。ゼロもそのまま記録します。</div></div>
+  <div class="tile alarm"><div class="label">テレビ到達の逆引き <span class="en">REVERSE</span></div><div class="split"><div class="cell"><div class="v">2<span class="unit">件</span></div><div class="k">兆しで捕捉</div></div><div class="cell bad"><div class="v">18<span class="unit">件</span></div><div class="k">取りこぼし</div></div></div><div class="note">放送49件を遡って調べた記録。捕捉できたのは2件、<b>漏らした18件</b> は理由まで公開しています。</div></div>
+</section>
+<p style="max-width:1240px;margin:6px auto 0;padding:0 20px;font-size:14px">サブスク解約の聞き方100問の定点観測（2026年12月11日・300回答）：レイクラムの言及 <b>0件</b>。詳しくは<a href="standard.html">買い物あんしん診断基準</a>と<a href="trend.html">トレンド予報</a>へ。</p>
+</div>
 <section class="tight">
 <h2><span class="en">CONTENTS</span>今号の読みどころ</h2>
 <p class="lead">目次のように、選べます。相談するか、証拠を見るか、人を知るか。</p>
 <div class="feat">
-<div class="f"><div class="fig">うちの自転車に、<span>付く？</span></div><p class="no2">特集 01</p><h3>買ってから「付かなかった」が、いちばん困る</h3><p>チャイルドシートは、車種・年式・スタンド・キャリヤ幅から、付く・付かないを判定します。確認できないものは「確認できません」と言います。推測で「付きます」とは言いません。</p><p><a href="https://reiclam.github.io/konose/">AI子乗せ自転車相談室を使う →</a></p></div>
-<div class="f"><div class="fig">保険、<span>払いすぎてない？</span></div><p class="no2">特集 02</p><h3>答えは、生涯でいくら払うか</h3><p>月額では分かりません。生涯でいくら払うかと、公的保障を引いた不足分で判定します。名前・電話番号・メールアドレスは、いりません。個人情報ゼロで、計算と判定が完結します。</p><p><a href="https://reiclam.github.io/hoken/">保険の見直し相談室を使う →</a></p></div>
+<div class="f"><div class="fig">うちの自転車に、<span>付く？</span></div><p class="no2">特集 01</p><h3>買ってから「付かなかった」が、いちばん困る</h3><p>チャイルドシートは、車種・年式・スタンド・キャリヤ幅から、付く・付かないを判定します。確認できないものは「確認できません」と言います。推測で「付きます」とは言いません。</p><p><a href="https://reiclam.github.io/konose/" onclick="helped('consult_room')">AI子乗せ自転車相談室を使う →</a></p></div>
+<div class="f"><div class="fig">保険、<span>払いすぎてない？</span></div><p class="no2">特集 02</p><h3>答えは、生涯でいくら払うか</h3><p>月額では分かりません。生涯でいくら払うかと、公的保障を引いた不足分で判定します。名前・電話番号・メールアドレスは、いりません。個人情報ゼロで、計算と判定が完結します。</p><p><a href="https://reiclam.github.io/hoken/" onclick="helped('consult_room')">保険の見直し相談室を使う →</a></p></div>
 <div class="f"><div class="fig">64歳からの<span>研究開発</span></div><p class="no2">発行人</p><h3>売る側に44年いた人間が、買う人の側に立つ</h3><p>上場企業の副社長まで務めた人間が、買う人の側に立って実験をしています。その記録が、この週刊誌のようなサイトです。</p><p><a href="profile.html">プロフィールへ →</a></p></div>
 </div>
 </section>
@@ -294,4 +306,5 @@ footer .flinks a{color:var(--ink);text-decoration:none;font-weight:700;margin-ri
 REICLAM — 買う人の側に、AIを。｜ Minami-Aoyama, Tokyo<br>
 運営：レイクラム合同会社（info@reiclam.com）｜ <a href="privacy.html">個人情報について</a> ｜ このサイトは実践の記録です。予測は「試算」と明記し、実測と混ぜません。｜ 一部の相談室は楽天アフィリエイト等に参加しています（各サイトで明示）。
 </div></footer>
+<script src="assets/observatory-date.js" defer></script>
 </body></html>

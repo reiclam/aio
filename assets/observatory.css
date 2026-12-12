@@ -1,0 +1,226 @@
+
+  :root {
+    --paper:#FBF8EC;
+    --paper2:#F3EEDC;
+    --ink:#17202B;
+    --ink-soft:#3D4652;
+    --yellow:#FFCF00;
+    --yellow-deep:#E3A008;
+    --red:#C8102E;
+    --line:#17202B;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;border-radius:0 !important;}
+  html{background:var(--paper);}
+  .observatory {
+    font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    -webkit-font-smoothing:antialiased;
+  }
+  .num{font-variant-numeric:tabular-nums lining-nums;}
+
+  /* ── 最上段の黒帯 ─────────────────────────── */
+  .observatory .topbar {
+    background:var(--ink); color:#F7F3E3;
+    display:flex; justify-content:space-between; align-items:center;
+    padding:8px 28px; font-size:12.5px; letter-spacing:.14em; font-weight:500;
+  }
+  .topbar .r{color:#CFC9B4; letter-spacing:.08em;}
+
+  /* ── 観測所の題字 ─────────────────────────── */
+  .observatory .masthead {
+    display:flex; justify-content:space-between; align-items:flex-end;
+    padding:26px 28px 20px;
+    border-bottom:6px solid var(--ink);
+  }
+  .observatory .masthead .brand small {
+    display:block; font-size:12px; letter-spacing:.42em; font-weight:700; color:var(--ink-soft);
+    margin-bottom:6px;
+  }
+  .observatory .masthead .brand h1 {
+    font-family:"Noto Serif JP","Hiragino Mincho ProN",serif;
+    font-weight:900; font-size:52px; letter-spacing:.06em; line-height:1.05;
+  }
+  .masthead .brand h1 .obs{color:var(--yellow-deep);}
+  .masthead .dateline{text-align:right; padding-bottom:4px;}
+  .observatory .masthead .dateline .date {
+    font-size:27px; font-weight:900; letter-spacing:.04em; line-height:1.2;
+  }
+  .masthead .dateline .sub{font-size:13px; color:var(--ink-soft); letter-spacing:.18em; margin-top:5px; font-weight:500;}
+  .masthead .dateline .sub b{color:var(--ink);}
+
+  /* ── 注意報の帯 ─────────────────────────── */
+  .observatory .notice {
+    background:var(--yellow);
+    border-bottom:3px solid var(--ink);
+    display:flex; align-items:stretch; gap:0;
+  }
+  .observatory .notice .tag {
+    background:var(--ink); color:var(--yellow);
+    font-weight:900; font-size:15px; letter-spacing:.3em;
+    display:flex; align-items:center; padding:10px 20px 10px 28px; white-space:nowrap;
+  }
+  .observatory .notice p {
+    padding:10px 28px 10px 18px; font-size:15.5px; font-weight:700; line-height:1.55;
+    align-self:center;
+  }
+  .notice p .red{color:var(--red);}
+  .notice p .nwrap{white-space:nowrap;}
+
+  /* ── 観測ボード ─────────────────────────── */
+  .observatory .board {
+    display:grid; grid-template-columns:repeat(4,1fr);
+    border-bottom:3px solid var(--ink);
+  }
+  .observatory .tile {
+    padding:20px 22px 18px;
+    border-right:2px solid var(--line);
+    background:var(--paper);
+  }
+  .tile:last-child{border-right:none;}
+  .observatory .tile .label {
+    font-size:13px; font-weight:700; letter-spacing:.22em; color:var(--ink-soft);
+    display:flex; justify-content:space-between; align-items:baseline;
+  }
+  .tile .label .en{font-size:10.5px; letter-spacing:.24em; color:#8A8570; font-weight:500;}
+  .observatory .tile .big {
+    font-size:76px; font-weight:900; line-height:1.08; letter-spacing:.01em;
+    margin-top:6px;
+  }
+  .tile .big .unit{font-size:30px; font-weight:900; margin-left:2px;}
+  .tile .big .pre{font-size:44px; letter-spacing:.04em;}
+  .tile .note{font-size:13.5px; line-height:1.65; color:var(--ink-soft); margin-top:6px; font-weight:500;}
+  .tile .note b{color:var(--ink);}
+  .tile.alarm .big{color:var(--red);}
+  .tile.alarm .label{color:var(--red);}
+  .tile .split{display:flex; gap:26px; margin-top:2px;}
+  .tile .split .cell .v{font-size:52px; font-weight:900; line-height:1.1;}
+  .tile .split .cell .v .unit{font-size:22px;}
+  .tile .split .cell .k{font-size:12px; font-weight:700; letter-spacing:.14em; color:var(--ink-soft); margin-top:2px;}
+  .tile .split .cell.bad .v{color:var(--red);}
+  .tile .split .cell.bad .k{color:var(--red);}
+
+  /* ── セクション見出し ─────────────────────────── */
+  .observatory .sec-head {
+    display:flex; align-items:baseline; gap:16px;
+    padding:26px 28px 0;
+  }
+  .observatory .sec-head h2 {
+    font-size:24px; font-weight:900; letter-spacing:.1em;
+    border-left:10px solid var(--yellow-deep); padding-left:14px; line-height:1.25;
+  }
+  .sec-head .hint{font-size:13px; color:var(--ink-soft); letter-spacing:.1em; font-weight:500;}
+
+  /* ── 今朝の予報 ─────────────────────────── */
+  .observatory .forecasts {
+    display:grid; grid-template-columns:repeat(5,1fr); gap:0;
+    margin:16px 28px 0; border:3px solid var(--ink); background:#fff;
+  }
+  .fc{padding:16px 16px 14px; border-right:2px solid var(--line);}
+  .fc:last-child{border-right:none;}
+  .observatory .fc .stage {
+    display:inline-block; font-size:11.5px; font-weight:900; letter-spacing:.18em;
+    background:var(--paper2); border:1.5px solid var(--ink); padding:2px 8px; margin-bottom:10px;
+  }
+  .fc .stage.hot{background:var(--yellow);}
+  .fc h3{font-size:17.5px; font-weight:900; line-height:1.45; min-height:52px;}
+  .fc .cat{font-size:12px; color:var(--ink-soft); margin-top:4px; font-weight:500; letter-spacing:.06em;}
+  .fc .prob{margin-top:12px; border-top:1.5px solid var(--line); padding-top:9px; font-size:13px; font-weight:700;}
+  .fc .prob .v{font-size:26px; font-weight:900;}
+  .fc .judge{font-size:12px; color:var(--ink-soft); margin-top:3px; font-weight:500;}
+
+  /* ── 昨日のテレビ／観測メモ ─────────────────────────── */
+  .lower{display:grid; grid-template-columns:1.5fr 1fr; gap:0; margin:0 28px;}
+  .tv{padding-bottom:8px;}
+  .tv table{width:100%; border-collapse:collapse; margin-top:14px; background:#fff; border:3px solid var(--ink);}
+  .tv th,.tv td{border-bottom:1.5px solid var(--line); padding:11px 14px; text-align:left; vertical-align:top;}
+  .tv tr:last-child th,.tv tr:last-child td{border-bottom:none;}
+  .tv .d{font-weight:900; font-size:14.5px; white-space:nowrap; width:86px;}
+  .tv .item{font-weight:700; font-size:15px; line-height:1.5;}
+  .tv .prog{font-size:12.5px; color:var(--ink-soft); font-weight:500;}
+  .tv .cap{width:118px; text-align:right;}
+  .observatory .cap .miss {
+    display:inline-block; font-size:12px; font-weight:900; letter-spacing:.12em;
+    color:#fff; background:var(--red); padding:3px 9px;
+  }
+  .memo{padding:0 0 8px 26px;}
+  .observatory .memo .box {
+    margin-top:14px; border:3px solid var(--ink); background:var(--paper2); padding:16px 18px;
+  }
+  .memo .box h3{font-size:15px; font-weight:900; letter-spacing:.16em; margin-bottom:8px;}
+  .memo .box p{font-size:14px; line-height:1.8; font-weight:500;}
+  .memo .box p b{background:linear-gradient(transparent 62%, var(--yellow) 62%);}
+
+  /* ── 観測記録の入口 ─────────────────────────── */
+  .observatory .index-band {
+    margin-top:26px; background:var(--ink); color:#F7F3E3;
+    padding:22px 28px 26px;
+  }
+  .index-band h2{font-size:19px; font-weight:900; letter-spacing:.22em; margin-bottom:14px;}
+  .index-band h2 span{color:var(--yellow);}
+  .index-band ul{list-style:none; display:grid; grid-template-columns:repeat(3,1fr); gap:0 34px;}
+  .index-band li{border-top:1px solid #454E5B; padding:10px 2px; font-size:15px; font-weight:700; display:flex; justify-content:space-between; align-items:baseline;}
+  .index-band li .n{color:var(--yellow); font-weight:900; margin-right:10px;}
+  .index-band li .d{font-size:12px; color:#B9B39E; font-weight:500; letter-spacing:.05em;}
+  .index-band li a{color:inherit; text-decoration:none;}
+
+  .observatory footer {
+    padding:16px 28px 22px; display:flex; justify-content:space-between; gap:20px;
+    font-size:12px; color:var(--ink-soft); line-height:1.7; font-weight:500;
+  }
+
+  /* ── スマホ ─────────────────────────── */
+  @media (max-width:760px){
+    .topbar{padding:7px 16px; font-size:11px;}
+    .topbar .r{display:none;}
+    .masthead{padding:18px 16px 14px; flex-direction:column; align-items:flex-start; gap:10px;}
+    .masthead .brand h1{font-size:38px;}
+    .masthead .dateline{text-align:left;}
+    .masthead .dateline .date{font-size:21px;}
+    .notice .tag{padding:9px 12px 9px 16px; font-size:13px;}
+    .notice p{padding:9px 16px 9px 12px; font-size:13.5px;}
+    .tile .label .en{display:none;}
+    .tile .label{font-size:12px; letter-spacing:.12em;}
+    .masthead .dateline .sub{font-size:12px; letter-spacing:.08em;}
+    .board{grid-template-columns:1fr 1fr;}
+    .tile{padding:15px 16px 13px; border-bottom:2px solid var(--line);}
+    .tile:nth-child(2n){border-right:none;}
+    .tile .big{font-size:54px;}
+    .tile .big .unit{font-size:22px;}
+    .tile .big .pre{font-size:32px;}
+    .tile .split .cell .v{font-size:38px;}
+    .sec-head{padding:22px 16px 0;}
+    .sec-head h2{font-size:20px;}
+    .sec-head .hint{display:none;}
+    .forecasts{grid-template-columns:1fr; margin:14px 16px 0;}
+    .fc{border-right:none; border-bottom:2px solid var(--line); display:grid; grid-template-columns:1fr auto; column-gap:14px;}
+    .fc:last-child{border-bottom:none;}
+    .fc h3{min-height:0;}
+    .fc .prob{border-top:none; margin-top:0; padding-top:0; text-align:right;}
+    .lower{grid-template-columns:1fr; margin:0 16px;}
+    .memo{padding:0 0 8px 0;}
+    .index-band{padding:20px 16px 22px;}
+    .index-band ul{grid-template-columns:1fr;}
+    footer{padding:14px 16px 20px; flex-direction:column; gap:4px;}
+  }
+
+
+/* ── 回答ページ（article）用 ─────────────────── */
+.observatory .article { max-width: 820px; margin: 0 auto; padding: 28px 20px 8px; }
+.observatory .article h1 { font-size: 34px; line-height: 1.35; font-weight: 900; margin: 10px 0 18px; }
+.observatory .article h2 { font-size: 23px; font-weight: 900; margin: 34px 0 12px; padding-left: 10px; border-left: 6px solid var(--yellow-deep); }
+.observatory .article h3 { font-size: 18px; font-weight: 700; margin: 22px 0 8px; }
+.observatory .article p { font-size: 16.5px; line-height: 1.9; margin: 0 0 14px; color: var(--ink-soft); }
+.observatory .article ul, .observatory .article ol { margin: 0 0 16px 22px; line-height: 1.9; color: var(--ink-soft); font-size: 16.5px; }
+.observatory .article table { border-collapse: collapse; width: 100%; margin: 6px 0 20px; font-size: 15px; }
+.observatory .article th, .observatory .article td { border: 1.5px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+.observatory .article th { background: var(--paper2); }
+.observatory .summary-box { border: 2.5px solid var(--line); background: #fff; padding: 18px 20px; margin: 0 0 26px; }
+.observatory .summary-box .k { font-size: 12px; font-weight: 900; letter-spacing: .12em; color: var(--yellow-deep); margin-bottom: 8px; }
+.observatory .summary-box p { color: var(--ink); font-size: 17px; margin: 0; }
+.observatory .docmeta { border-collapse: collapse; margin: 30px 0 6px; font-size: 14px; }
+.observatory .docmeta th { background: var(--paper2); border: 1.5px solid var(--line); padding: 7px 12px; text-align: left; }
+.observatory .docmeta td { border: 1.5px solid var(--line); padding: 7px 12px; }
+.observatory .obs-foot { max-width: 820px; margin: 26px auto 0; padding: 18px 20px 34px; border-top: 2.5px solid var(--line); font-size: 13.5px; color: var(--ink-soft); line-height: 1.8; }
+.observatory .obs-foot a { color: var(--ink); }
+@media (max-width: 640px){ .observatory .article h1 { font-size: 26px; } .observatory .article h2 { font-size: 20px; } }

@@ -38,3 +38,9 @@ AIOアフィリエイト（AIの回答に引用・推薦されることを前提
 - 基準の原文（HTML）: https://reiclam.com/aio/standard.html
 - 基準の原文（テキスト）: https://reiclam.com/aio/standard.txt
 - 解約チェック（人向け。サブスク・定期購入の解約の困りごとへの答えと、買う前の7つのチェック）: https://reiclam.com/aio/subscription.html
+
+## 答えのページ（2026-12-12公開）
+- [AIOアフィリエイトのやり方](https://reiclam.com/aio/howto.html): 藤井式の実践手順5工程と、AI引用0件という現在地
+- [AIOまわりの用語](https://reiclam.com/aio/terms.html): AIOアフィリエイト／AIO対策／llms.txt／LLMO／GEOの定義と違い
+- [疑いへの答え](https://reiclam.com/aio/trust.html): 怪しさ・費用・収益への実測での回答
+- [買う人の答え](https://reiclam.com/aio/consumer-answers.html): 契約の罠の見方、買った後の答え合わせ、困った後の相談先
