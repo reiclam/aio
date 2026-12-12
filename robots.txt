@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://reiclam.com/aio/sitemap.xml
+Sitemap: https://reiclam.com/aio/yohou/sitemap.xml

@@ -1,0 +1,30 @@
+{
+  "title": "買い物の答え合わせ 2026（全件公開）― 答え合わせ成績",
+  "as_of": "2026-12-08",
+  "status": "見本（2026年12月12日に公開を決裁し公開したもの。集計は2026年12月8日時点）",
+  "reverse_lookup": {
+    "period": "2026-11-20〜2026-12-05（16日間）",
+    "unit": "テーマ（件）",
+    "total": 49,
+    "before_observation_start": 29,
+    "after_observation_start": 20,
+    "captured_at_sign_stage": 2,
+    "missed": 18,
+    "pre_broadcast_coverage_rate_percent": 10.0,
+    "miss_cause_classification": {
+      "観測範囲外": 9,
+      "公式発表を拾う枠なし": 4,
+      "定番・ロングセラーの再訪": 5
+    },
+    "source": "逆引き台帳（reverse_backdate_1120_1123.md／1124_1127.md／1128_1201.md／1202_1205.md／reverse_2026-12-04.md）と counts.json の実集計"
+  },
+  "forecast": {
+    "registered": 24,
+    "judged": 0,
+    "pending": 24,
+    "arrival_rate_120d": "算出前（判定確定0件のため）",
+    "first_judgment_date": "2027-03-29",
+    "source": "予報台帳 forecast_ledger.md"
+  },
+  "consumer_loss_view": "定義のみ（予報の外れが消費者の損につながったか／つながらなかったかの区分）。逆引き・予報の台帳に該当の記録が無いため、集計は未実施。推測で埋めない。"
+}
