@@ -1,5 +1,5 @@
 {
- "build_version": "2026-12-12T10:24:48+09:00-0a9cf5ccdd248ce6",
+ "build_version": "2026-12-12T12:25:35+09:00-1374dfad886aa3bd",
  "as_of": "2026-12-12",
  "note": "値は台帳・CSVの実集計のみ（generate.py が再集計）。単位が違うものを合算した総数は作らない。",
  "counts": {
@@ -231,6 +231,30 @@
    "unit": "件",
    "value": 4,
    "source": "passed_ledger.md の「その後のテレビ到達の有無」欄が到達なしで始まる項目を機械集計"
+  },
+  "seasonal_targets": {
+   "label": "年間シーズン台帳の対象",
+   "unit": "件",
+   "value": 52,
+   "source": "seasonal_ledger.md の S番号つき行を機械集計（季節需要の先行登録のパイプラインの全量）"
+  },
+  "seasonal_registered": {
+   "label": "シーズン対象のうち予報登録済み",
+   "unit": "件",
+   "value": 2,
+   "source": "seasonal_ledger.md の状態欄に登録済みを含む項目を機械集計"
+  },
+  "seasonal_researched": {
+   "label": "シーズン対象のうちリサーチ済み（未登録）",
+   "unit": "件",
+   "value": 4,
+   "source": "seasonal_ledger.md の状態欄にリサーチ済みを含む項目を機械集計"
+  },
+  "seasonal_unresearched": {
+   "label": "シーズン対象のうち未リサーチ",
+   "unit": "件",
+   "value": 46,
+   "source": "seasonal_ledger.md の状態欄が未リサーチの項目を機械集計"
   }
  }
 }
