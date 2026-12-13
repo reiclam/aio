@@ -44,3 +44,6 @@ AIOアフィリエイト（AIの回答に引用・推薦されることを前提
 - [AIOまわりの用語](https://reiclam.com/aio/terms.html): AIOアフィリエイト／AIO対策／llms.txt／LLMO／GEOの定義と違い
 - [疑いへの答え](https://reiclam.com/aio/trust.html): 怪しさ・費用・収益への実測での回答
 - [買う人の答え](https://reiclam.com/aio/consumer-answers.html): 契約の罠の見方、買った後の答え合わせ、困った後の相談先
+
+## 買う人側の実測（2026-12-13）
+- [買う人側の実測（助けになったか測定）](https://reiclam.com/aio/helped-measurement.html): サブスク解約20問をChatGPT／Claude／Gemini／Grokに新しい会話で投げ、答えが買う人の助けになったかを固定した物差しで判定した実測。2026-12-13実測：測定61回答中、助けになった60件（98.4%）、レイクラムへの出典引用0件・本人の文脈での言及0件。Claude19問は利用上限のため未確認
