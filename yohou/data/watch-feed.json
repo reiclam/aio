@@ -1,6 +1,16 @@
 {
- "generated_at": "2026-12-14T06:32:46+09:00",
+ "generated_at": "2026-12-14T07:26:04+09:00",
  "items": [
+  {
+   "id": "urikire-27",
+   "title": "韓国メレンゲロール（머랭롤／パブロバロール）",
+   "state": "sign",
+   "state_label": "兆し",
+   "updated_at": "2026-12-14",
+   "source_name": "MK（2026-12-13、CU発表引用）（強）：新世界百貨店ポップアップで2026-12-04に300個が約2時間で完",
+   "source_url": "",
+   "url": "urikire.html#no27"
+  },
   {
    "id": "urikire-26",
    "title": "謝恩会・卒業パーティープラン（2027年3月：会場プランと日程の埋まり）",
@@ -90,16 +100,6 @@
    "source_name": "朝日新聞／公取委認定（強）",
    "source_url": "",
    "url": "urikire.html#no18"
-  },
-  {
-   "id": "urikire-17",
-   "title": "韓国コンビニ いちごサンド オープンラン",
-   "state": "sign",
-   "state_label": "兆し",
-   "updated_at": "2026-12-02",
-   "source_name": "個人ブログ型まとめ単一（中）",
-   "source_url": "",
-   "url": "urikire.html#no17"
   }
  ],
  "note": "2026年12月14日時点の予報台帳の実データ（判定確定0件）。"

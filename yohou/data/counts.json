@@ -1,12 +1,12 @@
 {
- "build_version": "2026-12-14T06:32:46+09:00-b4294d019d54105f",
+ "build_version": "2026-12-14T07:26:04+09:00-8e840d908fc43d55",
  "as_of": "2026-12-14",
  "note": "値は台帳・CSVの実集計のみ（generate.py が再集計）。単位が違うものを合算した総数は作らない。",
  "counts": {
   "forecast_registered": {
    "label": "予報の登録",
    "unit": "件",
-   "value": 26,
+   "value": 27,
    "source": "aio-affiliate/site/data/trend_forecast.csv"
   },
   "forecast_prob_30": {
@@ -18,7 +18,7 @@
   "forecast_prob_50": {
    "label": "予報のうち到達確率50%宣言",
    "unit": "件",
-   "value": 3,
+   "value": 4,
    "source": "trend_forecast.csv の declared_probability_percent を機械集計（登録時宣言・後から変更しない）"
   },
   "forecast_prob_70": {
@@ -36,7 +36,7 @@
   "forecast_prob_declared": {
    "label": "予報のうち到達確率宣言あり",
    "unit": "件",
-   "value": 7,
+   "value": 8,
    "source": "trend_forecast.csv の declared_probability_percent が空でないものを機械集計"
   },
   "forecast_prob_undeclared": {
