@@ -2,7 +2,7 @@
  "dataset": "レイクラム トレンド予報台帳",
  "publisher": "レイクラム合同会社",
  "methodology_version": "2.0",
- "updated": "2026-12-12",
+ "updated": "2026-12-14",
  "license": "CC BY 4.0（出典明記）",
  "records": [
   {
@@ -588,6 +588,28 @@
    "prior_broadcast_check": "実施（2026-12-12、Web検索で対象番組の過去180日の紹介実績なしを確認）",
    "status": "pending",
    "status_label": "判定待ち"
+  },
+  {
+   "forecast_id": "TF-2026-0027",
+   "registered_date": "2026-12-14",
+   "target": "韓国メレンゲロール（머랭롤／パブロバロール）",
+   "category": "食品／スイーツ",
+   "origin": "韓国SNS・百貨店・コンビニ",
+   "signal_type": "言及急増・行列・コンビニ商品化",
+   "evidence_basis": "MK（2026-12-13、CU発表引用）（強）：新世界百貨店ポップアップで2026-12-04に300個が約2時間で完売、CUが2026-12-17にコンビニ版を発売",
+   "stage_history": "兆し（未上陸）",
+   "deadline_date": "2027-04-13",
+   "declared_probability_percent": 50,
+   "registration_period": "第1期（判定規程v2.0）",
+   "prior_broadcast_check": "実施（2026-12-14、Web検索で対象番組の過去180日の紹介実績なしを確認）",
+   "status": "pending",
+   "status_label": "判定待ち",
+   "broadcast_date": "",
+   "broadcaster": "",
+   "program": "",
+   "reach_level": "",
+   "evidence_grade": "",
+   "late_broadcast_date": ""
   }
  ]
 }
