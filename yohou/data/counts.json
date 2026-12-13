@@ -1,5 +1,5 @@
 {
- "build_version": "2026-12-13T10:28:05+09:00-e2e3b62aa5d86f51",
+ "build_version": "2026-12-13T11:27:55+09:00-77b0f9cfe462b54e",
  "as_of": "2026-12-13",
  "note": "値は台帳・CSVの実集計のみ（generate.py が再集計）。単位が違うものを合算した総数は作らない。",
  "counts": {
@@ -141,6 +141,12 @@
    "unit": "件",
    "value": 1,
    "source": "review_ledger.md の R-候補番号つき節を機械集計（検証済みとは混ぜない）"
+  },
+  "review_verified": {
+   "label": "レビューの実測検証の検証済み",
+   "unit": "件",
+   "value": 0,
+   "source": "review_ledger.md の集計行「検証済み」を機械集計（買って確かめた記録だけ。候補＝未検証とは混ぜない）"
   },
   "post_broadcast_observed": {
    "label": "放送後の需要観測",
