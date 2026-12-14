@@ -1,0 +1,85 @@
+/* v2 見せ方の作り直し：赤（アクセント1色）＋黒＋白。角丸ゼロ。 */
+.preview-bar{padding:3px 14px}
+header.top .in{padding:10px 20px}
+.logo{display:flex;flex-direction:column;line-height:1.2}
+.logo small{font-size:11.5px;font-weight:700;color:var(--sub);letter-spacing:.02em;margin-top:2px}
+/* 全幅の色面（表紙） */
+.cover,.phead{position:relative}
+.cover27{padding:0 0 30px}
+.cover{background:var(--acc);color:#fff;box-shadow:0 0 0 100vmax var(--acc);clip-path:inset(0 -100vmax)}
+.cover .cin{padding:20px 0 28px}
+.cover .mast{font-weight:900;font-size:12.5px;letter-spacing:.1em;border-bottom:2px solid #fff;padding-bottom:8px;display:flex;justify-content:space-between;gap:10px}
+.cover .bigko{font-weight:900;font-size:clamp(76px,11vw,132px);line-height:.95;letter-spacing:-.05em;margin:12px 0 2px;color:#fff;word-break:keep-all}
+.cover .qline{margin:2px 0 6px;font-weight:700;font-size:clamp(14px,1.8vw,17px);color:#fff}.cover .qline b{background:#fff;color:var(--acc);font-weight:900;font-size:.8em;padding:0 7px;margin-right:8px;letter-spacing:.1em}
+.cover h1{color:#fff;font-size:clamp(24px,3.4vw,38px);line-height:1.25;max-width:980px}
+.cover .cp{font-weight:700;font-size:clamp(14.5px,1.8vw,17px);line-height:1.65;margin:8px 0 0;max-width:900px}
+.cover27>.route{margin-top:20px}
+.cover .kread{margin:0 0 8px;font-weight:700;font-size:13.5px}
+.cover .ctanote{margin:8px 0 0;font-size:13px;font-weight:700;opacity:.95}
+.cover .cta{margin-top:14px}.cover .btn{background:transparent;color:#fff;border-color:#fff}.cover .btn:hover{background:rgba(255,255,255,.15)}.cover .btn.pri{background:#fff;color:var(--acc);border-color:#fff}.cover .btn.pri:hover{background:#f5f4f0}.cover .btn.on{background:#fff;color:var(--acc)}
+/* 上陸予報図 */
+.route{margin:28px 0 6px}
+.route .lane-h{display:flex;justify-content:space-between;font-weight:900;font-size:13px;letter-spacing:.08em;padding-bottom:8px}
+.route .lane-h span:last-child{color:var(--acc)}
+.st{display:grid;grid-template-columns:repeat(7,1fr);position:relative}
+.st::before{content:"";position:absolute;left:0;right:0;top:17px;height:4px;background:var(--ink)}
+.st::after{content:"";position:absolute;right:0;top:17px;height:4px;width:calc(200%/7);background:repeating-linear-gradient(90deg,var(--acc) 0 10px,#fff 10px 16px)}
+.s{position:relative;padding:40px 8px 0 0;z-index:1}
+.s::before{content:"";position:absolute;top:8px;left:0;width:22px;height:22px;background:var(--ink);border:4px solid #fff;box-shadow:0 0 0 2px var(--ink)}
+.s.plan::before{background:#fff}
+.s.todo::before{background:#fff;box-shadow:0 0 0 2px var(--acc)}
+.s.today::before{background:var(--acc);box-shadow:0 0 0 2px var(--acc);width:30px;height:30px;top:4px;left:-4px}
+.s b{display:block;font-size:clamp(20px,2.5vw,30px);font-weight:900;letter-spacing:-.02em;line-height:1.1}
+.s span{display:block;font-size:12.5px;line-height:1.55;color:var(--sub);margin-top:5px}
+.s.todo b,.s.today b{color:var(--acc)}
+.s .tag{position:absolute;top:-14px;left:-4px;font-style:normal;background:var(--acc);color:#fff;font-weight:900;font-size:11.5px;padding:0 6px;line-height:1.5}
+.route-note{margin:10px 0 0}
+.three{display:grid;grid-template-columns:repeat(3,1fr);border-top:2px solid var(--ink);margin-top:26px}
+.three div{padding:14px 16px 4px 0}.three div+div{padding-left:16px;border-left:1px solid var(--line)}
+.three b{display:block;font-size:17px;font-weight:900}.three span{font-size:14px;color:var(--sub);line-height:1.6}
+.phead+.blk.first,.cover27+.blk.first{border-top:0}
+.phead .meta{margin-bottom:14px}
+.qa2{margin-top:22px;border:2px solid var(--ink)}
+.qa2 .q,.qa2 .a{padding:12px 16px;font-weight:900;line-height:1.55}
+.qa2 .q{background:var(--ink);color:#fff;font-size:clamp(16px,2.6vw,20px)}
+.qa2 .a{font-size:clamp(15px,2.3vw,18px)}
+.qa2 small{display:block;font-size:11.5px;letter-spacing:.14em;margin-bottom:2px}
+.qa2 .q small{color:#ffb4a4}.qa2 .a small{color:var(--acc)}
+/* 他ページ型の共通ヘッダ（色面） */
+.phead{background:var(--acc);color:#fff;box-shadow:0 0 0 100vmax var(--acc);clip-path:inset(0 -100vmax);padding:26px 0 30px}
+.phead .kicker{color:#fff;opacity:.95;border-bottom:2px solid #fff;padding-bottom:8px;margin-bottom:14px}
+.phead h1{color:#fff;font-size:clamp(30px,5.6vw,60px)!important;line-height:1.12}
+.phead .lead{color:#fff;margin-top:12px}
+.phead .meta,.phead .meta b,.phead .sm{color:#fff}
+.phead .chip{border-color:#fff;color:#fff;background:transparent}
+.phead .note{border-left-color:#fff;color:#fff}.phead .note a{color:#fff}
+nav.gn a.on{border-bottom-color:var(--acc)}
+.jump{top:62px}
+@media(max-width:760px){
+ header.top .in{padding:8px 14px 2px}.jump{top:100px}.logo small{font-size:11px}
+ .cover .cin{padding:16px 0 22px}
+ .cover .mast{font-size:11px}.cover .mast span+span{display:none}
+ .cover .cin{padding:12px 0 16px}.cover .qline{font-size:13.5px}.cover h1{font-size:23px}.cover .cp{font-size:14px;line-height:1.6}.cover .btn{font-size:14px;min-height:44px;padding:8px 12px}
+ .cover .bigko{font-size:clamp(64px,20vw,88px)}
+ .st{grid-template-columns:1fr 1fr;row-gap:10px;column-gap:14px}
+ .st::before,.st::after{display:none}
+ .s{padding:12px 4px 0 0;border-top:4px solid var(--ink)}
+ .s.todo{border-top:4px dashed var(--acc)}
+ .s.plan{border-top:4px dashed var(--ink)}
+ .s.today{border-top-color:var(--acc)}
+ .s::before{display:none}
+ .s .tag{top:-4px;left:auto;right:0}
+ .s b{font-size:22px}.s span{font-size:12.5px;margin-top:2px}
+ .three{grid-template-columns:1fr}.three div+div{padding-left:0;border-left:none;border-top:1px solid var(--line)}
+ .phead{padding:18px 0 22px}
+}
+
+/* 実物写真（角丸ゼロ） */
+.photo{margin:0;background:#f3f3f1;border-bottom:1px solid var(--line)}
+.photo img{display:block;width:100%;max-width:640px;max-height:640px;margin:0 auto;object-fit:contain;border-radius:0}
+.photo figcaption{max-width:1100px;margin:0 auto;padding:8px 18px;font-size:12.5px;color:var(--sub)}
+.th{width:72px;height:72px;object-fit:cover;border-radius:0;display:block}
+.list a.row.has-th{grid-template-columns:54px 72px 1fr auto}
+.cth{display:block;width:100%;height:150px;object-fit:cover;border-radius:0;margin-bottom:10px;background:#f3f3f1}
+td.tdth img.th{width:48px;height:48px;float:left;margin-right:10px}
+@media(max-width:700px){.list a.row.has-th{grid-template-columns:36px 72px 1fr}.list a.row.has-th .rt{grid-column:2/4}.photo img{max-height:420px}}

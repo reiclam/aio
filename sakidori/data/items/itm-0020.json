@@ -1,0 +1,60 @@
+{
+ "item_id": "ITM-0020",
+ "source_ledger_id": "TF-2026-0020",
+ "name_ja": "CU×MUZE オーディオブック・デザート（テキストヒップ）",
+ "name_local": [],
+ "aliases_ja": [],
+ "genre": "食品／カルチャー",
+ "kind": "商品（商品単位の特定は未確認）",
+ "publish_stage": "速報（台帳の記録のみ）",
+ "discovered_on": "2026-12-03",
+ "first_published": "2026-12-14",
+ "updated": "2026-12-14",
+ "one_line": "新フォーマット・出版コラボ（韓国CU・出版社）",
+ "what_is": "予報台帳に登録した兆しです。商品の特定・実物写真・日本での販売状況は、まだ確認していません。",
+ "maker_or_shop": "台帳に記載なし",
+ "model_no": "確認できず",
+ "jan": "確認できず",
+ "price_note": "",
+ "facts": [
+  {
+   "id": "F1",
+   "type": "fact",
+   "text": "聯合ニュース／Newsis／Herald Business（2026-11-26、CU発表）（強）。先行事例GS25×ミヌムサは約40日160万個（中）",
+   "source": [
+    {
+     "name": "レイクラム 予報台帳 No.27",
+     "date": "2026-12-14",
+     "url": "https://reiclam.com/aio/trend.html"
+    }
+   ],
+   "confirmed_on": "2026-12-14"
+  }
+ ],
+ "forecast": {
+  "registered": "2026-12-03",
+  "prob": 30,
+  "prob_note": "到達確率は登録時の宣言です。",
+  "deadline": "2027-04-02",
+  "rule": "判定規程v2.0",
+  "window_days": 120,
+  "hit_condition": "登録から120日以内に、地上波・BSの情報番組／ニュースで60秒以上紹介される（L2以上）こと。",
+  "prior": "実施（2026-12-03、Web検索で対象番組の過去180日の紹介実績なしを確認）",
+  "note": "",
+  "status": "観測中"
+ },
+ "lifecycle_13": null,
+ "series": null,
+ "japan_status": null,
+ "editorial": null,
+ "ledger_stage": "兆し（未上陸）",
+ "page": "items/itm-0020/index.html",
+ "reader_aggregate": {
+  "available": false,
+  "reason": "集計の仕組みが未稼働。0人という意味ではない。"
+ },
+ "provenance": {
+  "ai_generated_answers_registered_as_primary": false,
+  "note": "AIの回答は一次情報として登録しない。本人確認とAI検索結果は区別して扱う。"
+ }
+}

@@ -1,0 +1,1925 @@
+{
+ "dataset": "もう、買ったよ。（仮称）商品",
+ "updated": "2026-12-14",
+ "count": 27,
+ "items": [
+  {
+   "item_id": "ITM-0001",
+   "source_ledger_id": "TF-2026-0001",
+   "name_ja": "バタートック（버터떡／バター餅）",
+   "name_local": [],
+   "aliases_ja": [],
+   "genre": "食品",
+   "kind": "商品（商品単位の特定は未確認）",
+   "publish_stage": "速報（台帳の記録のみ）",
+   "discovered_on": "2026-11-29",
+   "first_published": "2026-12-14",
+   "updated": "2026-12-14",
+   "one_line": "言及急増・商品化（韓国SNS）",
+   "what_is": "予報台帳に登録した兆しです。商品の特定・実物写真・日本での販売状況は、まだ確認していません。",
+   "maker_or_shop": "台帳に記載なし",
+   "model_no": "確認できず",
+   "jan": "確認できず",
+   "price_note": "",
+   "facts": [
+    {
+     "id": "F1",
+     "type": "fact",
+     "text": "現地報道＋日本小売発売情報（強）",
+     "source": [
+      {
+       "name": "レイクラム 予報台帳 No.27",
+       "date": "2026-12-14",
+       "url": "https://reiclam.com/aio/trend.html"
+      }
+     ],
+     "confirmed_on": "2026-12-14"
+    }
+   ],
+   "forecast": {
+    "registered": "2026-11-29",
+    "prob": null,
+    "prob_note": "第0期の登録のため、到達確率の宣言はありません。後付けしません。",
+    "deadline": "2027-03-29",
+    "rule": "判定規程v2.0",
+    "window_days": 120,
+    "hit_condition": "登録から120日以内に、地上波・BSの情報番組／ニュースで60秒以上紹介される（L2以上）こと。",
+    "prior": "未実施（第0期）",
+    "note": "",
+    "status": "観測中"
+   },
+   "lifecycle_13": null,
+   "series": null,
+   "japan_status": null,
+   "editorial": null,
+   "ledger_stage": "兆し→上陸初期→拡大中（2026-12-01）",
+   "page": "items/itm-0001/index.html",
+   "reader_aggregate": {
+    "available": false,
+    "reason": "集計の仕組みが未稼働。0人という意味ではない。"
+   },
+   "provenance": {
+    "ai_generated_answers_registered_as_primary": false,
+    "note": "AIの回答は一次情報として登録しない。本人確認とAI検索結果は区別して扱う。"
+   }
+  },
+  {
+   "item_id": "ITM-0002",
+   "source_ledger_id": "TF-2026-0002",
+   "name_ja": "ダーティソーダ（Dirty Soda）",
+   "name_local": [],
+   "aliases_ja": [],
+   "genre": "食品",
+   "kind": "商品（商品単位の特定は未確認）",
+   "publish_stage": "速報（台帳の記録のみ）",
+   "discovered_on": "2026-11-29",
+   "first_published": "2026-12-14",
+   "updated": "2026-12-14",
+   "one_line": "新業態・大手参入（米国メディア）",
+   "what_is": "予報台帳に登録した兆しです。商品の特定・実物写真・日本での販売状況は、まだ確認していません。",
+   "maker_or_shop": "台帳に記載なし",
+   "model_no": "確認できず",
+   "jan": "確認できず",
+   "price_note": "",
+   "facts": [
+    {
+     "id": "F1",
+     "type": "fact",
+     "text": "米NRN報道（中）",
+     "source": [
+      {
+       "name": "レイクラム 予報台帳 No.27",
+       "date": "2026-12-14",
+       "url": "https://reiclam.com/aio/trend.html"
+      }
+     ],
+     "confirmed_on": "2026-12-14"
+    }
+   ],
+   "forecast": {
+    "registered": "2026-11-29",
+    "prob": null,
+    "prob_note": "第0期の登録のため、到達確率の宣言はありません。後付けしません。",
+    "deadline": "2027-03-29",
+    "rule": "判定規程v2.0",
+    "window_days": 120,
+    "hit_condition": "登録から120日以内に、地上波・BSの情報番組／ニュースで60秒以上紹介される（L2以上）こと。",
+    "prior": "未実施（第0期）",
+    "note": "",
+    "status": "観測中"
+   },
+   "lifecycle_13": null,
+   "series": null,
+   "japan_status": null,
+   "editorial": null,
+   "ledger_stage": "未上陸",
+   "page": "items/itm-0002/index.html",
+   "reader_aggregate": {
+    "available": false,
+    "reason": "集計の仕組みが未稼働。0人という意味ではない。"
+   },
+   "provenance": {
+    "ai_generated_answers_registered_as_primary": false,
+    "note": "AIの回答は一次情報として登録しない。本人確認とAI検索結果は区別して扱う。"
+   }
+  },
+  {
+   "item_id": "ITM-0003",
+   "source_ledger_id": "TF-2026-0003",
+   "name_ja": "プロテインソーダ（Protein Soda）",
+   "name_local": [],
+   "aliases_ja": [],
+   "genre": "食品",
+   "kind": "商品（商品単位の特定は未確認）",
+   "publish_stage": "速報（台帳の記録のみ）",
+   "discovered_on": "2026-11-29",
+   "first_published": "2026-12-14",
+   "updated": "2026-12-14",
+   "one_line": "新発売・供給薄（米国）",
+   "what_is": "予報台帳に登録した兆しです。商品の特定・実物写真・日本での販売状況は、まだ確認していません。",
+   "maker_or_shop": "台帳に記載なし",
+   "model_no": "確認できず",
+   "jan": "確認できず",
+   "price_note": "",
+   "facts": [
+    {
+     "id": "F1",
+     "type": "fact",
+     "text": "Mintel分析（中）",
+     "source": [
+      {
+       "name": "レイクラム 予報台帳 No.27",
+       "date": "2026-12-14",
+       "url": "https://reiclam.com/aio/trend.html"
+      }
+     ],
+     "confirmed_on": "2026-12-14"
+    }
+   ],
+   "forecast": {
+    "registered": "2026-11-29",
+    "prob": null,
+    "prob_note": "第0期の登録のため、到達確率の宣言はありません。後付けしません。",
+    "deadline": "2027-03-29",
+    "rule": "判定規程v2.0",
+    "window_days": 120,
+    "hit_condition": "登録から120日以内に、地上波・BSの情報番組／ニュースで60秒以上紹介される（L2以上）こと。",
+    "prior": "未実施（第0期）",
+    "note": "",
+    "status": "観測中"
+   },
+   "lifecycle_13": null,
+   "series": null,
+   "japan_status": null,
+   "editorial": null,
+   "ledger_stage": "兆し",
+   "page": "items/itm-0003/index.html",
+   "reader_aggregate": {
+    "available": false,
+    "reason": "集計の仕組みが未稼働。0人という意味ではない。"
+   },
+   "provenance": {
+    "ai_generated_answers_registered_as_primary": false,
+    "note": "AIの回答は一次情報として登録しない。本人確認とAI検索結果は区別して扱う。"
+   }
+  },
+  {
+   "item_id": "ITM-0004",
+   "source_ledger_id": "TF-2026-0004",
+   "name_ja": "ピックルボール",
+   "name_local": [],
+   "aliases_ja": [],
+   "genre": "スポーツ／カルチャー",
+   "kind": "テーマ（商品ではない）",
+   "publish_stage": "速報（台帳の記録のみ）",
+   "discovered_on": "2026-11-29",
+   "first_published": "2026-12-14",
+   "updated": "2026-12-14",
+   "one_line": "参加人口増（米国→日本）",
+   "what_is": "予報台帳に登録した兆しです。商品の特定・実物写真・日本での販売状況は、まだ確認していません。",
+   "maker_or_shop": "台帳に記載なし",
+   "model_no": "確認できず",
+   "jan": "確認できず",
+   "price_note": "",
+   "facts": [
+    {
+     "id": "F1",
+     "type": "fact",
+     "text": "日経トレンディ選出・報道（強）",
+     "source": [
+      {
+       "name": "レイクラム 予報台帳 No.27",
+       "date": "2026-12-14",
+       "url": "https://reiclam.com/aio/trend.html"
+      }
+     ],
+     "confirmed_on": "2026-12-14"
+    }
+   ],
+   "forecast": {
+    "registered": "2026-11-29",
+    "prob": null,
+    "prob_note": "第0期の登録のため、到達確率の宣言はありません。後付けしません。",
+    "deadline": "2027-03-29",
+    "rule": "判定規程v2.0",
+    "window_days": 120,
+    "hit_condition": "登録から120日以内に、地上波・BSの情報番組／ニュースで60秒以上紹介される（L2以上）こと。",
+    "prior": "未実施（第0期）",
+    "note": "",
+    "status": "観測中"
+   },
+   "lifecycle_13": null,
+   "series": null,
+   "japan_status": null,
+   "editorial": null,
+   "ledger_stage": "拡大中",
+   "page": "items/itm-0004/index.html",
+   "reader_aggregate": {
+    "available": false,
+    "reason": "集計の仕組みが未稼働。0人という意味ではない。"
+   },
+   "provenance": {
+    "ai_generated_answers_registered_as_primary": false,
+    "note": "AIの回答は一次情報として登録しない。本人確認とAI検索結果は区別して扱う。"
+   }
+  },
+  {
+   "item_id": "ITM-0005",
+   "source_ledger_id": "TF-2026-0005",
+   "name_ja": "Kビューティ美顔器（Medicube AGE-R等）",
+   "name_local": [],
+   "aliases_ja": [],
+   "genre": "美容",
+   "kind": "商品（商品単位の特定は未確認）",
+   "publish_stage": "速報（台帳の記録のみ）",
+   "discovered_on": "2026-11-29",
+   "first_published": "2026-12-14",
+   "updated": "2026-12-14",
+   "one_line": "売上急増（韓国→米国TikTok）",
+   "what_is": "予報台帳に登録した兆しです。商品の特定・実物写真・日本での販売状況は、まだ確認していません。",
+   "maker_or_shop": "台帳に記載なし",
+   "model_no": "確認できず",
+   "jan": "確認できず",
+   "price_note": "",
+   "facts": [
+    {
+     "id": "F1",
+     "type": "fact",
+     "text": "米TikTok売上集計（中〜強）",
+     "source": [
+      {
+       "name": "レイクラム 予報台帳 No.27",
+       "date": "2026-12-14",
+       "url": "https://reiclam.com/aio/trend.html"
+      }
+     ],
+     "confirmed_on": "2026-12-14"
+    }
+   ],
+   "forecast": {
+    "registered": "2026-11-29",
+    "prob": null,
+    "prob_note": "第0期の登録のため、到達確率の宣言はありません。後付けしません。",
+    "deadline": "2027-03-29",
+    "rule": "判定規程v2.0",
+    "window_days": 120,
+    "hit_condition": "登録から120日以内に、地上波・BSの情報番組／ニュースで60秒以上紹介される（L2以上）こと。",
+    "prior": "未実施（第0期）",
+    "note": "",
+    "status": "観測中"
+   },
+   "lifecycle_13": null,
+   "series": null,
+   "japan_status": null,
+   "editorial": null,
+   "ledger_stage": "拡大中→拡大中・根拠強化（2026-12-02、主役がセラムへ拡大）",
+   "page": "items/itm-0005/index.html",
+   "reader_aggregate": {
+    "available": false,
+    "reason": "集計の仕組みが未稼働。0人という意味ではない。"
+   },
+   "provenance": {
+    "ai_generated_answers_registered_as_primary": false,
+    "note": "AIの回答は一次情報として登録しない。本人確認とAI検索結果は区別して扱う。"
+   }
+  },
+  {
+   "item_id": "ITM-0006",
+   "source_ledger_id": "TF-2026-0006",
+   "name_ja": "バッグチャーム／백꾸",
+   "name_local": [],
+   "aliases_ja": [],
+   "genre": "雑貨",
+   "kind": "商品（商品単位の特定は未確認）",
+   "publish_stage": "速報（台帳の記録のみ）",
+   "discovered_on": "2026-11-29",
+   "first_published": "2026-12-14",
+   "updated": "2026-12-14",
+   "one_line": "文化拡散（韓国）",
+   "what_is": "予報台帳に登録した兆しです。商品の特定・実物写真・日本での販売状況は、まだ確認していません。",
+   "maker_or_shop": "台帳に記載なし",
+   "model_no": "確認できず",
+   "jan": "確認できず",
+   "price_note": "",
+   "facts": [
+    {
+     "id": "F1",
+     "type": "fact",
+     "text": "FashionSeoul報道＋日経トレンディ1位（強）",
+     "source": [
+      {
+       "name": "レイクラム 予報台帳 No.27",
+       "date": "2026-12-14",
+       "url": "https://reiclam.com/aio/trend.html"
+      }
+     ],
+     "confirmed_on": "2026-12-14"
+    }
+   ],
+   "forecast": {
+    "registered": "2026-11-29",
+    "prob": null,
+    "prob_note": "第0期の登録のため、到達確率の宣言はありません。後付けしません。",
+    "deadline": "2027-03-29",
+    "rule": "判定規程v2.0",
+    "window_days": 120,
+    "hit_condition": "登録から120日以内に、地上波・BSの情報番組／ニュースで60秒以上紹介される（L2以上）こと。",
+    "prior": "未実施（第0期）",
+    "note": "",
+    "status": "観測中"
+   },
+   "lifecycle_13": null,
+   "series": null,
+   "japan_status": null,
+   "editorial": null,
+   "ledger_stage": "拡大中",
+   "page": "items/itm-0006/index.html",
+   "reader_aggregate": {
+    "available": false,
+    "reason": "集計の仕組みが未稼働。0人という意味ではない。"
+   },
+   "provenance": {
+    "ai_generated_answers_registered_as_primary": false,
+    "note": "AIの回答は一次情報として登録しない。本人確認とAI検索結果は区別して扱う。"
+   }
+  },
+  {
+   "item_id": "ITM-0007",
+   "source_ledger_id": "TF-2026-0007",
+   "name_ja": "ハンドキャスティングキット（Luna Bean等）",
+   "name_local": [],
+   "aliases_ja": [],
+   "genre": "育児／雑貨",
+   "kind": "商品（商品単位の特定は未確認）",
+   "publish_stage": "速報（台帳の記録のみ）",
+   "discovered_on": "2026-11-29",
+   "first_published": "2026-12-14",
+   "updated": "2026-12-14",
+   "one_line": "売上実績（米国TikTok Shop）",
+   "what_is": "予報台帳に登録した兆しです。商品の特定・実物写真・日本での販売状況は、まだ確認していません。",
+   "maker_or_shop": "台帳に記載なし",
+   "model_no": "確認できず",
+   "jan": "確認できず",
+   "price_note": "",
+   "facts": [
+    {
+     "id": "F1",
+     "type": "fact",
+     "text": "TikTok Shop集計サイト値（中）",
+     "source": [
+      {
+       "name": "レイクラム 予報台帳 No.27",
+       "date": "2026-12-14",
+       "url": "https://reiclam.com/aio/trend.html"
+      }
+     ],
+     "confirmed_on": "2026-12-14"
+    }
+   ],
+   "forecast": {
+    "registered": "2026-11-29",
+    "prob": null,
+    "prob_note": "第0期の登録のため、到達確率の宣言はありません。後付けしません。",
+    "deadline": "2027-03-29",
+    "rule": "判定規程v2.0",
+    "window_days": 120,
+    "hit_condition": "登録から120日以内に、地上波・BSの情報番組／ニュースで60秒以上紹介される（L2以上）こと。",
+    "prior": "未実施（第0期）",
+    "note": "",
+    "status": "観測中"
+   },
+   "lifecycle_13": null,
+   "series": null,
+   "japan_status": null,
+   "editorial": null,
+   "ledger_stage": "兆し",
+   "page": "items/itm-0007/index.html",
+   "reader_aggregate": {
+    "available": false,
+    "reason": "集計の仕組みが未稼働。0人という意味ではない。"
+   },
+   "provenance": {
+    "ai_generated_answers_registered_as_primary": false,
+    "note": "AIの回答は一次情報として登録しない。本人確認とAI検索結果は区別して扱う。"
+   }
+  },
+  {
+   "item_id": "ITM-0008",
+   "source_ledger_id": "TF-2026-0008",
+   "name_ja": "CHAGEE（覇王茶姫）",
+   "name_local": [],
+   "aliases_ja": [],
+   "genre": "食品（外食）",
+   "kind": "店・ブランド",
+   "publish_stage": "速報（台帳の記録のみ）",
+   "discovered_on": "2026-11-29",
+   "first_published": "2026-12-14",
+   "updated": "2026-12-14",
+   "one_line": "法人設立・出店拡大（中国→韓国）",
+   "what_is": "予報台帳に登録した兆しです。商品の特定・実物写真・日本での販売状況は、まだ確認していません。",
+   "maker_or_shop": "台帳に記載なし",
+   "model_no": "確認できず",
+   "jan": "確認できず",
+   "price_note": "",
+   "facts": [
+    {
+     "id": "F1",
+     "type": "fact",
+     "text": "公式発表・報道（強）",
+     "source": [
+      {
+       "name": "レイクラム 予報台帳 No.27",
+       "date": "2026-12-14",
+       "url": "https://reiclam.com/aio/trend.html"
+      }
+     ],
+     "confirmed_on": "2026-12-14"
+    }
+   ],
+   "forecast": {
+    "registered": "2026-11-29",
+    "prob": null,
+    "prob_note": "第0期の登録のため、到達確率の宣言はありません。後付けしません。",
+    "deadline": "2027-03-29",
+    "rule": "判定規程v2.0",
+    "window_days": 120,
+    "hit_condition": "登録から120日以内に、地上波・BSの情報番組／ニュースで60秒以上紹介される（L2以上）こと。",
+    "prior": "未実施（第0期）",
+    "note": "",
+    "status": "観測中"
+   },
+   "lifecycle_13": null,
+   "series": null,
+   "japan_status": null,
+   "editorial": null,
+   "ledger_stage": "兆し",
+   "page": "items/itm-0008/index.html",
+   "reader_aggregate": {
+    "available": false,
+    "reason": "集計の仕組みが未稼働。0人という意味ではない。"
+   },
+   "provenance": {
+    "ai_generated_answers_registered_as_primary": false,
+    "note": "AIの回答は一次情報として登録しない。本人確認とAI検索結果は区別して扱う。"
+   }
+  },
+  {
+   "item_id": "ITM-0009",
+   "source_ledger_id": "TF-2026-0009",
+   "name_ja": "フルーツ餅（한정선 찹쌀떡）",
+   "name_local": [],
+   "aliases_ja": [],
+   "genre": "食品",
+   "kind": "商品（商品単位の特定は未確認）",
+   "publish_stage": "速報（台帳の記録のみ）",
+   "discovered_on": "2026-11-29",
+   "first_published": "2026-12-14",
+   "updated": "2026-12-14",
+   "one_line": "行列・コラボ販売（韓国）",
+   "what_is": "予報台帳に登録した兆しです。商品の特定・実物写真・日本での販売状況は、まだ確認していません。",
+   "maker_or_shop": "台帳に記載なし",
+   "model_no": "確認できず",
+   "jan": "確認できず",
+   "price_note": "",
+   "facts": [
+    {
+     "id": "F1",
+     "type": "fact",
+     "text": "現地報道（中〜強）",
+     "source": [
+      {
+       "name": "レイクラム 予報台帳 No.27",
+       "date": "2026-12-14",
+       "url": "https://reiclam.com/aio/trend.html"
+      }
+     ],
+     "confirmed_on": "2026-12-14"
+    }
+   ],
+   "forecast": {
+    "registered": "2026-11-29",
+    "prob": null,
+    "prob_note": "第0期の登録のため、到達確率の宣言はありません。後付けしません。",
+    "deadline": "2027-03-29",
+    "rule": "判定規程v2.0",
+    "window_days": 120,
+    "hit_condition": "登録から120日以内に、地上波・BSの情報番組／ニュースで60秒以上紹介される（L2以上）こと。",
+    "prior": "未実施（第0期）",
+    "note": "",
+    "status": "観測中"
+   },
+   "lifecycle_13": null,
+   "series": null,
+   "japan_status": null,
+   "editorial": null,
+   "ledger_stage": "兆し",
+   "page": "items/itm-0009/index.html",
+   "reader_aggregate": {
+    "available": false,
+    "reason": "集計の仕組みが未稼働。0人という意味ではない。"
+   },
+   "provenance": {
+    "ai_generated_answers_registered_as_primary": false,
+    "note": "AIの回答は一次情報として登録しない。本人確認とAI検索結果は区別して扱う。"
+   }
+  },
+  {
+   "item_id": "ITM-0010",
+   "source_ledger_id": "TF-2026-0010",
+   "name_ja": "凍らせグミ（얼먹젤리）",
+   "name_local": [],
+   "aliases_ja": [],
+   "genre": "食品",
+   "kind": "商品（商品単位の特定は未確認）",
+   "publish_stage": "速報（台帳の記録のみ）",
+   "discovered_on": "2026-11-30",
+   "first_published": "2026-12-14",
+   "updated": "2026-12-14",
+   "one_line": "売上急増・食べ方拡散（韓国）",
+   "what_is": "予報台帳に登録した兆しです。商品の特定・実物写真・日本での販売状況は、まだ確認していません。",
+   "maker_or_shop": "台帳に記載なし",
+   "model_no": "確認できず",
+   "jan": "確認できず",
+   "price_note": "",
+   "facts": [
+    {
+     "id": "F1",
+     "type": "fact",
+     "text": "GS25売上実績を伝える解説記事（中）",
+     "source": [
+      {
+       "name": "レイクラム 予報台帳 No.27",
+       "date": "2026-12-14",
+       "url": "https://reiclam.com/aio/trend.html"
+      }
+     ],
+     "confirmed_on": "2026-12-14"
+    }
+   ],
+   "forecast": {
+    "registered": "2026-11-30",
+    "prob": null,
+    "prob_note": "第0期の登録のため、到達確率の宣言はありません。後付けしません。",
+    "deadline": "2027-03-30",
+    "rule": "判定規程v2.0",
+    "window_days": 120,
+    "hit_condition": "登録から120日以内に、地上波・BSの情報番組／ニュースで60秒以上紹介される（L2以上）こと。",
+    "prior": "未実施（第0期）",
+    "note": "",
+    "status": "観測中"
+   },
+   "lifecycle_13": null,
+   "series": null,
+   "japan_status": null,
+   "editorial": null,
+   "ledger_stage": "未上陸",
+   "page": "items/itm-0010/index.html",
+   "reader_aggregate": {
+    "available": false,
+    "reason": "集計の仕組みが未稼働。0人という意味ではない。"
+   },
+   "provenance": {
+    "ai_generated_answers_registered_as_primary": false,
+    "note": "AIの回答は一次情報として登録しない。本人確認とAI検索結果は区別して扱う。"
+   }
+  },
+  {
+   "item_id": "ITM-0011",
+   "source_ledger_id": "TF-2026-0011",
+   "name_ja": "チョコバゲット（초코바게트）",
+   "name_local": [],
+   "aliases_ja": [],
+   "genre": "食品",
+   "kind": "商品（商品単位の特定は未確認）",
+   "publish_stage": "速報（台帳の記録のみ）",
+   "discovered_on": "2026-11-30",
+   "first_published": "2026-12-14",
+   "updated": "2026-12-14",
+   "one_line": "言及拡散（韓国Instagram）",
+   "what_is": "予報台帳に登録した兆しです。商品の特定・実物写真・日本での販売状況は、まだ確認していません。",
+   "maker_or_shop": "台帳に記載なし",
+   "model_no": "確認できず",
+   "jan": "確認できず",
+   "price_note": "",
+   "facts": [
+    {
+     "id": "F1",
+     "type": "fact",
+     "text": "単一媒体紹介（弱〜中）",
+     "source": [
+      {
+       "name": "レイクラム 予報台帳 No.27",
+       "date": "2026-12-14",
+       "url": "https://reiclam.com/aio/trend.html"
+      }
+     ],
+     "confirmed_on": "2026-12-14"
+    }
+   ],
+   "forecast": {
+    "registered": "2026-11-30",
+    "prob": null,
+    "prob_note": "第0期の登録のため、到達確率の宣言はありません。後付けしません。",
+    "deadline": "2027-03-30",
+    "rule": "判定規程v2.0",
+    "window_days": 120,
+    "hit_condition": "登録から120日以内に、地上波・BSの情報番組／ニュースで60秒以上紹介される（L2以上）こと。",
+    "prior": "未実施（第0期）",
+    "note": "",
+    "status": "観測中"
+   },
+   "lifecycle_13": null,
+   "series": null,
+   "japan_status": null,
+   "editorial": null,
+   "ledger_stage": "未上陸",
+   "page": "items/itm-0011/index.html",
+   "reader_aggregate": {
+    "available": false,
+    "reason": "集計の仕組みが未稼働。0人という意味ではない。"
+   },
+   "provenance": {
+    "ai_generated_answers_registered_as_primary": false,
+    "note": "AIの回答は一次情報として登録しない。本人確認とAI検索結果は区別して扱う。"
+   }
+  },
+  {
+   "item_id": "ITM-0012",
+   "source_ledger_id": "TF-2026-0012",
+   "name_ja": "スクイーズ復活波（餃子・バター型等）",
+   "name_local": [],
+   "aliases_ja": [],
+   "genre": "雑貨",
+   "kind": "テーマ（商品群）",
+   "publish_stage": "速報（台帳の記録のみ）",
+   "discovered_on": "2026-11-30",
+   "first_published": "2026-12-14",
+   "updated": "2026-12-14",
+   "one_line": "売上・再生数増（米国・韓国）",
+   "what_is": "予報台帳に登録した兆しです。商品の特定・実物写真・日本での販売状況は、まだ確認していません。",
+   "maker_or_shop": "台帳に記載なし",
+   "model_no": "確認できず",
+   "jan": "確認できず",
+   "price_note": "",
+   "facts": [
+    {
+     "id": "F1",
+     "type": "fact",
+     "text": "集計まとめ＋日本語販売調査記事（中）",
+     "source": [
+      {
+       "name": "レイクラム 予報台帳 No.27",
+       "date": "2026-12-14",
+       "url": "https://reiclam.com/aio/trend.html"
+      }
+     ],
+     "confirmed_on": "2026-12-14"
+    }
+   ],
+   "forecast": {
+    "registered": "2026-11-30",
+    "prob": null,
+    "prob_note": "第0期の登録のため、到達確率の宣言はありません。後付けしません。",
+    "deadline": "2027-03-30",
+    "rule": "判定規程v2.0",
+    "window_days": 120,
+    "hit_condition": "登録から120日以内に、地上波・BSの情報番組／ニュースで60秒以上紹介される（L2以上）こと。",
+    "prior": "未実施（第0期）",
+    "note": "",
+    "status": "観測中"
+   },
+   "lifecycle_13": null,
+   "series": null,
+   "japan_status": null,
+   "editorial": null,
+   "ledger_stage": "兆し→上陸初期（2026-12-01）",
+   "page": "items/itm-0012/index.html",
+   "reader_aggregate": {
+    "available": false,
+    "reason": "集計の仕組みが未稼働。0人という意味ではない。"
+   },
+   "provenance": {
+    "ai_generated_answers_registered_as_primary": false,
+    "note": "AIの回答は一次情報として登録しない。本人確認とAI検索結果は区別して扱う。"
+   }
+  },
+  {
+   "item_id": "ITM-0013",
+   "source_ledger_id": "TF-2026-0013",
+   "name_ja": "ゴディバ餅（고디바 모찌）",
+   "name_local": [],
+   "aliases_ja": [],
+   "genre": "食品",
+   "kind": "商品（商品単位の特定は未確認）",
+   "publish_stage": "速報（台帳の記録のみ）",
+   "discovered_on": "2026-12-01",
+   "first_published": "2026-12-14",
+   "updated": "2026-12-14",
+   "one_line": "限定販売・行列・予約制化（韓国）",
+   "what_is": "予報台帳に登録した兆しです。商品の特定・実物写真・日本での販売状況は、まだ確認していません。",
+   "maker_or_shop": "台帳に記載なし",
+   "model_no": "確認できず",
+   "jan": "確認できず",
+   "price_note": "",
+   "facts": [
+    {
+     "id": "F1",
+     "type": "fact",
+     "text": "韓国メディアまとめ（中）",
+     "source": [
+      {
+       "name": "レイクラム 予報台帳 No.27",
+       "date": "2026-12-14",
+       "url": "https://reiclam.com/aio/trend.html"
+      }
+     ],
+     "confirmed_on": "2026-12-14"
+    }
+   ],
+   "forecast": {
+    "registered": "2026-12-01",
+    "prob": null,
+    "prob_note": "第0期の登録のため、到達確率の宣言はありません。後付けしません。",
+    "deadline": "2027-03-31",
+    "rule": "判定規程v2.0",
+    "window_days": 120,
+    "hit_condition": "登録から120日以内に、地上波・BSの情報番組／ニュースで60秒以上紹介される（L2以上）こと。",
+    "prior": "未実施（第0期）",
+    "note": "",
+    "status": "観測中"
+   },
+   "lifecycle_13": null,
+   "series": null,
+   "japan_status": null,
+   "editorial": null,
+   "ledger_stage": "兆し",
+   "page": "items/itm-0013/index.html",
+   "reader_aggregate": {
+    "available": false,
+    "reason": "集計の仕組みが未稼働。0人という意味ではない。"
+   },
+   "provenance": {
+    "ai_generated_answers_registered_as_primary": false,
+    "note": "AIの回答は一次情報として登録しない。本人確認とAI検索結果は区別して扱う。"
+   }
+  },
+  {
+   "item_id": "ITM-0014",
+   "source_ledger_id": "TF-2026-0014",
+   "name_ja": "スライス型アイパッチ（Fresh Slices）",
+   "name_local": [],
+   "aliases_ja": [],
+   "genre": "美容",
+   "kind": "商品（商品単位の特定は未確認）",
+   "publish_stage": "速報（台帳の記録のみ）",
+   "discovered_on": "2026-12-01",
+   "first_published": "2026-12-14",
+   "updated": "2026-12-14",
+   "one_line": "新フォーマット・大手採用（韓国（容器）→米国）",
+   "what_is": "予報台帳に登録した兆しです。商品の特定・実物写真・日本での販売状況は、まだ確認していません。",
+   "maker_or_shop": "台帳に記載なし",
+   "model_no": "確認できず",
+   "jan": "確認できず",
+   "price_note": "",
+   "facts": [
+    {
+     "id": "F1",
+     "type": "fact",
+     "text": "米メディア報道（中）",
+     "source": [
+      {
+       "name": "レイクラム 予報台帳 No.27",
+       "date": "2026-12-14",
+       "url": "https://reiclam.com/aio/trend.html"
+      }
+     ],
+     "confirmed_on": "2026-12-14"
+    }
+   ],
+   "forecast": {
+    "registered": "2026-12-01",
+    "prob": null,
+    "prob_note": "第0期の登録のため、到達確率の宣言はありません。後付けしません。",
+    "deadline": "2027-03-31",
+    "rule": "判定規程v2.0",
+    "window_days": 120,
+    "hit_condition": "登録から120日以内に、地上波・BSの情報番組／ニュースで60秒以上紹介される（L2以上）こと。",
+    "prior": "未実施（第0期）",
+    "note": "",
+    "status": "観測中"
+   },
+   "lifecycle_13": null,
+   "series": null,
+   "japan_status": null,
+   "editorial": null,
+   "ledger_stage": "未上陸",
+   "page": "items/itm-0014/index.html",
+   "reader_aggregate": {
+    "available": false,
+    "reason": "集計の仕組みが未稼働。0人という意味ではない。"
+   },
+   "provenance": {
+    "ai_generated_answers_registered_as_primary": false,
+    "note": "AIの回答は一次情報として登録しない。本人確認とAI検索結果は区別して扱う。"
+   }
+  },
+  {
+   "item_id": "ITM-0015",
+   "source_ledger_id": "TF-2026-0015",
+   "name_ja": "南大門スカーフ（한양사）",
+   "name_local": [],
+   "aliases_ja": [],
+   "genre": "ファッション小物",
+   "kind": "商品（商品単位の特定は未確認）",
+   "publish_stage": "速報（台帳の記録のみ）",
+   "discovered_on": "2026-12-01",
+   "first_published": "2026-12-14",
+   "updated": "2026-12-14",
+   "one_line": "人物発バイラル・完売（韓国SNS）",
+   "what_is": "予報台帳に登録した兆しです。商品の特定・実物写真・日本での販売状況は、まだ確認していません。",
+   "maker_or_shop": "台帳に記載なし",
+   "model_no": "確認できず",
+   "jan": "確認できず",
+   "price_note": "",
+   "facts": [
+    {
+     "id": "F1",
+     "type": "fact",
+     "text": "中央日報報道（強）",
+     "source": [
+      {
+       "name": "レイクラム 予報台帳 No.27",
+       "date": "2026-12-14",
+       "url": "https://reiclam.com/aio/trend.html"
+      }
+     ],
+     "confirmed_on": "2026-12-14"
+    }
+   ],
+   "forecast": {
+    "registered": "2026-12-01",
+    "prob": null,
+    "prob_note": "第0期の登録のため、到達確率の宣言はありません。後付けしません。",
+    "deadline": "2027-03-31",
+    "rule": "判定規程v2.0",
+    "window_days": 120,
+    "hit_condition": "登録から120日以内に、地上波・BSの情報番組／ニュースで60秒以上紹介される（L2以上）こと。",
+    "prior": "未実施（第0期）",
+    "note": "",
+    "status": "観測中"
+   },
+   "lifecycle_13": null,
+   "series": null,
+   "japan_status": null,
+   "editorial": null,
+   "ledger_stage": "未上陸",
+   "page": "items/itm-0015/index.html",
+   "reader_aggregate": {
+    "available": false,
+    "reason": "集計の仕組みが未稼働。0人という意味ではない。"
+   },
+   "provenance": {
+    "ai_generated_answers_registered_as_primary": false,
+    "note": "AIの回答は一次情報として登録しない。本人確認とAI検索結果は区別して扱う。"
+   }
+  },
+  {
+   "item_id": "ITM-0016",
+   "source_ledger_id": "TF-2026-0016",
+   "name_ja": "맛피아 감자스틱（マッピア ポテトスティック）",
+   "name_local": [],
+   "aliases_ja": [],
+   "genre": "食品",
+   "kind": "商品（商品単位の特定は未確認）",
+   "publish_stage": "速報（台帳の記録のみ）",
+   "discovered_on": "2026-12-02",
+   "first_published": "2026-12-14",
+   "updated": "2026-12-14",
+   "one_line": "品切れ・売上記録（韓国CU・SNS）",
+   "what_is": "予報台帳に登録した兆しです。商品の特定・実物写真・日本での販売状況は、まだ確認していません。",
+   "maker_or_shop": "台帳に記載なし",
+   "model_no": "確認できず",
+   "jan": "確認できず",
+   "price_note": "",
+   "facts": [
+    {
+     "id": "F1",
+     "type": "fact",
+     "text": "Wikitree／CU発表（強）",
+     "source": [
+      {
+       "name": "レイクラム 予報台帳 No.27",
+       "date": "2026-12-14",
+       "url": "https://reiclam.com/aio/trend.html"
+      }
+     ],
+     "confirmed_on": "2026-12-14"
+    }
+   ],
+   "forecast": {
+    "registered": "2026-12-02",
+    "prob": null,
+    "prob_note": "第0期の登録のため、到達確率の宣言はありません。後付けしません。",
+    "deadline": "2027-04-01",
+    "rule": "判定規程v2.0",
+    "window_days": 120,
+    "hit_condition": "登録から120日以内に、地上波・BSの情報番組／ニュースで60秒以上紹介される（L2以上）こと。",
+    "prior": "未実施（第0期）",
+    "note": "",
+    "status": "観測中"
+   },
+   "lifecycle_13": null,
+   "series": null,
+   "japan_status": null,
+   "editorial": null,
+   "ledger_stage": "兆し（未上陸）",
+   "page": "items/itm-0016/index.html",
+   "reader_aggregate": {
+    "available": false,
+    "reason": "集計の仕組みが未稼働。0人という意味ではない。"
+   },
+   "provenance": {
+    "ai_generated_answers_registered_as_primary": false,
+    "note": "AIの回答は一次情報として登録しない。本人確認とAI検索結果は区別して扱う。"
+   }
+  },
+  {
+   "item_id": "ITM-0017",
+   "source_ledger_id": "TF-2026-0017",
+   "name_ja": "韓国コンビニ いちごサンド オープンラン",
+   "name_local": [],
+   "aliases_ja": [],
+   "genre": "食品",
+   "kind": "商品（商品単位の特定は未確認）",
+   "publish_stage": "速報（台帳の記録のみ）",
+   "discovered_on": "2026-12-02",
+   "first_published": "2026-12-14",
+   "updated": "2026-12-14",
+   "one_line": "季節先行・予約完売（韓国）",
+   "what_is": "予報台帳に登録した兆しです。商品の特定・実物写真・日本での販売状況は、まだ確認していません。",
+   "maker_or_shop": "台帳に記載なし",
+   "model_no": "確認できず",
+   "jan": "確認できず",
+   "price_note": "",
+   "facts": [
+    {
+     "id": "F1",
+     "type": "fact",
+     "text": "個人ブログ型まとめ単一（中）",
+     "source": [
+      {
+       "name": "レイクラム 予報台帳 No.27",
+       "date": "2026-12-14",
+       "url": "https://reiclam.com/aio/trend.html"
+      }
+     ],
+     "confirmed_on": "2026-12-14"
+    }
+   ],
+   "forecast": {
+    "registered": "2026-12-02",
+    "prob": null,
+    "prob_note": "第0期の登録のため、到達確率の宣言はありません。後付けしません。",
+    "deadline": "2027-04-01",
+    "rule": "判定規程v2.0",
+    "window_days": 120,
+    "hit_condition": "登録から120日以内に、地上波・BSの情報番組／ニュースで60秒以上紹介される（L2以上）こと。",
+    "prior": "未実施（第0期）",
+    "note": "",
+    "status": "観測中"
+   },
+   "lifecycle_13": null,
+   "series": null,
+   "japan_status": null,
+   "editorial": null,
+   "ledger_stage": "兆し（季節先行）",
+   "page": "items/itm-0017/index.html",
+   "reader_aggregate": {
+    "available": false,
+    "reason": "集計の仕組みが未稼働。0人という意味ではない。"
+   },
+   "provenance": {
+    "ai_generated_answers_registered_as_primary": false,
+    "note": "AIの回答は一次情報として登録しない。本人確認とAI検索結果は区別して扱う。"
+   }
+  },
+  {
+   "item_id": "ITM-0018",
+   "source_ledger_id": "TF-2026-0018",
+   "name_ja": "Amazonカートボックス仕組み変更（新・最安値表示）",
+   "name_local": [],
+   "aliases_ja": [],
+   "genre": "制度／プラットフォーム",
+   "kind": "制度（商品ではない）",
+   "publish_stage": "速報（台帳の記録のみ）",
+   "discovered_on": "2026-12-02",
+   "first_published": "2026-12-14",
+   "updated": "2026-12-14",
+   "one_line": "制度の予告（国内・公取委／公式）",
+   "what_is": "予報台帳に登録した兆しです。商品の特定・実物写真・日本での販売状況は、まだ確認していません。",
+   "maker_or_shop": "台帳に記載なし",
+   "model_no": "確認できず",
+   "jan": "確認できず",
+   "price_note": "",
+   "facts": [
+    {
+     "id": "F1",
+     "type": "fact",
+     "text": "朝日新聞／公取委認定（強）",
+     "source": [
+      {
+       "name": "レイクラム 予報台帳 No.27",
+       "date": "2026-12-14",
+       "url": "https://reiclam.com/aio/trend.html"
+      }
+     ],
+     "confirmed_on": "2026-12-14"
+    }
+   ],
+   "forecast": {
+    "registered": "2026-12-02",
+    "prob": null,
+    "prob_note": "第0期の登録のため、到達確率の宣言はありません。後付けしません。",
+    "deadline": "2027-04-01",
+    "rule": "判定規程v2.0",
+    "window_days": 120,
+    "hit_condition": "登録から120日以内に、地上波・BSの情報番組／ニュースで60秒以上紹介される（L2以上）こと。",
+    "prior": "未実施（第0期）",
+    "note": "",
+    "status": "観測中"
+   },
+   "lifecycle_13": null,
+   "series": null,
+   "japan_status": null,
+   "editorial": null,
+   "ledger_stage": "兆し（制度予告）",
+   "page": "items/itm-0018/index.html",
+   "reader_aggregate": {
+    "available": false,
+    "reason": "集計の仕組みが未稼働。0人という意味ではない。"
+   },
+   "provenance": {
+    "ai_generated_answers_registered_as_primary": false,
+    "note": "AIの回答は一次情報として登録しない。本人確認とAI検索結果は区別して扱う。"
+   }
+  },
+  {
+   "item_id": "ITM-0019",
+   "source_ledger_id": "TF-2026-0019",
+   "name_ja": "ノロウイルス家庭内対策（塩素系消毒の濃度）",
+   "name_local": [],
+   "aliases_ja": [],
+   "genre": "健康／日用品",
+   "kind": "テーマ（商品ではない）",
+   "publish_stage": "速報（台帳の記録のみ）",
+   "discovered_on": "2026-12-02",
+   "first_published": "2026-12-14",
+   "updated": "2026-12-14",
+   "one_line": "季節先行・困りごと急浮上（国内・自治体／報道）",
+   "what_is": "予報台帳に登録した兆しです。商品の特定・実物写真・日本での販売状況は、まだ確認していません。",
+   "maker_or_shop": "台帳に記載なし",
+   "model_no": "確認できず",
+   "jan": "確認できず",
+   "price_note": "",
+   "facts": [
+    {
+     "id": "F1",
+     "type": "fact",
+     "text": "豊中市教委発表・FNN報道（強）",
+     "source": [
+      {
+       "name": "レイクラム 予報台帳 No.27",
+       "date": "2026-12-14",
+       "url": "https://reiclam.com/aio/trend.html"
+      }
+     ],
+     "confirmed_on": "2026-12-14"
+    }
+   ],
+   "forecast": {
+    "registered": "2026-12-02",
+    "prob": null,
+    "prob_note": "第0期の登録のため、到達確率の宣言はありません。後付けしません。",
+    "deadline": "2027-04-01",
+    "rule": "判定規程v2.0",
+    "window_days": 120,
+    "hit_condition": "登録から120日以内に、地上波・BSの情報番組／ニュースで60秒以上紹介される（L2以上）こと。",
+    "prior": "未実施（第0期）",
+    "note": "",
+    "status": "観測中"
+   },
+   "lifecycle_13": null,
+   "series": null,
+   "japan_status": null,
+   "editorial": null,
+   "ledger_stage": "兆し（感染ニュース自体は到達済み）",
+   "page": "items/itm-0019/index.html",
+   "reader_aggregate": {
+    "available": false,
+    "reason": "集計の仕組みが未稼働。0人という意味ではない。"
+   },
+   "provenance": {
+    "ai_generated_answers_registered_as_primary": false,
+    "note": "AIの回答は一次情報として登録しない。本人確認とAI検索結果は区別して扱う。"
+   }
+  },
+  {
+   "item_id": "ITM-0020",
+   "source_ledger_id": "TF-2026-0020",
+   "name_ja": "CU×MUZE オーディオブック・デザート（テキストヒップ）",
+   "name_local": [],
+   "aliases_ja": [],
+   "genre": "食品／カルチャー",
+   "kind": "商品（商品単位の特定は未確認）",
+   "publish_stage": "速報（台帳の記録のみ）",
+   "discovered_on": "2026-12-03",
+   "first_published": "2026-12-14",
+   "updated": "2026-12-14",
+   "one_line": "新フォーマット・出版コラボ（韓国CU・出版社）",
+   "what_is": "予報台帳に登録した兆しです。商品の特定・実物写真・日本での販売状況は、まだ確認していません。",
+   "maker_or_shop": "台帳に記載なし",
+   "model_no": "確認できず",
+   "jan": "確認できず",
+   "price_note": "",
+   "facts": [
+    {
+     "id": "F1",
+     "type": "fact",
+     "text": "聯合ニュース／Newsis／Herald Business（2026-11-26、CU発表）（強）。先行事例GS25×ミヌムサは約40日160万個（中）",
+     "source": [
+      {
+       "name": "レイクラム 予報台帳 No.27",
+       "date": "2026-12-14",
+       "url": "https://reiclam.com/aio/trend.html"
+      }
+     ],
+     "confirmed_on": "2026-12-14"
+    }
+   ],
+   "forecast": {
+    "registered": "2026-12-03",
+    "prob": 30,
+    "prob_note": "到達確率は登録時の宣言です。",
+    "deadline": "2027-04-02",
+    "rule": "判定規程v2.0",
+    "window_days": 120,
+    "hit_condition": "登録から120日以内に、地上波・BSの情報番組／ニュースで60秒以上紹介される（L2以上）こと。",
+    "prior": "実施（2026-12-03、Web検索で対象番組の過去180日の紹介実績なしを確認）",
+    "note": "",
+    "status": "観測中"
+   },
+   "lifecycle_13": null,
+   "series": null,
+   "japan_status": null,
+   "editorial": null,
+   "ledger_stage": "兆し（未上陸）",
+   "page": "items/itm-0020/index.html",
+   "reader_aggregate": {
+    "available": false,
+    "reason": "集計の仕組みが未稼働。0人という意味ではない。"
+   },
+   "provenance": {
+    "ai_generated_answers_registered_as_primary": false,
+    "note": "AIの回答は一次情報として登録しない。本人確認とAI検索結果は区別して扱う。"
+   }
+  },
+  {
+   "item_id": "ITM-0021",
+   "source_ledger_id": "TF-2026-0021",
+   "name_ja": "米国スターバックス「ベアリスタ」2026年復刻＋サプライズボックス",
+   "name_local": [],
+   "aliases_ja": [],
+   "genre": "雑貨／コレクティブル",
+   "kind": "商品（商品単位の特定は未確認）",
+   "publish_stage": "速報（台帳の記録のみ）",
+   "discovered_on": "2026-12-03",
+   "first_published": "2026-12-14",
+   "updated": "2026-12-14",
+   "one_line": "復刻完売・転売化・ブラインドボックス化（米国SNS・メディア）",
+   "what_is": "予報台帳に登録した兆しです。商品の特定・実物写真・日本での販売状況は、まだ確認していません。",
+   "maker_or_shop": "台帳に記載なし",
+   "model_no": "確認できず",
+   "jan": "確認できず",
+   "price_note": "34.95ドル（米国・復刻）",
+   "facts": [
+    {
+     "id": "F1",
+     "type": "fact",
+     "text": "Citizen Times／Desert Sun／Inc.（2026-12-01）＋Bloomberg発日本語ニュース（中〜強）。復刻34.95ドル即完売、転売でセット最高225ドル",
+     "source": [
+      {
+       "name": "レイクラム 予報台帳 No.27",
+       "date": "2026-12-14",
+       "url": "https://reiclam.com/aio/trend.html"
+      }
+     ],
+     "confirmed_on": "2026-12-14"
+    }
+   ],
+   "forecast": {
+    "registered": "2026-12-03",
+    "prob": 50,
+    "prob_note": "到達確率は登録時の宣言です。",
+    "deadline": "2027-04-02",
+    "rule": "判定規程v2.0",
+    "window_days": 120,
+    "hit_condition": "登録から120日以内に、地上波・BSの情報番組／ニュースで60秒以上紹介される（L2以上）こと。",
+    "prior": "実施（2026-12-03、Web検索で対象番組の過去180日の紹介実績なしを確認）",
+    "note": "",
+    "status": "観測中"
+   },
+   "lifecycle_13": null,
+   "series": null,
+   "japan_status": null,
+   "editorial": null,
+   "ledger_stage": "上昇",
+   "page": "items/itm-0021/index.html",
+   "reader_aggregate": {
+    "available": false,
+    "reason": "集計の仕組みが未稼働。0人という意味ではない。"
+   },
+   "provenance": {
+    "ai_generated_answers_registered_as_primary": false,
+    "note": "AIの回答は一次情報として登録しない。本人確認とAI検索結果は区別して扱う。"
+   }
+  },
+  {
+   "item_id": "ITM-0022",
+   "source_ledger_id": "TF-2026-0022",
+   "name_ja": "米国トレーダージョーズ「ジュエルトーン・ミニトート」（2026年ホリデー版）",
+   "name_local": [],
+   "aliases_ja": [],
+   "genre": "雑貨／コレクティブル",
+   "kind": "商品（商品単位の特定は未確認）",
+   "publish_stage": "速報（台帳の記録のみ）",
+   "discovered_on": "2026-12-04",
+   "first_published": "2026-12-14",
+   "updated": "2026-12-14",
+   "one_line": "限定色・行列・完売・転売化（米国SNS・メディア）",
+   "what_is": "予報台帳に登録した兆しです。商品の特定・実物写真・日本での販売状況は、まだ確認していません。",
+   "maker_or_shop": "台帳に記載なし",
+   "model_no": "確認できず",
+   "jan": "確認できず",
+   "price_note": "ミニ2.99ドル（米国）",
+   "facts": [
+    {
+     "id": "F1",
+     "type": "fact",
+     "text": "RGJ／Secret Los Angeles（2026-12-01〜02）（中〜強）。ミニ2.99ドル4色・2026-12-02発売日に行列、過去ドロップは転売で最大1,000ドル超、米メディアが日本等でのお土産需要を明記",
+     "source": [
+      {
+       "name": "レイクラム 予報台帳 No.27",
+       "date": "2026-12-14",
+       "url": "https://reiclam.com/aio/trend.html"
+      }
+     ],
+     "confirmed_on": "2026-12-14"
+    }
+   ],
+   "forecast": {
+    "registered": "2026-12-04",
+    "prob": 50,
+    "prob_note": "到達確率は登録時の宣言です。",
+    "deadline": "2027-04-03",
+    "rule": "判定規程v2.0",
+    "window_days": 120,
+    "hit_condition": "登録から120日以内に、地上波・BSの情報番組／ニュースで60秒以上紹介される（L2以上）こと。",
+    "prior": "実施（2026-12-04、Web検索で対象番組の過去180日の紹介実績なしを確認）",
+    "note": "",
+    "status": "観測中"
+   },
+   "lifecycle_13": null,
+   "series": null,
+   "japan_status": null,
+   "editorial": null,
+   "ledger_stage": "上昇",
+   "page": "items/itm-0022/index.html",
+   "reader_aggregate": {
+    "available": false,
+    "reason": "集計の仕組みが未稼働。0人という意味ではない。"
+   },
+   "provenance": {
+    "ai_generated_answers_registered_as_primary": false,
+    "note": "AIの回答は一次情報として登録しない。本人確認とAI検索結果は区別して扱う。"
+   }
+  },
+  {
+   "item_id": "ITM-0023",
+   "source_ledger_id": "TF-2026-0023",
+   "name_ja": "米国Hapiko「Stickerbox」AI音声ステッカープリンター",
+   "name_local": [],
+   "aliases_ja": [],
+   "genre": "育児／雑貨／ガジェット",
+   "kind": "商品（商品単位の特定は未確認）",
+   "publish_stage": "速報（台帳の記録のみ）",
+   "discovered_on": "2026-12-05",
+   "first_published": "2026-12-14",
+   "updated": "2026-12-14",
+   "one_line": "完売・大手買収・受賞（米国SNS・メディア）",
+   "what_is": "予報台帳に登録した兆しです。商品の特定・実物写真・日本での販売状況は、まだ確認していません。",
+   "maker_or_shop": "台帳に記載なし",
+   "model_no": "確認できず",
+   "jan": "確認できず",
+   "price_note": "",
+   "facts": [
+    {
+     "id": "F1",
+     "type": "fact",
+     "text": "USA TODAY（2026-12-04）（強）。今秋2回完売・Best Toys of 2026で満点、TIME Best Inventions of 2026選出、9か月で13回完売・Spin Masterが5,120万ドルで買収（業界報道）",
+     "source": [
+      {
+       "name": "レイクラム 予報台帳 No.27",
+       "date": "2026-12-14",
+       "url": "https://reiclam.com/aio/trend.html"
+      }
+     ],
+     "confirmed_on": "2026-12-14"
+    }
+   ],
+   "forecast": {
+    "registered": "2026-12-05",
+    "prob": 50,
+    "prob_note": "到達確率は登録時の宣言です。",
+    "deadline": "2027-04-04",
+    "rule": "判定規程v2.0",
+    "window_days": 120,
+    "hit_condition": "登録から120日以内に、地上波・BSの情報番組／ニュースで60秒以上紹介される（L2以上）こと。",
+    "prior": "実施（2026-12-05、Web検索で対象番組の過去180日の紹介実績なしを確認）",
+    "note": "",
+    "status": "観測中"
+   },
+   "lifecycle_13": null,
+   "series": null,
+   "japan_status": null,
+   "editorial": null,
+   "ledger_stage": "上昇",
+   "page": "items/itm-0023/index.html",
+   "reader_aggregate": {
+    "available": false,
+    "reason": "集計の仕組みが未稼働。0人という意味ではない。"
+   },
+   "provenance": {
+    "ai_generated_answers_registered_as_primary": false,
+    "note": "AIの回答は一次情報として登録しない。本人確認とAI検索結果は区別して扱う。"
+   }
+  },
+  {
+   "item_id": "ITM-0024",
+   "source_ledger_id": "TF-2026-0024",
+   "name_ja": "韓国CU「ピザチョルピョン（ピザソルギ／餅ピザ）」",
+   "name_local": [],
+   "aliases_ja": [],
+   "genre": "食品",
+   "kind": "商品（商品単位の特定は未確認）",
+   "publish_stage": "速報（台帳の記録のみ）",
+   "discovered_on": "2026-12-06",
+   "first_published": "2026-12-14",
+   "updated": "2026-12-14",
+   "one_line": "言及急増・コンビニ商品化（韓国SNS・CU）",
+   "what_is": "予報台帳に登録した兆しです。商品の特定・実物写真・日本での販売状況は、まだ確認していません。",
+   "maker_or_shop": "台帳に記載なし",
+   "model_no": "確認できず",
+   "jan": "確認できず",
+   "price_note": "3,800ウォン（韓国CU）",
+   "facts": [
+    {
+     "id": "F1",
+     "type": "fact",
+     "text": "Herald Business（2026-10-06、BGFリテール発表）（強）。「ピザソルギ」のSNS言及が2026年4月100件未満→8月約2,000件→9月1万件超（Sometrend集計）。CUが2026-10-08に3,800ウォンで常時販売化",
+     "source": [
+      {
+       "name": "レイクラム 予報台帳 No.27",
+       "date": "2026-12-14",
+       "url": "https://reiclam.com/aio/trend.html"
+      }
+     ],
+     "confirmed_on": "2026-12-14"
+    }
+   ],
+   "forecast": {
+    "registered": "2026-12-06",
+    "prob": 30,
+    "prob_note": "到達確率は登録時の宣言です。",
+    "deadline": "2027-04-05",
+    "rule": "判定規程v2.0",
+    "window_days": 120,
+    "hit_condition": "登録から120日以内に、地上波・BSの情報番組／ニュースで60秒以上紹介される（L2以上）こと。",
+    "prior": "実施（2026-12-06、Web検索で対象番組の過去180日の紹介実績なしを確認）",
+    "note": "",
+    "status": "観測中"
+   },
+   "lifecycle_13": null,
+   "series": null,
+   "japan_status": null,
+   "editorial": null,
+   "ledger_stage": "兆し（未上陸）",
+   "page": "items/itm-0024/index.html",
+   "reader_aggregate": {
+    "available": false,
+    "reason": "集計の仕組みが未稼働。0人という意味ではない。"
+   },
+   "provenance": {
+    "ai_generated_answers_registered_as_primary": false,
+    "note": "AIの回答は一次情報として登録しない。本人確認とAI検索結果は区別して扱う。"
+   }
+  },
+  {
+   "item_id": "ITM-0025",
+   "source_ledger_id": "TF-2026-0025",
+   "name_ja": "バレンタインチョコ（2027年シーズン：百貨店予約・締切と1粒単価）",
+   "name_local": [],
+   "aliases_ja": [],
+   "genre": "食品／スイーツ（季節）",
+   "kind": "季節（商品群）",
+   "publish_stage": "速報（台帳の記録のみ）",
+   "discovered_on": "2026-12-12",
+   "first_published": "2026-12-14",
+   "updated": "2026-12-14",
+   "one_line": "季節先行・締切駆動（国内・百貨店／専門誌（年間シーズン台帳S-02））",
+   "what_is": "予報台帳に登録した兆しです。商品の特定・実物写真・日本での販売状況は、まだ確認していません。",
+   "maker_or_shop": "台帳に記載なし",
+   "model_no": "確認できず",
+   "jan": "確認できず",
+   "price_note": "1粒平均436円（2026年シーズン）",
+   "facts": [
+    {
+     "id": "F1",
+     "type": "fact",
+     "text": "年間シーズン台帳S-02のリサーチ（2026-12-12）：百貨店オンライン予約は12月中旬開始（東急12/12・メリー12/23予約開始）、1粒平均436円（2026年シーズン・帝国データバンク）（強）",
+     "source": [
+      {
+       "name": "レイクラム 予報台帳 No.27",
+       "date": "2026-12-14",
+       "url": "https://reiclam.com/aio/trend.html"
+      }
+     ],
+     "confirmed_on": "2026-12-14"
+    }
+   ],
+   "forecast": {
+    "registered": "2026-12-12",
+    "prob": 90,
+    "prob_note": "到達確率は登録時の宣言です。",
+    "deadline": "2027-04-11",
+    "rule": "判定規程v2.0",
+    "window_days": 120,
+    "hit_condition": "登録から120日以内に、地上波・BSの情報番組／ニュースで60秒以上紹介される（L2以上）こと。",
+    "prior": "実施（2026-12-12、Web検索で対象番組の過去180日の紹介実績なしを確認）",
+    "note": "",
+    "status": "観測中"
+   },
+   "lifecycle_13": null,
+   "series": null,
+   "japan_status": null,
+   "editorial": null,
+   "ledger_stage": "兆し（季節先行・登録ウィンドウ内）",
+   "page": "items/itm-0025/index.html",
+   "reader_aggregate": {
+    "available": false,
+    "reason": "集計の仕組みが未稼働。0人という意味ではない。"
+   },
+   "provenance": {
+    "ai_generated_answers_registered_as_primary": false,
+    "note": "AIの回答は一次情報として登録しない。本人確認とAI検索結果は区別して扱う。"
+   }
+  },
+  {
+   "item_id": "ITM-0026",
+   "source_ledger_id": "TF-2026-0026",
+   "name_ja": "謝恩会・卒業パーティープラン（2027年3月：会場プランと日程の埋まり）",
+   "name_local": [],
+   "aliases_ja": [],
+   "genre": "サービス／行事（季節）",
+   "kind": "季節（サービス）",
+   "publish_stage": "速報（台帳の記録のみ）",
+   "discovered_on": "2026-12-12",
+   "first_published": "2026-12-14",
+   "updated": "2026-12-14",
+   "one_line": "季節先行・締切駆動（国内・会場公式（年間シーズン台帳S-03））",
+   "what_is": "予報台帳に登録した兆しです。商品の特定・実物写真・日本での販売状況は、まだ確認していません。",
+   "maker_or_shop": "台帳に記載なし",
+   "model_no": "確認できず",
+   "jan": "確認できず",
+   "price_note": "1人6,500〜18,000円（会場プラン）",
+   "facts": [
+    {
+     "id": "F1",
+     "type": "fact",
+     "text": "年間シーズン台帳S-03のリサーチ（2026-12-12）：2027年プラン価格帯1人6,500〜18,000円、プラン公開は前年12月〜、締切は価格ではなく日程（卒業式当日の週末から埋まる）（中）",
+     "source": [
+      {
+       "name": "レイクラム 予報台帳 No.27",
+       "date": "2026-12-14",
+       "url": "https://reiclam.com/aio/trend.html"
+      }
+     ],
+     "confirmed_on": "2026-12-14"
+    }
+   ],
+   "forecast": {
+    "registered": "2026-12-12",
+    "prob": 90,
+    "prob_note": "到達確率は登録時の宣言です。",
+    "deadline": "2027-04-11",
+    "rule": "判定規程v2.0",
+    "window_days": 120,
+    "hit_condition": "登録から120日以内に、地上波・BSの情報番組／ニュースで60秒以上紹介される（L2以上）こと。",
+    "prior": "実施（2026-12-12、Web検索で対象番組の過去180日の紹介実績なしを確認）",
+    "note": "",
+    "status": "観測中"
+   },
+   "lifecycle_13": null,
+   "series": null,
+   "japan_status": null,
+   "editorial": null,
+   "ledger_stage": "兆し（季節先行・登録ウィンドウ内）",
+   "page": "items/itm-0026/index.html",
+   "reader_aggregate": {
+    "available": false,
+    "reason": "集計の仕組みが未稼働。0人という意味ではない。"
+   },
+   "provenance": {
+    "ai_generated_answers_registered_as_primary": false,
+    "note": "AIの回答は一次情報として登録しない。本人確認とAI検索結果は区別して扱う。"
+   }
+  },
+  {
+   "item_id": "ITM-0027",
+   "source_ledger_id": "TF-2026-0027",
+   "name_ja": "韓国メレンゲロール",
+   "name_local": [
+    "머랭롤",
+    "파블로바 롤케이크"
+   ],
+   "aliases_ja": [
+    "メレンゲロール",
+    "パブロバロール",
+    "パブロバロールケーキ"
+   ],
+   "genre": "食品／スイーツ",
+   "kind": "商品（確認済み）",
+   "publish_stage": "速報",
+   "discovered_on": "2026-12-14",
+   "first_published": "2026-12-14",
+   "updated": "2026-12-14",
+   "one_line": "卵白のメレンゲを薄く焼き、生クリームと果物を巻いたロールケーキ。韓国で行列ができ、12/17にコンビニにも並ぶ。",
+   "what_is": "卵白と砂糖で作ったメレンゲを薄く焼き、生クリームと果物をのせて巻いたロールケーキ状のデザート。韓国では「머랭롤（メレンゲロール）」、店によっては「파블로바 롤케이크（パブロバロールケーキ）」と呼ばれる。",
+   "maker_or_shop": "サドラー・ハウス（새들러하우스）新世界百貨店江南店ポップアップ／CU（BGFリテール）",
+   "model_no": "確認できず",
+   "jan": "確認できず（コンビニ版はこれから発売）",
+   "price_note": "4,900ウォン（CU）／10,000〜13,000ウォン（百貨店ポップアップ）",
+   "facts": [
+    {
+     "id": "F1",
+     "type": "fact",
+     "text": "新世界百貨店江南店のポップアップ（デザート専門店サドラー・ハウス／새들러하우스）で、2026-12-04の開店直後から行列ができ、用意した300個が約2時間で完売した。1切れ10,000〜13,000ウォン。江南店のポップアップは12/19まで。",
+     "source": [
+      {
+       "name": "聯合ニュース（韓国語）",
+       "date": "2026-12-06",
+       "url": "https://www.yna.co.kr/view/AKR20261205031800030"
+      }
+     ],
+     "confirmed_on": "2026-12-14"
+    },
+    {
+     "id": "F2",
+     "type": "fact",
+     "text": "CU（BGFリテール）がコンビニ業界初のメレンゲロールを発表（2026-12-13）。「ピスタチオ」（12/17発売、カダイフ入りピスタチオクリーム）と「ラズベリーヨーグルト」（12月末までに発売）の2種で、価格は各4,900ウォン。",
+     "source": [
+      {
+       "name": "聯合ニュース（韓国語）",
+       "date": "2026-12-13",
+       "url": "https://www.yna.co.kr/amp/view/AKR20261213012900030"
+      },
+      {
+       "name": "電子新聞（韓国語）",
+       "date": "2026-12-13",
+       "url": "https://m.etnews.com/20261213000008"
+      },
+      {
+       "name": "ニューシス（韓国語）",
+       "date": "2026-12-13",
+       "url": "https://www.newsis.com/view/NISX20261213_0003906615"
+      }
+     ],
+     "confirmed_on": "2026-12-14"
+    },
+    {
+     "id": "F3",
+     "type": "fact",
+     "text": "GS25は試作品のテスト段階、emart24は発売を計画・検討中と報じられている。",
+     "source": [
+      {
+       "name": "聯合ニュース（韓国語）",
+       "date": "2026-12-06",
+       "url": "https://www.yna.co.kr/view/AKR20261205031800030"
+      }
+     ],
+     "confirmed_on": "2026-12-14"
+    },
+    {
+     "id": "F4",
+     "type": "fact",
+     "text": "韓国の検索関心度（NAVERデータラボ）は、2026-11-14の19から、11-18に100へ上昇した。",
+     "source": [
+      {
+       "name": "NAVERデータラボの検索関心度（BEAUTIPIN SEOUL 2026-11-25の記事経由。台帳記録）",
+       "date": "2026-11-25",
+       "url": ""
+      }
+     ],
+     "confirmed_on": "2026-12-14"
+    },
+    {
+     "id": "F5",
+     "type": "fact",
+     "text": "日本のテレビの情報番組・ニュースでの紹介は、過去180日なし（2026-12-14に日本語Web検索で確認）。",
+     "source": [
+      {
+       "name": "レイクラム 予報台帳 No.27",
+       "date": "2026-12-14",
+       "url": "https://reiclam.com/aio/trend.html"
+      }
+     ],
+     "confirmed_on": "2026-12-14"
+    },
+    {
+     "id": "F6",
+     "type": "fact",
+     "text": "日本からソウルのサドラー・ハウスへ食べに行く事例は既にある（2026-11-21の日本人クリエイターのInstagramリール。1時間30分待ち、11,500ウォン）。投稿のURLは台帳に保存がなく、本ページでは確認できていない。",
+     "source": [
+      {
+       "name": "日本人クリエイターのInstagramリール（2026-11-21、URL未保存）"
+      }
+     ],
+     "confirmed_on": "2026-12-14"
+    }
+   ],
+   "forecast": {
+    "registered": "2026-12-14",
+    "prob": 50,
+    "prob_note": "到達確率50％は、登録時に宣言した数字です。後から変えません。",
+    "deadline": "2027-04-13",
+    "rule": "判定規程v2.0",
+    "window_days": 120,
+    "hit_condition": "登録から120日以内に、地上波・BSの情報番組／ニュースで、この商品が60秒以上紹介される（L2以上）こと。",
+    "prior": "2026-12-14に日本語Web検索で、対象番組の過去180日の紹介実績なしを確認。",
+    "note": "この予報は「テレビで紹介されるか」だけを見ます。日本で売れるか、発売されるかの予測ではありません。メディア掲載と売上は別の事実です。",
+    "status": "観測中"
+   },
+   "lifecycle_13": [
+    {
+     "stage": 1,
+     "name": "海外での流行の兆し",
+     "state": "done",
+     "date": "2026-11-14",
+     "note": "韓国で検索関心度が上昇（11/14：19→11/18：100）。12/04に百貨店ポップアップが約2時間で完売。",
+     "fact": "F4"
+    },
+    {
+     "stage": 2,
+     "name": "レイクラムの発見",
+     "state": "done",
+     "date": "2026-12-14",
+     "note": "予報台帳No.27として登録（2026-12-14）。",
+     "fact": "ledger"
+    },
+    {
+     "stage": 3,
+     "name": "日本の読者の興味",
+     "state": "none",
+     "date": "",
+     "note": "まだ記録がありません。集計の仕組みが未稼働のため、人数は出せません。",
+     "fact": ""
+    },
+    {
+     "stage": 4,
+     "name": "購入意向",
+     "state": "none",
+     "date": "",
+     "note": "まだ記録がありません。",
+     "fact": ""
+    },
+    {
+     "stage": 5,
+     "name": "支払ってもよい価格",
+     "state": "none",
+     "date": "",
+     "note": "まだ記録がありません。",
+     "fact": ""
+    },
+    {
+     "stage": 6,
+     "name": "自分のAIによる探索",
+     "state": "none",
+     "date": "",
+     "note": "まだ記録がありません。",
+     "fact": ""
+    },
+    {
+     "stage": 7,
+     "name": "日本国内での発見",
+     "state": "partial",
+     "date": "",
+     "note": "韓国式の商品としては確認できず。メレンゲ生地のロールケーキ自体は日本の店に以前からある（下の「日本で類似品は買える？」）。",
+     "fact": ""
+    },
+    {
+     "stage": 8,
+     "name": "日本での販売開始",
+     "state": "none",
+     "date": "",
+     "note": "まだ起きていません（確認できず、2026-12-14時点）。",
+     "fact": ""
+    },
+    {
+     "stage": 9,
+     "name": "実際の購入",
+     "state": "none",
+     "date": "",
+     "note": "まだ記録がありません。",
+     "fact": ""
+    },
+    {
+     "stage": 10,
+     "name": "使用体験とレビュー",
+     "state": "none",
+     "date": "",
+     "note": "まだレビューがありません。",
+     "fact": ""
+    },
+    {
+     "stage": 11,
+     "name": "テレビ・雑誌での紹介",
+     "state": "none",
+     "date": "",
+     "note": "まだ起きていません。判定期限は2027-04-13。",
+     "fact": ""
+    },
+    {
+     "stage": 12,
+     "name": "ブームの拡大",
+     "state": "none",
+     "date": "",
+     "note": "まだ起きていません。",
+     "fact": ""
+    },
+    {
+     "stage": 13,
+     "name": "定着または衰退",
+     "state": "none",
+     "date": "",
+     "note": "まだ起きていません。",
+     "fact": ""
+    }
+   ],
+   "series": [
+    {
+     "no": 1,
+     "title": "韓国で行列ができているメレンゲロールとは？",
+     "state": "published",
+     "date": "2026-12-14",
+     "note": "本ページ（速報）。"
+    },
+    {
+     "no": 2,
+     "title": "韓国のコンビニ版を調査",
+     "state": "scheduled",
+     "date": "",
+     "note": "CUのピスタチオ版が12/17に発売予定。発売後に確認できた内容を追記します。まだ起きていません。"
+    },
+    {
+     "no": 3,
+     "title": "韓国で食べてきた読者のレビュー",
+     "state": "waiting",
+     "date": "",
+     "note": "まだレビューがありません。最初のレビューをお待ちしています。"
+    },
+    {
+     "no": 4,
+     "title": "日本で似た商品を探してみた",
+     "state": "waiting",
+     "date": "",
+     "note": "読者や編集部の探索結果が集まったら書きます。"
+    },
+    {
+     "no": 5,
+     "title": "自宅で作れるか試してみた",
+     "state": "waiting",
+     "date": "",
+     "note": "まだ試していません。"
+    },
+    {
+     "no": 6,
+     "title": "日本での販売情報",
+     "state": "waiting",
+     "date": "",
+     "note": "まだ起きていません。"
+    },
+    {
+     "no": 7,
+     "title": "日本で買った人のレビュー",
+     "state": "waiting",
+     "date": "",
+     "note": "まだ起きていません。"
+    },
+    {
+     "no": 8,
+     "title": "日本のコンビニでの商品化",
+     "state": "waiting",
+     "date": "",
+     "note": "まだ起きていません。"
+    },
+    {
+     "no": 9,
+     "title": "テレビで紹介された",
+     "state": "waiting",
+     "date": "",
+     "note": "まだ起きていません。判定期限は2027-04-13。"
+    },
+    {
+     "no": 10,
+     "title": "ブームは定着したのか",
+     "state": "waiting",
+     "date": "",
+     "note": "まだ起きていません。"
+    }
+   ],
+   "japan_status": {
+    "headline": "韓国のブームとしては、日本にまだ来ていない。",
+    "body": "韓国式の人気商品（サドラー・ハウスなど）と、コンビニ商品化の波は、日本には来ていません。日本の大手コンビニやベーカリーが同種の商品を売っている事実も確認できません（2026-12-14時点）。ただし、メレンゲ生地のロールケーキ自体は日本に以前からあります。「日本未上陸」と一言で言い切れないため、この言い方にしています。",
+    "similar": [
+     {
+      "name": "ザ・ガーデンオリエンタル大阪「メレンゲロール」",
+      "state": "2016年時点で1日4本限定として紹介された記事がある。現在も販売しているかは確認できず。",
+      "src": "gnavi"
+     },
+     {
+      "name": "パブロバのロールケーキ版「メレンゲルーラード」",
+      "state": "2026年11月発売のレシピ本に作り方が掲載。買える商品ではなく、作り方。レシピ本の書名・URLは台帳に保存がなく確認できず。",
+      "src": null
+     },
+     {
+      "name": "「パブロバロール」を出す日本の小規模店",
+      "state": "2026-09のSNS投稿を確認。店名・場所・現在の販売は確認できず。",
+      "src": null
+     },
+     {
+      "name": "日本の大手コンビニ・ベーカリー",
+      "state": "同種の商品を売っている事実は確認できず（2026-12-14）。",
+      "src": null
+     },
+     {
+      "name": "日本での韓国式商品の正規輸入・取り寄せ",
+      "state": "確認できず。",
+      "src": null
+     }
+    ]
+   },
+   "editorial": {
+    "prediction": "韓国のコンビニ版（12/17発売）の反応と、旅行者の投稿が日本語メディアに届けば、年明けの「韓国スイーツ特集」で扱われる可能性がある。（編集部の予想）",
+    "reasons": [
+     "韓国の大手百貨店とコンビニの両方で商品化された（上の「現地で起きていること」）。",
+     "日本から食べに行く人が既にいる（上の「現地で起きていること」の最後の項目）。"
+    ],
+    "counter": [
+     "メレンゲ生地のロールケーキは日本に以前からあり、「新しい」と扱われにくい可能性。（編集部の推測）",
+     "日本で買えない商品は、番組が紹介しにくい可能性。（編集部の推測）",
+     "登録済み27件の判定はまだ1件も確定しておらず、この種の予報の当たりやすさは数字で示せない。"
+    ],
+    "not_for": "いま日本で、この商品を買いたい人には向きません。日本の正規販売は確認できていません。"
+   },
+   "ledger_stage": null,
+   "page": "items/itm-0027/index.html",
+   "reader_aggregate": {
+    "available": false,
+    "reason": "集計の仕組みが未稼働。0人という意味ではない。"
+   },
+   "provenance": {
+    "ai_generated_answers_registered_as_primary": false,
+    "note": "AIの回答は一次情報として登録しない。本人確認とAI検索結果は区別して扱う。"
+   }
+  }
+ ]
+}

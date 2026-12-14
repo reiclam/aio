@@ -1,0 +1,278 @@
+{
+ "dataset": "予報（編集部）",
+ "source": "レイクラム予報台帳（正本・読み取り専用）",
+ "updated": "2026-12-14",
+ "rule": "判定規程v2.0",
+ "records": [
+  {
+   "forecast_id": "TF-2026-0001",
+   "item_id": "ITM-0001",
+   "registered": "2026-11-29",
+   "target": "バタートック（버터떡／バター餅）",
+   "evidence": "現地報道＋日本小売発売情報（強）",
+   "deadline": "2027-03-29",
+   "declared_probability_percent": null,
+   "status": "観測中"
+  },
+  {
+   "forecast_id": "TF-2026-0002",
+   "item_id": "ITM-0002",
+   "registered": "2026-11-29",
+   "target": "ダーティソーダ（Dirty Soda）",
+   "evidence": "米NRN報道（中）",
+   "deadline": "2027-03-29",
+   "declared_probability_percent": null,
+   "status": "観測中"
+  },
+  {
+   "forecast_id": "TF-2026-0003",
+   "item_id": "ITM-0003",
+   "registered": "2026-11-29",
+   "target": "プロテインソーダ（Protein Soda）",
+   "evidence": "Mintel分析（中）",
+   "deadline": "2027-03-29",
+   "declared_probability_percent": null,
+   "status": "観測中"
+  },
+  {
+   "forecast_id": "TF-2026-0004",
+   "item_id": "ITM-0004",
+   "registered": "2026-11-29",
+   "target": "ピックルボール",
+   "evidence": "日経トレンディ選出・報道（強）",
+   "deadline": "2027-03-29",
+   "declared_probability_percent": null,
+   "status": "観測中"
+  },
+  {
+   "forecast_id": "TF-2026-0005",
+   "item_id": "ITM-0005",
+   "registered": "2026-11-29",
+   "target": "Kビューティ美顔器（Medicube AGE-R等）",
+   "evidence": "米TikTok売上集計（中〜強）",
+   "deadline": "2027-03-29",
+   "declared_probability_percent": null,
+   "status": "観測中"
+  },
+  {
+   "forecast_id": "TF-2026-0006",
+   "item_id": "ITM-0006",
+   "registered": "2026-11-29",
+   "target": "バッグチャーム／백꾸",
+   "evidence": "FashionSeoul報道＋日経トレンディ1位（強）",
+   "deadline": "2027-03-29",
+   "declared_probability_percent": null,
+   "status": "観測中"
+  },
+  {
+   "forecast_id": "TF-2026-0007",
+   "item_id": "ITM-0007",
+   "registered": "2026-11-29",
+   "target": "ハンドキャスティングキット（Luna Bean等）",
+   "evidence": "TikTok Shop集計サイト値（中）",
+   "deadline": "2027-03-29",
+   "declared_probability_percent": null,
+   "status": "観測中"
+  },
+  {
+   "forecast_id": "TF-2026-0008",
+   "item_id": "ITM-0008",
+   "registered": "2026-11-29",
+   "target": "CHAGEE（覇王茶姫）",
+   "evidence": "公式発表・報道（強）",
+   "deadline": "2027-03-29",
+   "declared_probability_percent": null,
+   "status": "観測中"
+  },
+  {
+   "forecast_id": "TF-2026-0009",
+   "item_id": "ITM-0009",
+   "registered": "2026-11-29",
+   "target": "フルーツ餅（한정선 찹쌀떡）",
+   "evidence": "現地報道（中〜強）",
+   "deadline": "2027-03-29",
+   "declared_probability_percent": null,
+   "status": "観測中"
+  },
+  {
+   "forecast_id": "TF-2026-0010",
+   "item_id": "ITM-0010",
+   "registered": "2026-11-30",
+   "target": "凍らせグミ（얼먹젤리）",
+   "evidence": "GS25売上実績を伝える解説記事（中）",
+   "deadline": "2027-03-30",
+   "declared_probability_percent": null,
+   "status": "観測中"
+  },
+  {
+   "forecast_id": "TF-2026-0011",
+   "item_id": "ITM-0011",
+   "registered": "2026-11-30",
+   "target": "チョコバゲット（초코바게트）",
+   "evidence": "単一媒体紹介（弱〜中）",
+   "deadline": "2027-03-30",
+   "declared_probability_percent": null,
+   "status": "観測中"
+  },
+  {
+   "forecast_id": "TF-2026-0012",
+   "item_id": "ITM-0012",
+   "registered": "2026-11-30",
+   "target": "スクイーズ復活波（餃子・バター型等）",
+   "evidence": "集計まとめ＋日本語販売調査記事（中）",
+   "deadline": "2027-03-30",
+   "declared_probability_percent": null,
+   "status": "観測中"
+  },
+  {
+   "forecast_id": "TF-2026-0013",
+   "item_id": "ITM-0013",
+   "registered": "2026-12-01",
+   "target": "ゴディバ餅（고디바 모찌）",
+   "evidence": "韓国メディアまとめ（中）",
+   "deadline": "2027-03-31",
+   "declared_probability_percent": null,
+   "status": "観測中"
+  },
+  {
+   "forecast_id": "TF-2026-0014",
+   "item_id": "ITM-0014",
+   "registered": "2026-12-01",
+   "target": "スライス型アイパッチ（Fresh Slices）",
+   "evidence": "米メディア報道（中）",
+   "deadline": "2027-03-31",
+   "declared_probability_percent": null,
+   "status": "観測中"
+  },
+  {
+   "forecast_id": "TF-2026-0015",
+   "item_id": "ITM-0015",
+   "registered": "2026-12-01",
+   "target": "南大門スカーフ（한양사）",
+   "evidence": "中央日報報道（強）",
+   "deadline": "2027-03-31",
+   "declared_probability_percent": null,
+   "status": "観測中"
+  },
+  {
+   "forecast_id": "TF-2026-0016",
+   "item_id": "ITM-0016",
+   "registered": "2026-12-02",
+   "target": "맛피아 감자스틱（マッピア ポテトスティック）",
+   "evidence": "Wikitree／CU発表（強）",
+   "deadline": "2027-04-01",
+   "declared_probability_percent": null,
+   "status": "観測中"
+  },
+  {
+   "forecast_id": "TF-2026-0017",
+   "item_id": "ITM-0017",
+   "registered": "2026-12-02",
+   "target": "韓国コンビニ いちごサンド オープンラン",
+   "evidence": "個人ブログ型まとめ単一（中）",
+   "deadline": "2027-04-01",
+   "declared_probability_percent": null,
+   "status": "観測中"
+  },
+  {
+   "forecast_id": "TF-2026-0018",
+   "item_id": "ITM-0018",
+   "registered": "2026-12-02",
+   "target": "Amazonカートボックス仕組み変更（新・最安値表示）",
+   "evidence": "朝日新聞／公取委認定（強）",
+   "deadline": "2027-04-01",
+   "declared_probability_percent": null,
+   "status": "観測中"
+  },
+  {
+   "forecast_id": "TF-2026-0019",
+   "item_id": "ITM-0019",
+   "registered": "2026-12-02",
+   "target": "ノロウイルス家庭内対策（塩素系消毒の濃度）",
+   "evidence": "豊中市教委発表・FNN報道（強）",
+   "deadline": "2027-04-01",
+   "declared_probability_percent": null,
+   "status": "観測中"
+  },
+  {
+   "forecast_id": "TF-2026-0020",
+   "item_id": "ITM-0020",
+   "registered": "2026-12-03",
+   "target": "CU×MUZE オーディオブック・デザート（テキストヒップ）",
+   "evidence": "聯合ニュース／Newsis／Herald Business（2026-11-26、CU発表）（強）。先行事例GS25×ミヌムサは約40日160万個（中）",
+   "deadline": "2027-04-02",
+   "declared_probability_percent": 30,
+   "status": "観測中"
+  },
+  {
+   "forecast_id": "TF-2026-0021",
+   "item_id": "ITM-0021",
+   "registered": "2026-12-03",
+   "target": "米国スターバックス「ベアリスタ」2026年復刻＋サプライズボックス",
+   "evidence": "Citizen Times／Desert Sun／Inc.（2026-12-01）＋Bloomberg発日本語ニュース（中〜強）。復刻34.95ドル即完売、転売でセット最高225ドル",
+   "deadline": "2027-04-02",
+   "declared_probability_percent": 50,
+   "status": "観測中"
+  },
+  {
+   "forecast_id": "TF-2026-0022",
+   "item_id": "ITM-0022",
+   "registered": "2026-12-04",
+   "target": "米国トレーダージョーズ「ジュエルトーン・ミニトート」（2026年ホリデー版）",
+   "evidence": "RGJ／Secret Los Angeles（2026-12-01〜02）（中〜強）。ミニ2.99ドル4色・2026-12-02発売日に行列、過去ドロップは転売で最大1,000ドル超、米メディアが日本等でのお土産需要を明記",
+   "deadline": "2027-04-03",
+   "declared_probability_percent": 50,
+   "status": "観測中"
+  },
+  {
+   "forecast_id": "TF-2026-0023",
+   "item_id": "ITM-0023",
+   "registered": "2026-12-05",
+   "target": "米国Hapiko「Stickerbox」AI音声ステッカープリンター",
+   "evidence": "USA TODAY（2026-12-04）（強）。今秋2回完売・Best Toys of 2026で満点、TIME Best Inventions of 2026選出、9か月で13回完売・Spin Masterが5,120万ドルで買収（業界報道）",
+   "deadline": "2027-04-04",
+   "declared_probability_percent": 50,
+   "status": "観測中"
+  },
+  {
+   "forecast_id": "TF-2026-0024",
+   "item_id": "ITM-0024",
+   "registered": "2026-12-06",
+   "target": "韓国CU「ピザチョルピョン（ピザソルギ／餅ピザ）」",
+   "evidence": "Herald Business（2026-10-06、BGFリテール発表）（強）。「ピザソルギ」のSNS言及が2026年4月100件未満→8月約2,000件→9月1万件超（Sometrend集計）。CUが2026-10-08に3,800ウォンで常時販売化",
+   "deadline": "2027-04-05",
+   "declared_probability_percent": 30,
+   "status": "観測中"
+  },
+  {
+   "forecast_id": "TF-2026-0025",
+   "item_id": "ITM-0025",
+   "registered": "2026-12-12",
+   "target": "バレンタインチョコ（2027年シーズン：百貨店予約・締切と1粒単価）",
+   "evidence": "年間シーズン台帳S-02のリサーチ（2026-12-12）：百貨店オンライン予約は12月中旬開始（東急12/12・メリー12/23予約開始）、1粒平均436円（2026年シーズン・帝国データバンク）（強）",
+   "deadline": "2027-04-11",
+   "declared_probability_percent": 90,
+   "status": "観測中"
+  },
+  {
+   "forecast_id": "TF-2026-0026",
+   "item_id": "ITM-0026",
+   "registered": "2026-12-12",
+   "target": "謝恩会・卒業パーティープラン（2027年3月：会場プランと日程の埋まり）",
+   "evidence": "年間シーズン台帳S-03のリサーチ（2026-12-12）：2027年プラン価格帯1人6,500〜18,000円、プラン公開は前年12月〜、締切は価格ではなく日程（卒業式当日の週末から埋まる）（中）",
+   "deadline": "2027-04-11",
+   "declared_probability_percent": 90,
+   "status": "観測中"
+  },
+  {
+   "forecast_id": "TF-2026-0027",
+   "item_id": "ITM-0027",
+   "registered": "2026-12-14",
+   "target": "韓国メレンゲロール（머랭롤／パブロバロール）",
+   "evidence": "MK（2026-12-13、CU発表引用）（強）。新世界百貨店江南のポップアップで2026-12-04に300個が約2時間で完売、1切れ10,000〜13,000ウォン。CUが業界初のコンビニ版を2026-12-17にピスタチオ味で発売し月内に2種へ拡大、GS25・emart24も発売を計画・検討（MK）。NAVERデータラボで検索関心度が2026-11-14の19→11-18に100へ上昇（BEAUTIPIN SEOUL 2026-11-25）（中）",
+   "deadline": "2027-04-13",
+   "declared_probability_percent": 50,
+   "status": "観測中"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "item_id": "ITM-0010",
+ "source_ledger_id": "TF-2026-0010",
+ "name_ja": "凍らせグミ（얼먹젤리）",
+ "name_local": [],
+ "aliases_ja": [],
+ "genre": "食品",
+ "kind": "商品（商品単位の特定は未確認）",
+ "publish_stage": "速報（台帳の記録のみ）",
+ "discovered_on": "2026-11-30",
+ "first_published": "2026-12-14",
+ "updated": "2026-12-14",
+ "one_line": "売上急増・食べ方拡散（韓国）",
+ "what_is": "予報台帳に登録した兆しです。商品の特定・実物写真・日本での販売状況は、まだ確認していません。",
+ "maker_or_shop": "台帳に記載なし",
+ "model_no": "確認できず",
+ "jan": "確認できず",
+ "price_note": "",
+ "facts": [
+  {
+   "id": "F1",
+   "type": "fact",
+   "text": "GS25売上実績を伝える解説記事（中）",
+   "source": [
+    {
+     "name": "レイクラム 予報台帳 No.27",
+     "date": "2026-12-14",
+     "url": "https://reiclam.com/aio/trend.html"
+    }
+   ],
+   "confirmed_on": "2026-12-14"
+  }
+ ],
+ "forecast": {
+  "registered": "2026-11-30",
+  "prob": null,
+  "prob_note": "第0期の登録のため、到達確率の宣言はありません。後付けしません。",
+  "deadline": "2027-03-30",
+  "rule": "判定規程v2.0",
+  "window_days": 120,
+  "hit_condition": "登録から120日以内に、地上波・BSの情報番組／ニュースで60秒以上紹介される（L2以上）こと。",
+  "prior": "未実施（第0期）",
+  "note": "",
+  "status": "観測中"
+ },
+ "lifecycle_13": null,
+ "series": null,
+ "japan_status": null,
+ "editorial": null,
+ "ledger_stage": "未上陸",
+ "page": "items/itm-0010/index.html",
+ "reader_aggregate": {
+  "available": false,
+  "reason": "集計の仕組みが未稼働。0人という意味ではない。"
+ },
+ "provenance": {
+  "ai_generated_answers_registered_as_primary": false,
+  "note": "AIの回答は一次情報として登録しない。本人確認とAI検索結果は区別して扱う。"
+ }
+}

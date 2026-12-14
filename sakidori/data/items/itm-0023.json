@@ -1,0 +1,60 @@
+{
+ "item_id": "ITM-0023",
+ "source_ledger_id": "TF-2026-0023",
+ "name_ja": "米国Hapiko「Stickerbox」AI音声ステッカープリンター",
+ "name_local": [],
+ "aliases_ja": [],
+ "genre": "育児／雑貨／ガジェット",
+ "kind": "商品（商品単位の特定は未確認）",
+ "publish_stage": "速報（台帳の記録のみ）",
+ "discovered_on": "2026-12-05",
+ "first_published": "2026-12-14",
+ "updated": "2026-12-14",
+ "one_line": "完売・大手買収・受賞（米国SNS・メディア）",
+ "what_is": "予報台帳に登録した兆しです。商品の特定・実物写真・日本での販売状況は、まだ確認していません。",
+ "maker_or_shop": "台帳に記載なし",
+ "model_no": "確認できず",
+ "jan": "確認できず",
+ "price_note": "",
+ "facts": [
+  {
+   "id": "F1",
+   "type": "fact",
+   "text": "USA TODAY（2026-12-04）（強）。今秋2回完売・Best Toys of 2026で満点、TIME Best Inventions of 2026選出、9か月で13回完売・Spin Masterが5,120万ドルで買収（業界報道）",
+   "source": [
+    {
+     "name": "レイクラム 予報台帳 No.27",
+     "date": "2026-12-14",
+     "url": "https://reiclam.com/aio/trend.html"
+    }
+   ],
+   "confirmed_on": "2026-12-14"
+  }
+ ],
+ "forecast": {
+  "registered": "2026-12-05",
+  "prob": 50,
+  "prob_note": "到達確率は登録時の宣言です。",
+  "deadline": "2027-04-04",
+  "rule": "判定規程v2.0",
+  "window_days": 120,
+  "hit_condition": "登録から120日以内に、地上波・BSの情報番組／ニュースで60秒以上紹介される（L2以上）こと。",
+  "prior": "実施（2026-12-05、Web検索で対象番組の過去180日の紹介実績なしを確認）",
+  "note": "",
+  "status": "観測中"
+ },
+ "lifecycle_13": null,
+ "series": null,
+ "japan_status": null,
+ "editorial": null,
+ "ledger_stage": "上昇",
+ "page": "items/itm-0023/index.html",
+ "reader_aggregate": {
+  "available": false,
+  "reason": "集計の仕組みが未稼働。0人という意味ではない。"
+ },
+ "provenance": {
+  "ai_generated_answers_registered_as_primary": false,
+  "note": "AIの回答は一次情報として登録しない。本人確認とAI検索結果は区別して扱う。"
+ }
+}

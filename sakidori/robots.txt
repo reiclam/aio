@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /notebook/
+Disallow: /preview-only/
+Sitemap: https://reiclam.com/aio/sakidori/sitemap.xml
