@@ -1,4 +1,10 @@
 /* v2 見せ方の作り直し：赤（アクセント1色）＋黒＋白。角丸ゼロ。 */
+/* sakidori規定v1：アクセントは先取りの赤#B3001B、紙#FAF7F1、墨#4C473F。黄#FFD400は「今日」の印だけ */
+:root{--acc:#B3001B;--bg:#FAF7F1;--ink:#4C473F;--soft:#F1ECE1}
+header.top,.jump{background:var(--bg)}
+.btn.pri:hover{background:#8F0016}
+nav.gn a.home{color:var(--sub);font-weight:500;font-size:13px;margin-left:6px}
+.s.today::before{background:#FFD400;box-shadow:0 0 0 2px #FFD400}
 .preview-bar{padding:3px 14px}
 header.top .in{padding:10px 20px}
 .logo{display:flex;flex-direction:column;line-height:1.2}

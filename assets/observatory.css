@@ -1,5 +1,6 @@
 
-  :root {
+  html:has(body > .observatory){background:#FBF8EC;}
+  .observatory {
     --paper:#FBF8EC;
     --paper2:#F3EEDC;
     --ink:#17202B;
@@ -9,8 +10,8 @@
     --red:#C8102E;
     --line:#17202B;
   }
-  *{margin:0;padding:0;box-sizing:border-box;border-radius:0 !important;}
-  html{background:var(--paper);}
+  *{box-sizing:border-box;border-radius:0 !important;}
+  .observatory,.observatory *{margin:0;padding:0;}
   .observatory {
     font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;
     color:var(--ink);
@@ -171,37 +172,37 @@
 
   /* ── スマホ ─────────────────────────── */
   @media (max-width:760px){
-    .topbar{padding:7px 16px; font-size:11px;}
-    .topbar .r{display:none;}
-    .masthead{padding:18px 16px 14px; flex-direction:column; align-items:flex-start; gap:10px;}
-    .masthead .brand h1{font-size:38px;}
-    .masthead .dateline{text-align:left;}
-    .masthead .dateline .date{font-size:21px;}
-    .notice .tag{padding:9px 12px 9px 16px; font-size:13px;}
-    .notice p{padding:9px 16px 9px 12px; font-size:13.5px;}
-    .tile .label .en{display:none;}
-    .tile .label{font-size:12px; letter-spacing:.12em;}
-    .masthead .dateline .sub{font-size:12px; letter-spacing:.08em;}
-    .board{grid-template-columns:1fr 1fr;}
-    .tile{padding:15px 16px 13px; border-bottom:2px solid var(--line);}
-    .tile:nth-child(2n){border-right:none;}
-    .tile .big{font-size:54px;}
-    .tile .big .unit{font-size:22px;}
-    .tile .big .pre{font-size:32px;}
-    .tile .split .cell .v{font-size:38px;}
-    .sec-head{padding:22px 16px 0;}
-    .sec-head h2{font-size:20px;}
-    .sec-head .hint{display:none;}
-    .forecasts{grid-template-columns:1fr; margin:14px 16px 0;}
-    .fc{border-right:none; border-bottom:2px solid var(--line); display:grid; grid-template-columns:1fr auto; column-gap:14px;}
-    .fc:last-child{border-bottom:none;}
-    .fc h3{min-height:0;}
-    .fc .prob{border-top:none; margin-top:0; padding-top:0; text-align:right;}
-    .lower{grid-template-columns:1fr; margin:0 16px;}
-    .memo{padding:0 0 8px 0;}
-    .index-band{padding:20px 16px 22px;}
-    .index-band ul{grid-template-columns:1fr;}
-    footer{padding:14px 16px 20px; flex-direction:column; gap:4px;}
+    .observatory .topbar{padding:7px 16px; font-size:11px;}
+    .observatory .topbar .r{display:none;}
+    .observatory .masthead{padding:18px 16px 14px; flex-direction:column; align-items:flex-start; gap:10px;}
+    .observatory .masthead .brand h1{font-size:38px;}
+    .observatory .masthead .dateline{text-align:left;}
+    .observatory .masthead .dateline .date{font-size:21px;}
+    .observatory .notice .tag{padding:9px 12px 9px 16px; font-size:13px;}
+    .observatory .notice p{padding:9px 16px 9px 12px; font-size:13.5px;}
+    .observatory .tile .label .en{display:none;}
+    .observatory .tile .label{font-size:12px; letter-spacing:.12em;}
+    .observatory .masthead .dateline .sub{font-size:12px; letter-spacing:.08em;}
+    .observatory .board{grid-template-columns:1fr 1fr;}
+    .observatory .tile{padding:15px 16px 13px; border-bottom:2px solid var(--line);}
+    .observatory .tile:nth-child(2n){border-right:none;}
+    .observatory .tile .big{font-size:54px;}
+    .observatory .tile .big .unit{font-size:22px;}
+    .observatory .tile .big .pre{font-size:32px;}
+    .observatory .tile .split .cell .v{font-size:38px;}
+    .observatory .sec-head{padding:22px 16px 0;}
+    .observatory .sec-head h2{font-size:20px;}
+    .observatory .sec-head .hint{display:none;}
+    .observatory .forecasts{grid-template-columns:1fr; margin:14px 16px 0;}
+    .observatory .fc{border-right:none; border-bottom:2px solid var(--line); display:grid; grid-template-columns:1fr auto; column-gap:14px;}
+    .observatory .fc:last-child{border-bottom:none;}
+    .observatory .fc h3{min-height:0;}
+    .observatory .fc .prob{border-top:none; margin-top:0; padding-top:0; text-align:right;}
+    .observatory .lower{grid-template-columns:1fr; margin:0 16px;}
+    .observatory .memo{padding:0 0 8px 0;}
+    .observatory .index-band{padding:20px 16px 22px;}
+    .observatory .index-band ul{grid-template-columns:1fr;}
+    .observatory footer{padding:14px 16px 20px; flex-direction:column; gap:4px;}
   }
 
 
@@ -224,3 +225,33 @@
 .observatory .obs-foot { max-width: 820px; margin: 26px auto 0; padding: 18px 20px 34px; border-top: 2.5px solid var(--line); font-size: 13.5px; color: var(--ink-soft); line-height: 1.8; }
 .observatory .obs-foot a { color: var(--ink); }
 @media (max-width: 640px){ .observatory .article h1 { font-size: 26px; } .observatory .article h2 { font-size: 20px; } }
+
+/* ── 旗艦の旧ページ群へ「観測所の朝」を重ねる（body.aio-observatory）──────────
+   既存CSSの後に読み込む。色の規律（墨＋黄、赤は警報だけ）と題字・ボードを共有し、
+   既存のクラス・URL・アンカーIDは変えない。 */
+body.aio-observatory{--bg:#FBF8EC;--accent:#17202B;--accent2:#F3EEDC;--navy:#17202B;background:#FBF8EC;}
+body.aio-observatory header{border-bottom:3px solid #17202B;}
+body.aio-observatory .kicker{color:#3D4652;letter-spacing:.2em;border-bottom:3px solid #E3A008;display:inline-block;padding-bottom:2px;}
+body.aio-observatory:not(.obs-own) main h2{border-bottom:none;border-left:10px solid #E3A008;padding:0 0 0 14px;}
+body.aio-observatory .hero h1{letter-spacing:-.01em;}
+body.aio-observatory a{text-decoration-color:#E3A008;text-underline-offset:3px;}
+.observatory.obs-strip .masthead{border-bottom:6px solid var(--ink);}
+.observatory.obs-strip .masthead .brand .ttl{font-family:"Noto Serif JP","Hiragino Mincho ProN",serif;font-weight:900;font-size:30px;letter-spacing:.06em;line-height:1.1;}
+.observatory.obs-strip .masthead .brand .ttl .obs{color:var(--yellow-deep);}
+.observatory.obs-strip .masthead .dateline .date{font-size:22px;}
+.observatory.obs-board{max-width:1060px;margin:28px auto 0;}
+.observatory.obs-board .board{border:3px solid var(--ink);}
+.observatory.obs-board .tile:nth-child(4n){border-right:none;}
+.observatory.obs-board .board-note{font-size:13px;color:var(--ink-soft);margin-top:8px;font-weight:500;line-height:1.7;}
+.observatory.obs-board .notice{border:3px solid var(--ink);}
+@media (max-width:760px){
+  .observatory.obs-strip .masthead .brand .ttl{font-size:26px;}
+  .observatory.obs-strip .masthead{padding:14px 16px 12px;}
+  .observatory.obs-board{margin:20px 16px 0;}
+  .observatory.obs-board .tile .big{font-size:48px;white-space:nowrap;}
+  .observatory.obs-board .tile .big .pre{font-size:28px;}
+  .observatory.obs-board .tile:nth-child(4n){border-right:2px solid var(--line);}
+  .observatory.obs-board .tile:nth-child(2n){border-right:none;}
+}
+.observatory .tile .note{background:none;border:0;padding:0;margin-top:6px;color:var(--ink-soft);font-size:13.5px;}
+.observatory .tile .label{margin:0;}
