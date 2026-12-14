@@ -1,5 +1,5 @@
 {
- "build_version": "2026-12-15T04:28:09+09:00-157bca0236e9d338",
+ "build_version": "2026-12-15T05:27:24+09:00-a2e982360b00882b",
  "as_of": "2026-12-15",
  "note": "値は台帳・CSVの実集計のみ（generate.py が再集計）。単位が違うものを合算した総数は作らない。",
  "counts": {
@@ -50,6 +50,12 @@
    "unit": "件",
    "value": 0,
    "source": "forecast CSV の status 集計"
+  },
+  "hits": {
+   "label": "判定確定のうち当たった件数",
+   "unit": "件",
+   "value": 0,
+   "source": "forecast CSV の status 集計（status=hit）"
   },
   "arrival_rate_120d": {
    "label": "120日以内テレビ報道到達率",
