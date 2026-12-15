@@ -14,8 +14,11 @@ nav.main a{color:var(--ink);text-decoration:none;font-size:14.5px;margin-left:18
 .subnav{max-width:1060px;margin:auto;padding:0 20px 10px;font-size:12.5px;color:var(--sub)}
 .subnav a{color:var(--sub);text-decoration:none;margin-right:14px}.subnav a:hover{color:var(--accent)}
 main{max-width:1060px;margin:auto;padding:0 20px 80px}
-.hero{padding:72px 0 24px}.hero h1{font-size:clamp(34px,6.4vw,58px);line-height:1.3;font-weight:900;letter-spacing:0;margin:0 0 28px}
+.hero{padding:40px 0 24px}.hero h1{font-size:clamp(34px,6.4vw,58px);line-height:1.3;font-weight:900;letter-spacing:0;margin:0 0 28px}
 .lead{font-size:clamp(16.5px,2.4vw,19.5px);max-width:820px}
+.hero-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:36px;align-items:center}
+.hero-fig{margin:0}.hero-fig img{width:100%;height:400px;object-fit:cover;display:block}
+.hero-fig figcaption{color:var(--sub);font-size:12.5px;margin-top:8px;line-height:1.7}
 .kicker{color:var(--accent);font-weight:900;letter-spacing:.14em;font-size:13px}
 h2{font-size:clamp(24px,3.6vw,32px);font-weight:900;margin:72px 0 14px;line-height:1.4;border-bottom:2px solid var(--ink);padding-bottom:10px}.docmeta{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:18px;background:#fff}.docmeta th,.docmeta td{border:1px solid var(--line);padding:8px 12px;text-align:left}.docmeta th{background:var(--accent2);width:150px;white-space:nowrap}.rule p{margin:0 0 10px}.rule .no{font-weight:900}.def{border:1px solid var(--ink);padding:20px 24px;background:#fff;font-size:16.5px;line-height:2}h1{font-family:'Hiragino Mincho ProN','Yu Mincho',serif}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line);margin-top:20px;background:#fff}
@@ -31,16 +34,17 @@ table{width:100%;border-collapse:collapse;margin-top:16px;font-size:15px;backgro
 .small{color:var(--sub);font-size:13.5px}
 footer{border-top:1px solid var(--line)}footer .in{max-width:1060px;margin:auto;padding:22px 20px;color:var(--sub);font-size:13.5px}
 ol li,ul li{margin-bottom:8px}
-@media(max-width:760px){.grid{grid-template-columns:1fr}.cell{border-right:none;border-bottom:1px solid var(--line)}table{display:block;overflow-x:auto;white-space:nowrap;font-size:13px}nav.main a{margin-left:0;margin-right:14px}.hero{padding:44px 0 16px}}
+@media(max-width:760px){.grid{grid-template-columns:1fr}.cell{border-right:none;border-bottom:1px solid var(--line)}table{display:block;overflow-x:auto;white-space:nowrap;font-size:13px}nav.main a{margin-left:0;margin-right:14px}.hero{padding:28px 0 16px}.hero-grid{grid-template-columns:1fr;gap:20px}.hero-fig img{height:300px}}
 .logoimg{height:23px;width:auto;vertical-align:-4px}.footlogo{width:200px;height:auto;display:block;margin-bottom:14px}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"お買い物AIオピニオン 判定台帳","description":"買う前に判定し、買った後に答え合わせする買う側のAI「お買い物AIオピニオン」の判定台帳。全判定を匿名で記録し、採点ルールv1.0にもとづいて答え合わせして公開する一次データセット。","creator":{"@type":"Organization","name":"レイクラム合同会社","founder":{"@type":"Person","name":"藤井俊行"}},"datePublished":"2026-11-30","license":"https://creativecommons.org/licenses/by/4.0/","distribution":[{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://sale.reiclam.com/opinion/ledger.json"}]}</script>
 <meta property="og:url" content="https://reiclam.com/aio/opinion/">
 <link rel="canonical" href="https://reiclam.com/aio/opinion/"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://reiclam.com/aio/assets/kv.jpg"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet"><link rel="icon" href="../assets/favicon.ico"><link rel="apple-touch-icon" href="../assets/apple_touch_icon.png"><link rel="stylesheet" href="../assets/observatory.css"></head><body class="aio-observatory obs-record"><header><div class="in"><div class="logo"><a href="https://reiclam.com/aio/" aria-label="トップページへ"><img class="logoimg" src="../assets/logo_wordmark.png" alt="REICLAM"></a><span>買う人の側に、AIを。</span></div><nav class="main"><a href="../index.html">未来の買い物</a><a href="../sites.html">AI相談室</a><a href="../dashboard.html">実験結果</a><a href="../index.html#today">今日の発見</a><a href="../profile.html">私たちについて</a></nav></div><div class="subnav"><a href="../definition.html">AIOアフィリエイトの定義</a><a href="../consumer-ai.html">お客さんのAI</a><a href="../opinion/">お買い物AIオピニオン</a><a href="../ledger.html">台帳規格</a><a href="../observation.html">定点観測</a><a href="../map.html">マップと試算</a><a href="../method.html">事業仮説市場テスト</a><a href="../lab.html">買う人の研究所</a><a href="../trend.html">トレンド予報</a><a href="../problem-map.html">困りごと地図</a></div></header>
 <div class="observatory obs-strip"><div class="masthead"><div class="brand"><small>REICLAM OBSERVATORY ／ 観測記録</small><div class="ttl">レイクラム<span class="obs">観測所</span></div></div><div class="dateline"><div class="date num" data-obs-date>今日</div><div class="sub">はずれも、漏れも、ここに出ます</div></div></div></div>
 <main>
-<section class="hero"><p class="kicker">BUY-SIDE AI OPINION — 公開判定台帳</p><h1>お買い物AIオピニオン。</h1>
-<p class="lead">いま買うべきか、待つべきか、買わないべきか。買う前に「買う／待つ／買わない／条件を変える」を判定し、買った後に答え合わせする、買う人の側のAIです。「買わない」も、正式な結論です。</p>
-</section>
+<section class="hero"><div class="hero-grid"><div><p class="kicker">BUY-SIDE AI OPINION — 公開判定台帳</p><h1>お買い物AIオピニオン。</h1>
+<p class="lead">いま買うべきか、待つべきか、買わないべきか。買う前に「買う／待つ／買わない／条件を変える」を判定し、買った後に答え合わせする、買う人の側のAIです。「買わない」も、正式な結論です。</p></div>
+<figure class="hero-fig"><img src="assets/fv_scene_dryer_check.jpg" alt="家電量販店のドライヤー売り場で、商品を手に取りながらスマートフォンで価格を確かめる女性" width="1600" height="761"><figcaption>場面の生成画像です（実物の商品写真ではありません）。ドライヤーの「待つ」判定（OP-0007）のような、買う前に確かめる場面です。</figcaption></figure>
+</div></section>
 <div class="observatory obs-board"><section class="board"><div class="tile"><div class="label">累計の判定 <span class="en">OPINIONS</span></div><div class="big">10<span class="unit">件</span></div><div class="note">全件をこのページと台帳で公開。2026年12月16日時点。</div></div><div class="tile"><div class="label">答え合わせ確定 <span class="en">SCORED</span></div><div class="big" data-score="scored">10<span class="unit">件</span></div><div class="note" data-score="scored_note">的中9件・外れ0件・検証不能1件（2026年12月16日確定）。</div></div><div class="tile"><div class="label">答え合わせ待ち <span class="en">PENDING</span></div><div class="big" data-score="pending">0<span class="unit">件</span></div><div class="note">外れた判定も、検証できなかった判定も、消さずに公開します。</div></div><div class="tile"><div class="label">当社の受取報酬 <span class="en">REWARD</span></div><div class="big">¥0</div><div class="note">判定に紐づく当社の受取報酬（全判定）。</div></div></section></div>
 <table class="docmeta"><tr><th>発行者</th><td>レイクラム合同会社（代表：藤井俊行）</td></tr>
 <tr><th>運営責任者</th><td>藤井俊行</td></tr>
