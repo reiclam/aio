@@ -21,12 +21,12 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"本当にお得か・普段はいくらか｜買い物の予報","url":"https://reiclam.com/aio/yohou/nisebiki.html","numberOfItems":3,"itemListElement":[{"@type":"ListItem","position":1,"name":"牛乳石鹸「赤箱ビューティクリーム」","url":"https://reiclam.com/aio/yohou/nisebiki.html"},{"@type":"ListItem","position":2,"name":"明治 エッセル スーパーカップ 超バニラ＜冬＞","url":"https://reiclam.com/aio/yohou/nisebiki.html"},{"@type":"ListItem","position":3,"name":"ダイソー「パスワード管理ノート」","url":"https://reiclam.com/aio/yohou/nisebiki.html"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://reiclam.com/aio/yohou/"},{"@type":"ListItem","position":2,"name":"本当にお得か","item":"https://reiclam.com/aio/yohou/nisebiki.html"}]}</script>
 <link rel="manifest" href="manifest.json">
-<meta name="theme-color" content="#0a0f1f">
+<meta name="theme-color" content="#ffffff">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="買い物の予報">
-<script>(function(){try{var d=document.documentElement,t=localStorage.getItem('yohou-theme');if(t==='light'||t==='dark')d.setAttribute('data-theme',t);if(localStorage.getItem('yohou-motion')==='off')d.setAttribute('data-motion','off');}catch(e){}})();</script>
+<script>(function(){try{var d=document.documentElement,t=localStorage.getItem('yohou-theme');if(t==='light'||t==='dark')d.setAttribute('data-theme',t);else d.setAttribute('data-theme','light');if(localStorage.getItem('yohou-motion')==='off')d.setAttribute('data-motion','off');}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script>
 <style>
 * { margin:0; padding:0; box-sizing:border-box; border-radius:0!important;}
 :root{
@@ -449,7 +449,7 @@ footer{ border-top:6px solid var(--ink);}
 <p>まだ確定した実績は0件です。外れたら、外れたとここに書きます。漏らした件（予報しなかったのにテレビに出たもの）も、<a href="kekka.html">当たったか・外れたかのページ</a>で先に並べます。件数は毎日、観測のたびに増えます。</p>
 </section>
 <footer>
-<p><a href="index.html">トップ</a>｜<a href="urikire.html">テレビ売り切れ注意報（予報台帳）</a>｜<a href="neage.html">値上げ注意報</a>｜<a href="shuryo.html">販売終了注意報</a>｜<a href="kairi.html">定価よりいくら高いか</a>｜<a href="nisebiki.html">本当にお得か</a>｜<a href="teiki.html">定期購入（結局いくら払うか）</a>｜<a href="review.html">レビューの実測検証</a>｜<a href="timing.html">放送タイミング実測</a>｜<a href="gyakuhiki.html">さっきテレビで見たやつ</a>｜<a href="kekka.html">当たったか・外れたか</a>｜<a href="types.html">注意報の種類</a>｜<a href="kiroku.html">更新記録</a>｜<a href="backnumber/index.html">バックナンバー</a>｜<a href="rule.html">判定のルール</a>｜<a href="about.html">観測所について</a>｜<a href="business.html">会社の方へ</a></p>
+<p><a href="index.html">トップ</a>｜<a href="urikire.html">テレビ売り切れ注意報（予報台帳）</a>｜<a href="neage.html">値上げ注意報</a>｜<a href="shuryo.html">販売終了注意報</a>｜<a href="kairi.html">定価よりいくら高いか</a>｜<a href="handan.html">買うべきか・待つべきか</a>｜<a href="nisebiki.html">本当にお得か</a>｜<a href="teiki.html">定期購入（結局いくら払うか）</a>｜<a href="review.html">レビューの実測検証</a>｜<a href="timing.html">放送タイミング実測</a>｜<a href="gyakuhiki.html">さっきテレビで見たやつ</a>｜<a href="kekka.html">当たったか・外れたか</a>｜<a href="types.html">注意報の種類</a>｜<a href="kiroku.html">更新記録</a>｜<a href="backnumber/index.html">バックナンバー</a>｜<a href="rule.html">判定のルール</a>｜<a href="about.html">観測所について</a>｜<a href="business.html">会社の方へ</a></p>
 <p>見張り：気になる予報は、<a href="urikire.html">予報台帳</a>から個別ページを開いて「見張る」を押すと、放送が決まったとき・売り切れを実測したとき・答え合わせが出たときに知らせる対象になります。通知の許可は<a href="index.html">トップ</a>から。</p>
 <p>段階の表示：<span class="chip">注意報</span> 兆しを観測中　<span class="chip red">警報</span> 放送が確定したときだけ出します</p>
 <p>このサイトは個人情報を集めません。見張りはブラウザ通知とカレンダー購読だけです。情報は全員に同時公開し、先行販売はしません。</p>
@@ -465,7 +465,7 @@ footer{ border-top:6px solid var(--ink);}
   var root=document.documentElement;
   var mq=window.matchMedia?window.matchMedia('(prefers-reduced-motion: reduce)'):{matches:false};
   function motionOff(){return mq.matches||root.getAttribute('data-motion')==='off';}
-  function isLight(){var t=root.getAttribute('data-theme');if(t)return t==='light';return window.matchMedia&&false;}
+  function isLight(){var t=root.getAttribute('data-theme');if(t)return t==='light';return true;}
   /* --- ボタン */
   var bt=document.querySelector('[data-theme-toggle]'),bm=document.querySelector('[data-motion-toggle]');
   function syncBtns(){

@@ -77,7 +77,7 @@ footer { margin-top:20px; font-size:12px; color:var(--sub); text-align:center;}
 }
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q47YB1JE17"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-Q47YB1JE17',{anonymize_ip:true});</script>
-<script>(function(){try{var d=document.documentElement,t=localStorage.getItem('yohou-theme');if(t==='light'||t==='dark')d.setAttribute('data-theme',t);if(localStorage.getItem('yohou-motion')==='off')d.setAttribute('data-motion','off');}catch(e){}})();</script>
+<script>(function(){try{var d=document.documentElement,t=localStorage.getItem('yohou-theme');if(t==='light'||t==='dark')d.setAttribute('data-theme',t);else d.setAttribute('data-theme','light');if(localStorage.getItem('yohou-motion')==='off')d.setAttribute('data-motion','off');}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script>
 <style>
 * { margin:0; padding:0; box-sizing:border-box; border-radius:0!important;}
 :root{
@@ -629,7 +629,7 @@ footer{ border-top:6px solid var(--ink);}
   var root=document.documentElement;
   var mq=window.matchMedia?window.matchMedia('(prefers-reduced-motion: reduce)'):{matches:false};
   function motionOff(){return mq.matches||root.getAttribute('data-motion')==='off';}
-  function isLight(){var t=root.getAttribute('data-theme');if(t)return t==='light';return window.matchMedia&&false;}
+  function isLight(){var t=root.getAttribute('data-theme');if(t)return t==='light';return true;}
   /* --- ボタン */
   var bt=document.querySelector('[data-theme-toggle]'),bm=document.querySelector('[data-motion-toggle]');
   function syncBtns(){
