@@ -1,6 +1,6 @@
 {
- "build_version": "2026-12-16T20:25:53+09:00-442fa3a4741817df",
- "code_hash": "e247bef14f2633d0136df4d435d6786f8cfb7b6f9d05f84c8f2a4c9545dc7653",
+ "build_version": "2026-12-16T20:57:43+09:00-c65c29d35f1a0193",
+ "code_hash": "f2a58daede05d27b5627c45442143efd3b12f6b040d38c264e8bd91460aa2a40",
  "as_of": "2026-12-16",
  "note": "値は台帳・CSVの実集計のみ（generate.py が再集計）。単位が違うものを合算した総数は作らない。",
  "counts": {
@@ -250,6 +250,18 @@
    "unit": "件",
    "value": 0,
    "source": "broadcast_timing.md の完結予定リスト（状態が取得不能のもの）"
+  },
+  "queue_access_records": {
+   "label": "並ばずに買える経路の記録",
+   "unit": "件",
+   "value": 10,
+   "source": "queue_access_ledger.md の QA番号つき節を機械集計（公式に確認できる経路だけ。予約・抽選・整理券は未確認のものを含む）"
+  },
+  "resale_dates_confirmed": {
+   "label": "再販・再入荷の日付の公式確認",
+   "unit": "件",
+   "value": 0,
+   "source": "queue_access_ledger.md の再販・再入荷の公式確認記録（日付が公式に確認できたものだけ。0件の間は0件と出す）"
   },
   "passed_records": {
    "label": "見送り台帳の対照群",
