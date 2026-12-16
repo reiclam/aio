@@ -1,6 +1,6 @@
 {
- "build_version": "2026-12-17T05:22:28+09:00-1662d6f53cdd406a",
- "code_hash": "151d7163305073c4e21bb2a89be3e8ab757c34bc6dfd06be407515f24a177933",
+ "build_version": "2026-12-17T05:28:02+09:00-03d7aabea34093b4",
+ "code_hash": "75dd679e825b5d78bbfa2331d74e03af86de150b8e7d23af11db04d5311e7ffa",
  "as_of": "2026-12-17",
  "note": "値は台帳・CSVの実集計のみ（generate.py が再集計）。単位が違うものを合算した総数は作らない。",
  "counts": {
@@ -296,13 +296,13 @@
   "seasonal_researched": {
    "label": "シーズン対象のうちリサーチ済み（未登録）",
    "unit": "件",
-   "value": 40,
+   "value": 45,
    "source": "seasonal_ledger.md の状態欄にリサーチ済みを含む項目を機械集計"
   },
   "seasonal_unresearched": {
    "label": "シーズン対象のうち未リサーチ",
    "unit": "件",
-   "value": 10,
+   "value": 5,
    "source": "seasonal_ledger.md の状態欄が未リサーチの項目を機械集計"
   },
   "solved_l3_total": {
