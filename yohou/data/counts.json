@@ -1,5 +1,5 @@
 {
- "build_version": "2026-12-17T07:26:24+09:00-2c1ca7f29c8c4c10",
+ "build_version": "2026-12-17T08:28:36+09:00-1ea86b29317ffc88",
  "code_hash": "1d3e8966c0c0ebaf7e840dc5aac3ac89fba287f250f3d6b5761ec4ca0f151aad",
  "as_of": "2026-12-17",
  "note": "値は台帳・CSVの実集計のみ（generate.py が再集計）。単位が違うものを合算した総数は作らない。",
@@ -218,13 +218,13 @@
   "timing_records": {
    "label": "放送タイミングの実測",
    "unit": "件",
-   "value": 10,
+   "value": 9,
    "source": "broadcast_timing.md の記録セクション（価格・在庫の実記録があるものだけ）"
   },
   "timing_targets": {
    "label": "放送タイミングの観測対象",
    "unit": "件",
-   "value": 10,
+   "value": 9,
    "source": "broadcast_timing.md の対象セクション"
   },
   "timing_complete": {
