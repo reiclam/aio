@@ -2,7 +2,7 @@
  "dataset": "レイクラム トレンド予報台帳",
  "publisher": "レイクラム合同会社",
  "methodology_version": "2.0",
- "updated": "2026-12-14",
+ "updated": "2026-12-18",
  "license": "CC BY 4.0（出典明記）",
  "records": [
   {
@@ -580,7 +580,7 @@
    "category": "サービス／行事（季節）",
    "origin": "国内・会場公式（年間シーズン台帳S-03）",
    "signal_type": "季節先行・締切駆動",
-   "evidence_basis": "年間シーズン台帳S-03のリサーチ（2026-12-12）：2027年プラン価格帯1人6,500〜18,000円、締切は日程で決まる（中）",
+   "evidence_basis": "年間シーズン台帳S-03のリサーチ（2026-12-12）：2027年プラン価格帯1人6,500〜18,000円、締切は価格ではなく日程（中）",
    "stage_history": "兆し（季節先行・登録ウィンドウ内）",
    "deadline_date": "2027-04-11",
    "declared_probability_percent": 90,
@@ -610,6 +610,29 @@
    "reach_level": "",
    "evidence_grade": "",
    "late_broadcast_date": ""
+  },
+  {
+   "forecast_id": "TF-2026-0028",
+   "registered_date": "2026-12-18",
+   "target": "米国MultiPail（多機能5ガロンバケツ／Bucket 2）",
+   "category": "ガジェット／生活用品",
+   "origin": "米国SNS（Bluesky）・メディア",
+   "signal_type": "バイラル・完売",
+   "evidence_basis": "WIRED／Fast Company（2026-12-14〜15）（強）：Blueskyでトレンド1位・24,000超いいね、Amazon在庫（約2か月分）が2026-12-14正午までに完売",
+   "stage_history": "上昇（米国ネットメディアが拾い開始・日本未上陸）",
+   "deadline_date": "2027-04-17",
+   "declared_probability_percent": 30,
+   "registration_period": "第1期（判定規程v2.0）",
+   "prior_broadcast_check": "実施（2026-12-18、Web検索で対象番組の過去180日の紹介実績なしを確認）",
+   "status": "pending",
+   "status_label": "判定待ち",
+   "broadcast_date": null,
+   "broadcaster": null,
+   "program": null,
+   "reach_level": null,
+   "evidence_grade": null,
+   "late_broadcast_date": null,
+   "methodology_version": "2.0"
   }
  ]
 }
