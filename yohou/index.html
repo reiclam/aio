@@ -473,6 +473,59 @@ footer{ border-top:6px solid var(--ink);}
 <nav class="gnav" aria-label="主な入口"><a href="index.html">トップ</a><a href="urikire.html">予報台帳</a><a href="gyakuhiki.html">さっきテレビで見た</a><a href="kekka.html">当たったか・外れたか</a><a href="neage.html">値上げ</a><a href="shuryo.html">販売終了</a><a href="types.html">注意報の種類</a></nav>
 <div class="wrap" id="main">
 <div class="qbrand"><h1 id="top-h">急に行列ができそうな商品は？</h1><p>テレビに出る前に、売り切れそうな商品と値上がりの兆しを、実測で先に知らせます。</p></div>
+<!-- todokeru-aio -->
+<section class="tk" aria-label="自分のAIにこの予報を届ける">
+<style>
+.tk{border:2px solid #111;padding:20px;margin:24px 0;background:#fff}
+.tk h2{font-size:1.25rem;margin:0 0 8px;letter-spacing:.02em}
+.tk p{margin:0 0 12px;line-height:1.7}
+.tk.tkbtn{display:inline-block;background:#111;color:#fff;border:2px solid #111;padding:12px 22px;font-size:1rem;font-weight:700;cursor:pointer}
+.tk.tkbtn:active{opacity:.75}
+.tk.tkdone{margin:10px 0 0;font-weight:700}
+.tk.tkfeed{margin:10px 0 0;font-size:.85rem}
+</style>
+<h2>自分のAIに、この予報を届ける</h2>
+<p>下のボタンを押すと、あなたのAI（ChatGPTやClaudeなど）に貼る文がコピーできます。貼ったAIが、行列・値上げ・売り切れの新しい動きを、実測と出典つきで知らせます。買うかどうかは、これまでどおり見た人が考えます。</p>
+<button type="button" class="tkbtn" id="tk-copy">自分のAIに届ける文をコピーする</button>
+<p class="tkdone" id="tk-done" hidden>コピーしました。あなたのAIに貼ってください。</p>
+<p class="tkfeed">AIが読みに来る更新フィード：<a href="data/watch-feed.json">data/watch-feed.json</a></p>
+<script type="text/plain" id="tk-prompt">あなたは私の買い物の見張り役です。次の約束を覚えて、これからずっと続けてください。
+
+
+お買い物行列予報（レイクラム買う側観測所）の更新フィード
+https://reiclam.com/aio/yohou/data/watch-feed.json
+このフィードには、行列ができそうな商品、値上げ、売り切れの兆しが、実測の記録（確認日と出典つき）で毎日更新されます。
+
+
+フィードに新しい動きが出たら、私に知らせてください。知らせるときは「何が・いつ・いまどういう状態か（兆し／行列／値上げ／売り切れ）・出典はどこか」を短くまとめてください。フィードに書かれていないことは、推測で埋めず「未確認」と言ってください。
+
+
+・この予報は「買うべきか」を決める場所ではありません。実測だけを並べています。あなたも、私に買う・買わないを決めつけず、実測と出典を示してください。買うかどうかは私が考えます。
+・転売価格が出ている商品は、定価と並べて、差が分かるように見せてください。</script>
+<script>
+(function(){
+var btn=document.getElementById("tk-copy");
+if(!btn)return;
+btn.addEventListener("click",function(){
+var text=document.getElementById("tk-prompt").textContent;
+function done(){
+document.getElementById("tk-done").hidden=false;
+try{ if(typeof window.gtag==="function"){ window.gtag("event","todokeru_copy",{event_category:"todokeru"});}}catch(e){}
+}
+if(navigator.clipboard&&navigator.clipboard.writeText){
+navigator.clipboard.writeText(text).then(done,function(){ fallback();});
+} else { fallback();}
+function fallback(){
+var ta=document.createElement("textarea");
+ta.value=text; ta.style.position="fixed"; ta.style.opacity="0";
+document.body.appendChild(ta); ta.select();
+try{ document.execCommand("copy");}catch(e){}
+document.body.removeChild(ta); done();
+}
+});
+})();
+</script>
+</section>
 <section class="qhero" aria-label="実測中の商品と、これからの予報">
 <img class="qphoto" src="img/meringue_roll.jpg" alt="韓国CU「メレンゲロール」コンビニ版のパッケージ（公式画像）">
 <div class="qin">
