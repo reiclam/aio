@@ -1,5 +1,5 @@
 {
- "build_version": "2026-12-18T06:27:40+09:00-982a9cac7b7e5c9b",
+ "build_version": "2026-12-18T07:26:32+09:00-e351f525a8db504b",
  "code_hash": "d109bf72b84cfb8115c21c6bac978478eb9de72ac654a4d36fa25de7bd5fe307",
  "as_of": "2026-12-18",
  "note": "値は台帳・CSVの実集計のみ（generate.py が再集計）。単位が違うものを合算した総数は作らない。",
@@ -7,13 +7,13 @@
   "forecast_registered": {
    "label": "予報の登録",
    "unit": "件",
-   "value": 27,
+   "value": 28,
    "source": "aio-affiliate/site/data/trend_forecast.csv"
   },
   "forecast_prob_30": {
    "label": "予報のうち到達確率30%宣言",
    "unit": "件",
-   "value": 2,
+   "value": 3,
    "source": "trend_forecast.csv の declared_probability_percent を機械集計（登録時宣言・後から変更しない）"
   },
   "forecast_prob_50": {
@@ -37,7 +37,7 @@
   "forecast_prob_declared": {
    "label": "予報のうち到達確率宣言あり",
    "unit": "件",
-   "value": 8,
+   "value": 9,
    "source": "trend_forecast.csv の declared_probability_percent が空でないものを機械集計"
   },
   "forecast_prob_undeclared": {
@@ -104,7 +104,7 @@
   "price_hike_announcements": {
    "label": "値上げの公式発表",
    "unit": "発表",
-   "value": 10,
+   "value": 11,
    "source": "neage_shuryo_ledger.md"
   },
   "price_hike_pending": {

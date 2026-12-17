@@ -1,6 +1,16 @@
 {
- "generated_at": "2026-12-18T06:27:40+09:00",
+ "generated_at": "2026-12-18T07:26:32+09:00",
  "items": [
+  {
+   "id": "urikire-28",
+   "title": "米国MultiPail（多機能5ガロンバケツ／Bucket 2）",
+   "state": "sign",
+   "state_label": "上昇",
+   "updated_at": "2026-12-18",
+   "source_name": "WIRED／Fast Company（2026-12-14〜15）（強）：Blueskyでトレンド1位・24,000超い",
+   "source_url": "",
+   "url": "urikire.html#no28"
+  },
   {
    "id": "urikire-27",
    "title": "韓国メレンゲロール（머랭롤／パブロバロール）",
@@ -90,16 +100,6 @@
    "source_name": "豊中市教委発表・FNN報道（強）",
    "source_url": "",
    "url": "urikire.html#no19"
-  },
-  {
-   "id": "urikire-18",
-   "title": "Amazonカートボックス仕組み変更（新・最安値表示）",
-   "state": "sign",
-   "state_label": "兆し",
-   "updated_at": "2026-12-02",
-   "source_name": "朝日新聞／公取委認定（強）",
-   "source_url": "",
-   "url": "urikire.html#no18"
   }
  ],
  "note": "2026年12月18日時点の予報台帳の実データ（判定確定0件）。"
