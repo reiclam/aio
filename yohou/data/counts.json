@@ -1,7 +1,7 @@
 {
- "build_version": "2026-12-18T23:26:59+09:00-76cdada4c41a885a",
+ "build_version": "2026-12-19T00:27:18+09:00-a011ed8834478aa7",
  "code_hash": "d109bf72b84cfb8115c21c6bac978478eb9de72ac654a4d36fa25de7bd5fe307",
- "as_of": "2026-12-18",
+ "as_of": "2026-12-19",
  "note": "値は台帳・CSVの実集計のみ（generate.py が再集計）。単位が違うものを合算した総数は作らない。",
  "counts": {
   "forecast_registered": {
@@ -230,19 +230,19 @@
   "timing_complete": {
    "label": "放送タイミングの完結記録（売れる単位）",
    "unit": "件",
-   "value": 9,
+   "value": 10,
    "source": "broadcast_timing.md の完結予定リスト（状態が完結のものだけ。基準だけの仕掛かりとは混ぜない）"
   },
   "timing_convergence_filled": {
    "label": "完結記録のうち収束率（価格変化率・在庫消失割合）記入済み",
    "unit": "件",
-   "value": 9,
+   "value": 10,
    "source": "broadcast_timing.md の完結項目の収束率欄（「記録なし」でないものだけ。完結時の収束率記入必須化の充足を機械集計）"
   },
   "timing_in_progress": {
    "label": "放送タイミングの仕掛かり",
    "unit": "件",
-   "value": 1,
+   "value": 0,
    "source": "broadcast_timing.md の完結予定リスト（状態が仕掛かり・未完結のもの）"
   },
   "timing_unavailable": {
