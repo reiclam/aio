@@ -1,5 +1,5 @@
 {
- "build_version": "2026-12-19T02:31:57+09:00-854e7bfb4b835551",
+ "build_version": "2026-12-19T07:25:56+09:00-8a33bb7a58a0e2a5",
  "code_hash": "d109bf72b84cfb8115c21c6bac978478eb9de72ac654a4d36fa25de7bd5fe307",
  "as_of": "2026-12-19",
  "note": "値は台帳・CSVの実集計のみ（generate.py が再集計）。単位が違うものを合算した総数は作らない。",
@@ -7,13 +7,13 @@
   "forecast_registered": {
    "label": "予報の登録",
    "unit": "件",
-   "value": 28,
+   "value": 29,
    "source": "aio-affiliate/site/data/trend_forecast.csv"
   },
   "forecast_prob_30": {
    "label": "予報のうち到達確率30%宣言",
    "unit": "件",
-   "value": 3,
+   "value": 4,
    "source": "trend_forecast.csv の declared_probability_percent を機械集計（登録時宣言・後から変更しない）"
   },
   "forecast_prob_50": {
@@ -37,7 +37,7 @@
   "forecast_prob_declared": {
    "label": "予報のうち到達確率宣言あり",
    "unit": "件",
-   "value": 9,
+   "value": 10,
    "source": "trend_forecast.csv の declared_probability_percent が空でないものを機械集計"
   },
   "forecast_prob_undeclared": {
@@ -110,7 +110,7 @@
   "price_hike_pending": {
    "label": "値上げの公式確認待ち",
    "unit": "件",
-   "value": 0,
+   "value": 2,
    "source": "neage_shuryo_ledger.md の公式確認待ちリスト（捕捉日つき行を機械集計。正式な注意報の件数には数えない）"
   },
   "discontinued": {
