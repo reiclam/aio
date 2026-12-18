@@ -1,5 +1,5 @@
 {
- "build_version": "2026-12-18T19:28:41+09:00-23b0f3b6583d29ba",
+ "build_version": "2026-12-18T20:26:12+09:00-41b942ed4c2352e6",
  "code_hash": "d109bf72b84cfb8115c21c6bac978478eb9de72ac654a4d36fa25de7bd5fe307",
  "as_of": "2026-12-18",
  "note": "値は台帳・CSVの実集計のみ（generate.py が再集計）。単位が違うものを合算した総数は作らない。",
