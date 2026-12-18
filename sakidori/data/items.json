@@ -1,7 +1,7 @@
 {
  "dataset": "もう、買ったよ。（仮称）商品",
- "updated": "2026-12-18",
- "count": 27,
+ "updated": "2026-12-19",
+ "count": 29,
  "items": [
   {
    "item_id": "ITM-0001",
@@ -1912,6 +1912,126 @@
    },
    "ledger_stage": null,
    "page": "items/itm-0027/index.html",
+   "reader_aggregate": {
+    "available": false,
+    "reason": "集計の仕組みが未稼働。0人という意味ではない。"
+   },
+   "provenance": {
+    "ai_generated_answers_registered_as_primary": false,
+    "note": "AIの回答は一次情報として登録しない。本人確認とAI検索結果は区別して扱う。"
+   }
+  },
+  {
+   "item_id": "ITM-0028",
+   "source_ledger_id": "TF-2026-0028",
+   "name_ja": "米国MultiPail（多機能5ガロンバケツ／Bucket 2）",
+   "name_local": [],
+   "aliases_ja": [],
+   "genre": "ガジェット／生活用品",
+   "kind": "商品（商品単位の特定は未確認）",
+   "publish_stage": "速報（台帳の記録のみ）",
+   "discovered_on": "2026-12-18",
+   "first_published": "2026-12-14",
+   "updated": "2026-12-14",
+   "one_line": "バイラル・完売（米国SNS（Bluesky）・メディア）",
+   "what_is": "予報台帳に登録した兆しです。商品の特定・実物写真・日本での販売状況は、まだ確認していません。",
+   "maker_or_shop": "台帳に記載なし",
+   "model_no": "確認できず",
+   "jan": "確認できず",
+   "price_note": "",
+   "facts": [
+    {
+     "id": "F1",
+     "type": "fact",
+     "text": "WIRED／Fast Company（2026-12-14〜15）（強）。Blueskyで54秒デモがトレンド1位・24,000超いいね・4,600超リポスト、Amazon在庫（約2か月分）が2026-12-14正午までに完売。価格約13ドル（通常バケツ4ドル未満）",
+     "source": [
+      {
+       "name": "レイクラム 予報台帳 TF-2026-0028",
+       "date": "2026-12-18",
+       "url": "https://reiclam.com/aio/trend.html"
+      }
+     ],
+     "confirmed_on": "2026-12-18"
+    }
+   ],
+   "forecast": {
+    "registered": "2026-12-18",
+    "prob": 30,
+    "prob_note": "到達確率は登録時の宣言です。",
+    "deadline": "2027-04-17",
+    "rule": "判定規程v2.0",
+    "window_days": 120,
+    "hit_condition": "登録から120日以内に、地上波・BSの情報番組／ニュースで60秒以上紹介される（L2以上）こと。",
+    "prior": "実施（2026-12-18、Web検索で対象番組の過去180日の紹介実績なしを確認）",
+    "note": "",
+    "status": "観測中"
+   },
+   "lifecycle_13": null,
+   "series": null,
+   "japan_status": null,
+   "editorial": null,
+   "ledger_stage": "上昇（米国ネットメディアが拾い開始・日本未上陸）",
+   "page": "items/itm-0028/index.html",
+   "reader_aggregate": {
+    "available": false,
+    "reason": "集計の仕組みが未稼働。0人という意味ではない。"
+   },
+   "provenance": {
+    "ai_generated_answers_registered_as_primary": false,
+    "note": "AIの回答は一次情報として登録しない。本人確認とAI検索結果は区別して扱う。"
+   }
+  },
+  {
+   "item_id": "ITM-0029",
+   "source_ledger_id": "TF-2026-0029",
+   "name_ja": "韓国ロッテウェルフード「カンチョチョコホッパン（칸쵸 초코호빵／名前入りチョコ中華まん）」",
+   "name_local": [],
+   "aliases_ja": [],
+   "genre": "食品／スイーツ",
+   "kind": "商品（商品単位の特定は未確認）",
+   "publish_stage": "速報（台帳の記録のみ）",
+   "discovered_on": "2026-12-19",
+   "first_published": "2026-12-14",
+   "updated": "2026-12-14",
+   "one_line": "品切れ・緊急増産・検索急増（韓国SNS・メーカー発表）",
+   "what_is": "予報台帳に登録した兆しです。商品の特定・実物写真・日本での販売状況は、まだ確認していません。",
+   "maker_or_shop": "台帳に記載なし",
+   "model_no": "確認できず",
+   "jan": "確認できず",
+   "price_note": "",
+   "facts": [
+    {
+     "id": "F1",
+     "type": "fact",
+     "text": "聯合ニュース／Newsis（2026-12-09、ロッテウェルフード発表）（強）。2026-11-24出荷開始、当初1日300箱の生産計画に対し注文3,000箱（10倍）で品切れ・緊急増産、名前は300種→500種へ拡大。カンチョホッパン全体の販売は前年同期比+77％",
+     "source": [
+      {
+       "name": "レイクラム 予報台帳 TF-2026-0029",
+       "date": "2026-12-19",
+       "url": "https://reiclam.com/aio/trend.html"
+      }
+     ],
+     "confirmed_on": "2026-12-19"
+    }
+   ],
+   "forecast": {
+    "registered": "2026-12-19",
+    "prob": 30,
+    "prob_note": "到達確率は登録時の宣言です。",
+    "deadline": "2027-04-18",
+    "rule": "判定規程v2.0",
+    "window_days": 120,
+    "hit_condition": "登録から120日以内に、地上波・BSの情報番組／ニュースで60秒以上紹介される（L2以上）こと。",
+    "prior": "実施（2026-12-19、Web検索で対象番組の過去180日の紹介実績なしを確認）",
+    "note": "",
+    "status": "観測中"
+   },
+   "lifecycle_13": null,
+   "series": null,
+   "japan_status": null,
+   "editorial": null,
+   "ledger_stage": "兆し（未上陸）",
+   "page": "items/itm-0029/index.html",
    "reader_aggregate": {
     "available": false,
     "reason": "集計の仕組みが未稼働。0人という意味ではない。"
