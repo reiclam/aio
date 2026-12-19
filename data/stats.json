@@ -1,0 +1,35 @@
+{
+ "ai_citations": {
+  "label": "AI引用・推薦",
+  "source": "定点観測（2026-12-11 解約100問・300回答で0／12-13 20問・80回答で0／12-14 測り直し60回答で0／12-19 R-3判定でも出典引用0）",
+  "value": 0
+ },
+ "forecasts": {
+  "label": "トレンド予報の登録件数",
+  "source": "トレンド予報台帳 data/trend_forecast.csv（2026-12-19、29レコード）",
+  "value": 29
+ },
+ "helped_flagship": {
+  "label": "助けた人数（AIO旗艦）",
+  "source": "GA4 helped_action 累計1件（2026-11-28〜12-19、2026-12-20に再取得。発火は2026-12-15、テスト操作を含む可能性あり）",
+  "value": 1
+ },
+ "note": "旗艦の主要数字の正本（単一の出典）。index.html と dashboard.html の表示はこの値に一致させる。数字を取り直したら、まずこのファイルを更新し、check_stats_consistency.py で両ページの一致を確認してから公開する（2026-12-19、命令11で新設）。",
+ "problems": {
+  "label": "困りごと件数",
+  "source": "困りごと台帳（2026-12-19実測、dashboard記録）",
+  "value": 14
+ },
+ "reverse": {
+  "label": "テレビ到達の逆引き件数",
+  "source": "逆引き台帳（2026-12-19実測、dashboard記録）",
+  "value": 49
+ },
+ "sessions_flagship": {
+  "label": "訪問セッション（AIO旗艦のみ）",
+  "period": "2026-12-13〜19（7日間）",
+  "source": "GA4 property 567012502、2026-12-20に取得（session_start 65／sessions 65／ページビュー150）",
+  "value": 65
+ },
+ "updated": "2026-12-20"
+}
