@@ -1,5 +1,5 @@
 {
- "build_version": "2026-12-20T00:25:30+09:00-12cdb0bbb6baa5a7",
+ "build_version": "2026-12-20T07:25:31+09:00-2f3f888facf8fa78",
  "code_hash": "d109bf72b84cfb8115c21c6bac978478eb9de72ac654a4d36fa25de7bd5fe307",
  "as_of": "2026-12-20",
  "note": "値は台帳・CSVの実集計のみ（generate.py が再集計）。単位が違うものを合算した総数は作らない。",
@@ -116,7 +116,7 @@
   "discontinued": {
    "label": "販売終了の記録",
    "unit": "件",
-   "value": 6,
+   "value": 7,
    "source": "neage_shuryo_ledger.md"
   },
   "kairi_records": {
