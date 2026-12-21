@@ -297,6 +297,11 @@ body.aio-observatory a{text-decoration-color:#C96A00;text-underline-offset:3px;}
 .emap .emap-cell:hover{border-color:#8A94A0;}
 .emap .emap-cell.done{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:700;}
 .emap .emap-cell.sel{outline:2px solid #fff;outline-offset:1px;}
+.emap .sw.started{background:#7A4A12;border:1px solid var(--acc);}
+.emap .emap-theme.started{background:#161C22;border:1px solid var(--acc);color:#E9EDF1;grid-column:1/-1;}
+.emap .emap-theme.started .k{color:var(--acc);}
+.emap .emap-theme.started .d{color:#AEB7C2;}
+.emap .emap-cell.started{background:#2A2118;border:1px solid var(--acc);color:#fff;font-weight:700;}
 .emap .emap-detail{margin:16px 22px 0;border:1px solid var(--acc);background:#161C22;padding:14px 16px;}
 .emap .emap-detail b{font-size:15.5px;display:block;margin-bottom:6px;color:#fff;}
 .emap .emap-detail p{margin:0 0 6px;font-size:13px;line-height:1.85;color:#C6CED8;}

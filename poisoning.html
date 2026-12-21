@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AIが教えてくれた買い物サイト、それ本物ですか？ ― 偽サイト・ポイズニング特集｜REICLAM観測所</title><meta name="description" content="生成AIの答えに出てくる買い物サイトが、偽物だった。産経新聞2026年12月20日の報道（トレンドマイクロ調査：2026年1〜8月で少なくとも6,969件）をもとに、ポイズニングの仕組みと、買う人が自分で確かめる手順、レイクラムのAI照合の新しいテーマをまとめます。">
+<meta property="og:title" content="AIが教えてくれた買い物サイト、それ本物ですか？ ― 偽サイト・ポイズニング特集"><meta property="og:description" content="AIの答えに出る買い物サイトが偽物だった事例が、2026年1〜8月で少なくとも6,969件。仕組みと、自分で確かめる手順をまとめました。"><meta property="og:type" content="article"><meta property="og:image" content="https://reiclam.com/aio/assets/kv.jpg">
+<link rel="canonical" href="https://reiclam.com/aio/poisoning.html">
+<meta property="og:url" content="https://reiclam.com/aio/poisoning.html">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Q47YB1JE17"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-Q47YB1JE17',{anonymize_ip:true});function helped(b){if(window.gtag){gtag('event','helped_action',{site:'aio',action_type:b})}}</script>
+<link rel="stylesheet" href="assets/observatory.css">
+<style>
+.article{max-width:880px;margin:0 auto;padding:28px 28px 70px}
+.article h2{font-size:24px;font-weight:900;letter-spacing:.06em;border-left:10px solid var(--yellow-deep);padding-left:14px;margin:44px 0 14px;line-height:1.35}
+.article h3{font-size:17.5px;font-weight:900;margin:0 0 8px;line-height:1.5}
+.article p,.article li{font-size:15.5px;line-height:1.85}
+.article ul,.article ol{padding-left:1.4em;margin:10px 0}
+.article li{margin:6px 0}
+.summary-box{border:3px solid var(--line);background:#fff;padding:20px 22px;margin-top:6px}
+.summary-box .k{font-weight:900;letter-spacing:.2em;font-size:12.5px;color:var(--ink-soft);margin-bottom:8px}
+.summary-box .big{font-size:30px;font-weight:900;line-height:1.3}
+.summary-box .big .num{font-variant-numeric:tabular-nums lining-nums}
+.qbox{border:3px solid var(--line);background:#fff;padding:18px 20px;margin:16px 0}
+.qbox .src{font-size:13px;color:var(--ink-soft)}
+.stepbox{border:3px solid var(--line);background:#fff;padding:18px 20px;margin:16px 0}
+.stepbox .n{display:inline-block;background:var(--yellow);color:#fff;font-weight:900;padding:2px 10px;margin-bottom:8px;font-size:13px;letter-spacing:.1em}
+blockquote.voice{border-left:10px solid var(--yellow-deep);background:#fff;padding:16px 20px;margin:18px 0;font-size:16px;line-height:1.85}
+blockquote.voice .who{font-size:13px;color:var(--ink-soft);margin-top:8px}
+.srcbox{border:3px solid var(--line);background:var(--paper2);padding:16px 20px;margin:22px 0;font-size:14px;line-height:1.8}
+.obs-foot{border-top:3px solid var(--line);margin-top:48px;padding-top:16px;font-size:13px;color:var(--ink-soft)}
+@media(max-width:760px){.article{padding:20px 16px 60px}.summary-box .big{font-size:24px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "AIが教えてくれた買い物サイト、それ本物ですか？ ― 偽サイト・ポイズニング特集", "description": "生成AIの回答が偽ショッピングサイトへ誘導した事例の報道をもとに、ポイズニングの仕組みと買う人が自分で確かめる手順、レイクラムのAI照合の新しいテーマをまとめた特集。", "url": "https://reiclam.com/aio/poisoning.html", "datePublished": "2026-12-22", "author": {"@type": "Organization", "name": "レイクラム合同会社"}, "isBasedOn": "https://www.sankei.com/article/20261220-X4XDY25EIBMI3NB7NVRQV7PFDM/"}</script>
+</head><body>
+<div class="observatory">
+<div class="topbar"><div>買う前に見る、買い物の観測</div><div class="r">観測開始 2026年11月29日 ／ 毎朝、記録を更新します</div></div>
+<header class="masthead"><a class="brand" href="https://reiclam.com/aio/" aria-label="観測所トップへ"><small>REICLAM OBSERVATORY</small><h1 style="font-size:30px">レイクラム<span class="obs">観測所</span></h1></a><div class="dateline"><div class="date num">2026年12月22日（火）</div><div class="sub">特集：偽サイト・ポイズニング</div></div></header><nav class="gnav" aria-label="サイト内メニュー"><a href="https://reiclam.com/aio/">トップ</a><a href="https://reiclam.com/aio/answer-check.html">答え合わせ台帳</a><a href="https://reiclam.com/aio/observation.html">定点観測</a><a href="https://reiclam.com/aio/dashboard.html">実測ダッシュボード</a><a href="https://reiclam.com/aio/standard.html">あんしん診断基準</a><a href="https://reiclam.com/aio/subscription.html">解約・サブスク</a><a href="https://reiclam.com/aio/prompts-charge.html">覚えのない請求</a><a href="https://reiclam.com/aio/poisoning.html">偽サイト・ポイズニング</a><a href="https://reiclam.com/aio/lab.html">買う人の研究所</a><a href="https://reiclam.com/aio/yohou/">行列予報</a><a href="https://reiclam.com/aio/sakidori/">先取り</a></nav>
+<main class="article">
+<h2 style="border-left:none;padding-left:0;font-size:30px;line-height:1.4;margin-top:6px">AIが教えてくれた買い物サイト、それ本物ですか？</h2>
+<p>AIに「この商品を安く売っているサイトを教えて」と聞いたら、答えの中に偽物のショッピングサイトが混ざっていた。そういう事例が、いま増えています。AIの答えは便利です。でも、答えに出てきたサイトが本物かどうかは、別の話です。この特集では、新聞で報じられた事実と仕組み、そして買う人が自分の手で確かめる手順をまとめます。</p>
+
+<div class="summary-box">
+<div class="k">ニュースの要点</div>
+<div class="big">AIの答えが偽サイトへ誘導した事例 <span class="num">6,969</span>件</div>
+<p>トレンドマイクロが生成AIを分析した調査で、2026年1〜8月に確認された件数です。5月以降に急増しました。出典：産経新聞「汚染される検索結果、生成AIが偽ショッピングサイトに誘導　8月までで6千件超」（2026年12月20日）。</p>
+</div>
+
+<h2>何が起きたのか</h2>
+<p>産経新聞の2026年12月20日の記事によると、サイバーセキュリティー会社のトレンドマイクロが「チャットGPT」や「Gemini」といった生成AIを分析した結果、不適切なサイトに誘導される事例が今年1〜8月で少なくとも6,969件確認され、特に5月以降に急増していました。</p>
+<p>記事が挙げる例は、人気商品のシールの名前を挙げて「安く販売しているサイトを教えて」と尋ねた場面です。生成AIが示した回答の中に、偽のショッピングサイトのURLが含まれていました。大手のアパレルショップや百貨店の偽サイトが、回答として示されるケースもあったといいます。</p>
+<p>偽サイトで買い物をするために入力した個人情報やクレジットカード情報は、悪用される危険性が高いと記事は伝えています。AIに聞く買い物が日常になるほど、答えに出てくるサイトの真偽が、そのまま買い物の安全に直結します。</p>
+<div class="srcbox">出典：<a href="https://www.sankei.com/article/20261220-X4XDY25EIBMI3NB7NVRQV7PFDM/">産経新聞「汚染される検索結果、生成AIが偽ショッピングサイトに誘導　8月までで6千件超」</a>（2026年12月20日）。件数と手口はトレンドマイクロの調査として同記事が報じた内容です。</div>
+
+<h2>ポイズニングの仕組み</h2>
+<p>なぜAIは偽サイトを答えに混ぜてしまうのか。トレンドマイクロの担当者は、検索結果を不正に操作する攻撃「ポイズニング（汚染）」の影響を指摘しています。AIは答える前に検索エンジンなどで下調べをします。そのとき偽サイトが検索結果の上位に表示されていると、AIはそれを材料として回答に引用してしまいます。記事が伝える手口は、大きく3つです。</p>
+<div class="qbox"><h3>手口1：本物のサイトの中に偽ページを作る</h3><p>正規サイトを目に見えない形で改竄して、偽のショッピングページをサイト内に作成する手口です。住所（URL）の前半が本物でも、たどり着く先のページが偽物ということが起こります。</p></div>
+<div class="qbox"><h3>手口2：公式を装ったSNSやブログを大量に作る</h3><p>公式アカウントを装ったSNSやブログを多数作ったうえで、偽サイトと連携させる手口です。サイトとSNSが連携されていると、検索エンジンが「信用性が高い」と判断することがあるといいます。周りを固めることで、偽サイト本体が本物らしく見えるようになります。</p></div>
+<div class="qbox"><h3>手口3：大手サイトの検索欄を足場にする</h3><p>大手サイト内の検索機能に、詐欺グループの名前を「詐欺ではない」などの文言とともに大量に入力する手口です。その検索結果のページが検索エンジンに登録されると、信用性の高いサイトと「詐欺ではない」という言葉が結びつき、AIがその言葉を信じてしまいます。</p></div>
+<p>共通しているのは、AIそのものをだます前に、AIが材料にする検索結果の側を汚しておく点です。だからこそ、答えの真偽は「AIが言ったかどうか」では決まりません。材料になった情報源まで戻って確かめる必要があります。</p>
+
+<h2>買う人が自分で確かめる手順</h2>
+<p>調査を担当したトレンドマイクロの詐欺対策チーフアナリスト、本野賢一郎氏の言葉です。</p>
+<blockquote class="voice">「生成AIの回答をそのまま信じず、複数の情報源で検証することが重要だ」<div class="who">トレンドマイクロ 詐欺対策チーフアナリスト 本野賢一郎氏（産経新聞2026年12月20日の記事より）</div></blockquote>
+<p>記事の助言に沿って、買い物の場面で使える形に手順を並べます。</p>
+<div class="stepbox"><span class="n">手順 1</span><h3>AIの答えに出たサイトは、その場で買わない</h3><p>答えの中のリンクから直接買い物へ進まず、いったん止まります。公式アプリを使えば偽サイトを避けることができると、記事は伝えています。いつも使う公式の入り口（公式アプリ、公式サイト）から入り直すのが確実です。</p></div>
+<div class="stepbox"><span class="n">手順 2</span><h3>住所（URL）を目で確かめる</h3><p>公式サイトのドメインと、1文字でも違うものは別のサイトです。似せた綴りや、公式の名前を含む別のドメインに注意します。検索結果の上位に出ていることは、本物の証拠にはなりません。</p></div>
+<div class="stepbox"><span class="n">手順 3</span><h3>極端に安い価格と、急かす言葉で立ち止まる</h3><p>過度に安い価格や「限定セール」を強調するサイトには注意が必要だと、記事は伝えています。安さと急かし方が強いときほど、手順1と手順2に戻ります。</p></div>
+<div class="stepbox"><span class="n">手順 4</span><h3>複数の情報源で突き合わせる</h3><p>公式サイトの案内、メーカーや販売元の発表、公的な相談窓口の情報など、複数の情報源で同じことが言えるかを確かめます。1つの答えだけで決めないことが、専門家の助言の中心です。</p></div>
+<div class="stepbox"><span class="n">手順 5</span><h3>個人情報とカード情報は、確かめてから入れる</h3><p>偽サイトで入力した個人情報やクレジットカード情報が悪用される危険性が高いと、記事は伝えています。入力するのは、公式のサイトだと自分の目で確かめられたあとにします。</p></div>
+
+<h2>レイクラムのAI照合：新しいテーマ「偽サイト・ポイズニング」</h2>
+<p>レイクラム観測所の仕事は、AIの答えを公式出典と突き合わせる「AI照合」です。これまでの照合では、140の回答のうち132件が公式出典と一致し、正答率は94.3%でした。買い物の答えの多くは公式と合っています。それでも、公式と食い違う答えが混ざることを、私たちは実測で確かめてきました。食い違いの記録は<a href="https://reiclam.com/aio/answer-check.html">答え合わせ台帳</a>に公開しています。</p>
+<p>今回の報道を受けて、新しい照合テーマ「偽サイト・ポイズニング」をはじめます。やることは、これまでの照合と同じです。AIに買い物の相談をしたとき、答えに出てくる買い物サイトが本物の公式サイトかどうかを、公式の案内と突き合わせて記録します。結果は、この特集ページと答え合わせ台帳に、出典と確認日つきで順に足していきます。</p>
+<p>現時点で、このテーマについてレイクラムが実測した件数はまだありません。最初の実測が出た時点で、このページに日付と出典を添えて載せます。実測していない数字を、実測のように書くことはしません。</p>
+<p><a href="https://reiclam.com/aio/">観測所トップの困りごとマップへ</a>（新しいテーマは、マップに「照合をはじめたテーマ」として足してあります）</p>
+
+<div class="obs-foot">運営：レイクラム合同会社（REICLAM観測所）｜ <a href="https://reiclam.com/aio/">観測所トップへ</a> ｜ 公開日：2026年12月22日／出典の確認日：2026年12月22日</div>
+</main>
+</div>
+</body></html>
