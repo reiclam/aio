@@ -255,3 +255,5 @@ body.aio-observatory a{text-decoration-color:#E3A008;text-underline-offset:3px;}
 }
 .observatory .tile .note{background:none;border:0;padding:0;margin-top:6px;color:var(--ink-soft);font-size:13.5px;}
 .observatory .tile .label{margin:0;}
+
+.masthead a.brand{text-decoration:none;color:inherit;cursor:pointer;}
