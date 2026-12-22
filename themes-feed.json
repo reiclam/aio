@@ -1,29 +1,29 @@
 {
-  "feed": "レイクラム 買い物の不満テーマ一覧",
-  "description": "買い物の不満をテーマごとに観測し、AIの答えを公式出典と照合した記録と、場面別プロンプトを公開する一覧。テーマが増えるたびに、このファイルへ追加する。",
-  "updated": "2026-12-22",
-  "themes": [
-    {
-      "no": 1,
-      "theme": "解約・サブスク",
-      "title": "解約で困った時のAIプロンプト集",
-      "url": "https://reiclam.com/aio/answer-check.html",
-      "published": "2026-12-14"
-    },
-    {
-      "no": 2,
-      "theme": "覚えのない請求・身に覚えのない荷物",
-      "title": "覚えのない請求・身に覚えのない荷物で困った時のAIプロンプト集",
-      "url": "https://reiclam.com/aio/prompts-charge.html",
-      "published": "2026-12-17"
-    },
-    {
-      "no": 3,
-      "theme": "偽サイト・ポイズニング",
-      "title": "AIが教えてくれた買い物サイト、それ本物ですか？",
-      "url": "https://reiclam.com/aio/poisoning.html",
-      "published": "2026-12-22",
-      "status": "照合を開始したテーマ"
-    }
-  ]
+ "feed": "レイクラム 買い物の不満テーマ一覧",
+ "description": "買い物の不満をテーマごとに観測し、AIの答えを公式出典と照合した記録と、場面別プロンプトを公開する一覧。テーマが増えるたびに、このファイルへ追加する。",
+ "updated": "2026-12-22",
+ "themes": [
+  {
+   "no": 1,
+   "theme": "解約・サブスク",
+   "title": "解約で困った時のAIプロンプト集",
+   "url": "https://reiclam.com/aio/answer-check.html",
+   "published": "2026-12-14"
+  },
+  {
+   "no": 2,
+   "theme": "覚えのない請求・身に覚えのない荷物",
+   "title": "覚えのない請求・身に覚えのない荷物で困った時のAIプロンプト集",
+   "url": "https://reiclam.com/aio/prompts-charge.html",
+   "published": "2026-12-17"
+  },
+  {
+   "no": 3,
+   "theme": "偽サイト・ポイズニング",
+   "title": "AIが教えてくれた買い物サイト、それ本物ですか？",
+   "url": "https://reiclam.com/aio/poisoning.html",
+   "published": "2026-12-22",
+   "status": "危ない質問の台帳で公開中"
+  }
+ ]
 }
