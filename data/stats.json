@@ -17,8 +17,8 @@
  "note": "旗艦の主要数字の正本（単一の出典）。index.html と dashboard.html の表示はこの値に一致させる。数字を取り直したら、まずこのファイルを更新し、check_stats_consistency.py で両ページの一致を確認してから公開する（2026-12-19、命令11で新設）。",
  "problems": {
   "label": "困りごと件数",
-  "source": "困りごと台帳（2026-12-19実測、dashboard記録）",
-  "value": 14
+  "source": "困りごと台帳（2026-12-23実測、dashboard記録。AIO監-35で14→15へ修正済みの表示に一致）",
+  "value": 15
  },
  "reverse": {
   "label": "テレビ到達の逆引き件数",
@@ -27,9 +27,9 @@
  },
  "sessions_flagship": {
   "label": "訪問セッション（AIO旗艦のみ）",
-  "period": "2026-12-15〜21（7日間）",
-  "source": "GA4 property 567012502、2026-12-22に取得（session_start 53／ページビュー157）",
-  "value": 53
+  "period": "2026-12-16〜22（7日間）",
+  "source": "GA4 property 567012502、2026-12-23 11:24 JSTに取得（session_start 75／ページビュー172、dashboard表示と同値）",
+  "value": 75
  },
- "updated": "2026-12-22"
+ "updated": "2026-12-23"
 }
