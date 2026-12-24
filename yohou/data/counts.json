@@ -1,5 +1,5 @@
 {
- "build_version": "2026-12-25T04:28:47+09:00-591e98f878feccc1",
+ "build_version": "2026-12-25T07:26:08+09:00-34a522a275e77058",
  "code_hash": "5b3484b2f862f11131f31aa48c98c04ba7f5fd5175ee9089363d568fb4c75b3f",
  "as_of": "2026-12-25",
  "note": "値は台帳・CSVの実集計のみ（generate.py が再集計）。単位が違うものを合算した総数は作らない。",
@@ -110,7 +110,7 @@
   "price_hike_pending": {
    "label": "値上げの公式確認待ち",
    "unit": "件",
-   "value": 0,
+   "value": 1,
    "source": "neage_shuryo_ledger.md の公式確認待ちリスト（捕捉日つき行を機械集計。正式な注意報の件数には数えない）"
   },
   "discontinued": {
