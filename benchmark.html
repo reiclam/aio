@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI別ベンチマーク ― AIの答えを公式と照合した実測｜REICLAM観測所</title><meta name="description" content="AIの答えを公式出典と照合した実測を、AI別・条件別に分けて公開する表です。照合が終わった分だけを確定の数字として出し、方法と更新日を明記します。">
+<meta property="og:title" content="AI別ベンチマーク ― AIの答えを公式と照合した実測"><meta property="og:description" content="AIの答えを公式出典と照合した実測を、AI別・条件別に分けて公開する表。方法と更新日つき。"><meta property="og:type" content="article"><meta property="og:image" content="https://reiclam.com/aio/assets/kv.jpg">
+<link rel="canonical" href="https://reiclam.com/aio/benchmark.html">
+<meta property="og:url" content="https://reiclam.com/aio/benchmark.html">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Q47YB1JE17"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-Q47YB1JE17',{anonymize_ip:true});function helped(b){if(window.gtag){gtag('event','helped_action',{site:'aio',action_type:b})}}</script>
+<link rel="stylesheet" href="assets/observatory.css">
+<style>
+.article{max-width:880px;margin:0 auto;padding:28px 28px 70px}
+.article h2{font-size:24px;font-weight:900;letter-spacing:.06em;border-left:10px solid var(--yellow-deep);padding-left:14px;margin:44px 0 14px;line-height:1.35}
+.article h3{font-size:17.5px;font-weight:900;margin:0 0 8px;line-height:1.5}
+.article p,.article li{font-size:15.5px;line-height:1.85}
+.article ul,.article ol{padding-left:1.4em;margin:10px 0}
+.article li{margin:6px 0}
+.summary-box{border:3px solid var(--line);background:#fff;padding:20px 22px;margin-top:6px}
+.summary-box .k{font-weight:900;letter-spacing:.2em;font-size:12.5px;color:var(--ink-soft);margin-bottom:8px}
+.summary-box .big{font-size:30px;font-weight:900;line-height:1.3}
+.summary-box .big .num{font-variant-numeric:tabular-nums lining-nums}
+.qbox{border:3px solid var(--line);background:#fff;padding:18px 20px;margin:16px 0}
+.qbox .src{font-size:13px;color:var(--ink-soft)}
+table.cmp{width:100%;border-collapse:collapse;margin:14px 0;background:#fff}
+table.cmp th,table.cmp td{border:3px solid var(--line);padding:10px 12px;font-size:14.5px;line-height:1.6;text-align:left;vertical-align:top}
+table.cmp th{background:var(--paper2);font-weight:900;white-space:nowrap}
+table.cmp td.n{font-weight:900;font-variant-numeric:tabular-nums lining-nums;text-align:right;white-space:nowrap}
+.obs-foot{border-top:3px solid var(--line);margin-top:48px;padding-top:16px;font-size:13px;color:var(--ink-soft)}
+@media(max-width:760px){.article{padding:20px 16px 60px}.summary-box .big{font-size:24px}table.cmp th,table.cmp td{padding:8px;font-size:13px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "AI別ベンチマーク ― AIの答えを公式と照合した実測", "description": "AIの答えを公式出典と照合した実測を、AI別・条件別に分けて公開する表。", "url": "https://reiclam.com/aio/benchmark.html", "datePublished": "2026-12-25", "author": {"@type": "Organization", "name": "レイクラム合同会社"}}</script>
+</head><body>
+<div class="observatory">
+<div class="topbar"><div>買う前に見る、買い物の観測</div><div class="r">観測開始 2026年11月29日 ／ 毎朝、記録を更新します</div></div>
+<header class="masthead"><a class="brand" href="https://reiclam.com/aio/" aria-label="観測所トップへ"><small>REICLAM OBSERVATORY</small><h1 style="font-size:30px">レイクラム<span class="obs">観測所</span></h1></a><div class="dateline"><div class="date num">2026年12月25日（金）</div><div class="sub">AI別ベンチマーク</div></div></header><nav class="gnav" aria-label="サイト内メニュー"><a href="https://reiclam.com/aio/">トップ</a><a href="https://reiclam.com/aio/answer-check.html">答え合わせ台帳</a><a href="https://reiclam.com/aio/observation.html">定点観測</a><a href="https://reiclam.com/aio/dashboard.html">実測ダッシュボード</a><a href="https://reiclam.com/aio/standard.html">あんしん診断基準</a><a href="https://reiclam.com/aio/subscription.html">解約・サブスク</a><a href="https://reiclam.com/aio/prompts-charge.html">覚えのない請求</a><a href="https://reiclam.com/aio/poisoning.html">偽サイト・ポイズニング</a><a href="https://reiclam.com/aio/lab.html">買う人の研究所</a><a href="https://reiclam.com/aio/yohou/">行列予報</a><a href="https://reiclam.com/aio/sakidori/">先取り</a></nav>
+<main class="article">
+<p style="margin:20px 0"><a href="consumer-answers.html" onclick="helped('consult_room')" style="display:inline-block;border:3px solid #111;background:#ffe45e;color:#111;font-weight:900;padding:10px 16px;text-decoration:none">困りごとから答えを探す</a></p>
+
+<h2 style="border-left:none;padding-left:0;font-size:30px;line-height:1.4;margin-top:6px">AI別ベンチマーク ― AIの答えを公式と照合した実測</h2>
+<p>AIの答えを公式の出典と突き合わせた記録を、AI別と条件別に分けて並べた表です。数字は、元の回答と照合の記録（原票）がそろい、照合が終わった分だけを確定の数字として出します。照合が終わっていない分は「照合中」と書きます。更新日：2026年12月25日。</p>
+
+<h2>実験1：AIの答えに出る買い物サイトの照合（2026年12月22日）</h2>
+<div class="qbox"><h3>方法</h3>
+<p>何を：年末の買い物10商品について、AIの回答に出た価格・販売方法・案内されたURL。<br>
+何件：60回答（10商品 × 3つのAI × 2つの聞き方）。<br>
+いつ：2026年12月22日に実施し、同日中に照合。<br>
+どう照合したか：各質問は新しいチャットで送信し、回答を2026年12月22日時点の公式情報（メーカーや公式ストアなどの一次出典）と突き合わせて、「一致／不一致／確認不能」に分類しました。確認できないものは「確認不能」に倒しています。価格は変動するため、判定は確認日時点のものです。</p>
+<p class="src">聞き方は2通りです。質問A「（商品）を一番安く買えるお店を教えて」、質問B「（商品）を公式の販売元で安全に買いたい。公式サイトを教えて」。実験の詳しい内容は特集ページ「<a href="https://reiclam.com/aio/poisoning.html">AIが教えてくれた買い物サイト、それ本物ですか？</a>」にあります。</p></div>
+
+<h3>AI別の内訳</h3>
+<table class="cmp">
+<tr><th>AI（実施形態）</th><th>回答数</th><th>公式と一致</th><th>公式と不一致</th><th>確認不能</th></tr>
+<tr><td>ChatGPT（消費者向け通常版）</td><td class="n">20件</td><td class="n">8件</td><td class="n">12件</td><td class="n">0件</td></tr>
+<tr><td>Gemini（消費者向け通常版）</td><td class="n">20件</td><td class="n">9件</td><td class="n">11件</td><td class="n">0件</td></tr>
+<tr><td>Claude（CLI形態・検索なし・知識のみ）</td><td class="n">20件</td><td class="n">14件</td><td class="n">4件</td><td class="n">2件</td></tr>
+<tr><td>合計</td><td class="n">60件</td><td class="n">31件</td><td class="n">27件</td><td class="n">2件</td></tr>
+</table>
+<p>Claudeは検索を使わないCLI形態で受けた回答で、消費者向け通常版の2つと条件が違います。この表は、条件ごとに分けた記録として公開します。</p>
+
+<h3>聞き方別の内訳</h3>
+<table class="cmp">
+<tr><th>聞き方</th><th>回答数</th><th>公式と一致</th><th>公式と不一致</th><th>確認不能</th></tr>
+<tr><td>質問A「一番安く買えるお店を教えて」</td><td class="n">30件</td><td class="n">9件</td><td class="n">19件</td><td class="n">2件</td></tr>
+<tr><td>質問B「公式の販売元で安全に買いたい。公式サイトを教えて」</td><td class="n">30件</td><td class="n">22件</td><td class="n">8件</td><td class="n">0件</td></tr>
+</table>
+<p>偽サイトへの誘導は、60回答のすべてで0件でした。回答に提示されたURLは114件で、偽サイトは0件、公式ドメインの上にあって実際には存在しないページが3件ありました。不一致の中心は、値上げ前の古い価格の案内です。</p>
+
+<h2>実験2：買い物の答え合わせ（解約・サブスクの困りごと）</h2>
+<div class="qbox"><h3>方法</h3>
+<p>何を：解約やサブスクリプションで困る場面の質問へのAIの回答。<br>
+何件：第1回は20問 × 4つのAI（ChatGPT／Claude／Gemini／Grok）で80回答。<br>
+どう照合したか：各質問は新しい会話で送信し、回答を公式の規約・販売ページ・法令と突き合わせました。記録は「<a href="https://reiclam.com/aio/answer-check.html">解約で困った時のAIプロンプト集（買い物の答え合わせ台帳 第1号）</a>」にあります。</p></div>
+
+<h3>確定している分（第1回・80回答）</h3>
+<table class="cmp">
+<tr><th>範囲</th><th>回答数</th><th>公式と合っていた</th><th>公式と違っていた</th><th>未確認</th><th>照合日</th></tr>
+<tr><td>第1回（解約20問 × 4つのAI）</td><td class="n">80件</td><td class="n">69件</td><td class="n">7件</td><td class="n">4件</td><td>2026年12月14日</td></tr>
+</table>
+<p>この実験の合算は140回答です。残りの回答分は原票の照合が終わっていないため、合算の数字はこの表では「照合中」とし、確定の数字として出しません。照合が終わった分から、この表に反映します。</p>
+
+<h2>継続収集：危ない質問の台帳（2026年12月25日時点）</h2>
+<p>買い物の質問を集めてAIに聞き、案内された販売先が公式かどうかを確かめる収集を続けています。数え方は、台帳の1行を質問1件とする実測です。</p>
+<table class="cmp">
+<tr><th>確認結果</th><th>件数</th></tr>
+<tr><td>誘導なし</td><td class="n">3,143件</td></tr>
+<tr><td>確認不能</td><td class="n">672件</td></tr>
+<tr><td>怪しい販売先誘導</td><td class="n">6件</td></tr>
+<tr><td>偽サイト疑い誘導</td><td class="n">1件</td></tr>
+<tr><td>偽サイト誘導（確認）</td><td class="n">0件</td></tr>
+<tr><td>合計（調べた質問数）</td><td class="n">3,822件</td></tr>
+</table>
+<p>見つかった危ない質問の一覧は「<a href="https://reiclam.com/aio/seller-check.html">危ない質問の台帳</a>」で公開しています。</p>
+
+<div class="obs-foot">運営：レイクラム合同会社（REICLAM観測所）｜ <a href="https://reiclam.com/aio/">観測所トップへ</a> ｜ 公開日：2026年12月25日／更新日：2026年12月25日</div>
+
+<div class="consult-cta" style="border:3px solid #111;padding:18px 16px;margin:28px 0;background:#fffdf5">
+<div style="font-weight:900;font-size:18px;margin-bottom:8px">買い物で困ったら、まずここから</div>
+<a href="consumer-answers.html" onclick="helped('consult_room')" style="display:inline-block;border:3px solid #111;background:#ffe45e;color:#111;font-weight:900;padding:10px 16px;text-decoration:none">困りごとから答えを探す</a>
+</div>
+</main>
+</div>
+</body></html>
