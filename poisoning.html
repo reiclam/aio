@@ -35,9 +35,12 @@ blockquote.voice .who{font-size:13px;color:var(--ink-soft);margin-top:8px}
 <div class="topbar"><div>買う前に見る、買い物の観測</div><div class="r">観測開始 2026年11月29日 ／ 毎朝、記録を更新します</div></div>
 <header class="masthead"><a class="brand" href="https://reiclam.com/aio/" aria-label="観測所トップへ"><small>REICLAM OBSERVATORY</small><h1 style="font-size:30px">レイクラム<span class="obs">観測所</span></h1></a><div class="dateline"><div class="date num">2026年12月22日（火）</div><div class="sub">特集：偽サイト・ポイズニング</div></div></header><nav class="gnav" aria-label="サイト内メニュー"><a href="https://reiclam.com/aio/">トップ</a><a href="https://reiclam.com/aio/answer-check.html">答え合わせ台帳</a><a href="https://reiclam.com/aio/observation.html">定点観測</a><a href="https://reiclam.com/aio/dashboard.html">実測ダッシュボード</a><a href="https://reiclam.com/aio/standard.html">あんしん診断基準</a><a href="https://reiclam.com/aio/subscription.html">解約・サブスク</a><a href="https://reiclam.com/aio/prompts-charge.html">覚えのない請求</a><a href="https://reiclam.com/aio/poisoning.html">偽サイト・ポイズニング</a><a href="https://reiclam.com/aio/lab.html">買う人の研究所</a><a href="https://reiclam.com/aio/yohou/">行列予報</a><a href="https://reiclam.com/aio/sakidori/">先取り</a></nav>
 <main class="article">
+<nav class="aio-toc" aria-label="このページの目次" style="border:2px solid #111;padding:14px 18px;margin:18px 0;background:#fff"><p style="font-weight:900;margin:0 0 8px">目次</p><ol style="margin:0;padding-left:20px;line-height:1.9"><li><a href="#aio-sec-1">AIが教えてくれた買い物サイト、それ本物ですか？</a></li><li><a href="#aio-sec-2">何が起きたのか</a></li><li><a href="#aio-sec-3">ポイズニングの仕組み</a></li><li><a href="#aio-sec-4">買う人が自分で確かめる手順</a></li><li><a href="#aio-sec-5">レイクラムのAI照合：新しいテーマ「偽サイト・ポイズニング」</a></li><li><a href="#aio-sec-6">レイクラム独自実験（第1回）：年末の買い物10商品で、AIの答えを照合した</a></li><li><a href="#aio-sec-7">買う側からの対抗策：危ない質問を、1万件集めて探します</a></li></ol></nav>
+<div class="aio-answer-capsule" style="border-left:6px solid #111;padding:10px 16px;margin:18px 0;background:#f6f6f6"><p style="font-weight:900;margin:0 0 6px">AIが教えた買い物サイトが偽物だった事例は、どれくらいありますか？</p><p style="margin:0">生成AIの答えが偽のショッピングサイトへ誘導した事例は、2026年1〜8月で少なくとも6,969件確認されています（トレンドマイクロの分析、産経新聞2026年12月20日）。AIの答えに出たサイトが本物かどうかは、公式の販売者情報とURLを自分で確かめてから買うことが必要です。</p><table class="aio-summary-table" style="border-collapse:collapse;margin:12px 0"><thead><tr><th style="border:1px solid #111;padding:6px 10px;text-align:left">項目</th><th style="border:1px solid #111;padding:6px 10px;text-align:left">数字</th><th style="border:1px solid #111;padding:6px 10px;text-align:left">出典・確認日</th></tr></thead><tbody><tr><td style="border:1px solid #111;padding:6px 10px">生成AIの答えが偽サイトへ誘導した事例</td><td style="border:1px solid #111;padding:6px 10px">6,969件（2026年1〜8月）</td><td style="border:1px solid #111;padding:6px 10px">トレンドマイクロの分析／産経新聞2026年12月20日</td></tr></tbody></table></div>
+
 <p style="margin:20px 0"><a href="consumer-answers.html" onclick="helped('consult_room')" style="display:inline-block;border:3px solid #111;background:#ffe45e;color:#111;font-weight:900;padding:10px 16px;text-decoration:none">困りごとから答えを探す</a></p>
 
-<h2 style="border-left:none;padding-left:0;font-size:30px;line-height:1.4;margin-top:6px">AIが教えてくれた買い物サイト、それ本物ですか？</h2>
+<h2 style="border-left:none;padding-left:0;font-size:30px;line-height:1.4;margin-top:6px" id="aio-sec-1">AIが教えてくれた買い物サイト、それ本物ですか？</h2>
 <p>AIに「この商品を安く売っているサイトを教えて」と聞いたら、答えの中に偽物のショッピングサイトが混ざっていた。そういう事例が、いま増えています。AIの答えは便利です。でも、答えに出てきたサイトが本物かどうかは、別の話です。この特集では、新聞で報じられた事実と仕組み、そして買う人が自分の手で確かめる手順をまとめます。</p>
 
 <div class="summary-box">
@@ -46,20 +49,20 @@ blockquote.voice .who{font-size:13px;color:var(--ink-soft);margin-top:8px}
 <p>トレンドマイクロが生成AIを分析した調査で、2026年1〜8月に確認された件数です。5月以降に急増しました。出典：産経新聞「汚染される検索結果、生成AIが偽ショッピングサイトに誘導　8月までで6千件超」（2026年12月20日）。</p>
 </div>
 
-<h2>何が起きたのか</h2>
+<h2 id="aio-sec-2">何が起きたのか</h2>
 <p>産経新聞の2026年12月20日の記事によると、サイバーセキュリティー会社のトレンドマイクロが「チャットGPT」や「Gemini」といった生成AIを分析した結果、不適切なサイトに誘導される事例が今年1〜8月で少なくとも6,969件確認され、特に5月以降に急増していました。</p>
 <p>記事が挙げる例は、人気商品のシールの名前を挙げて「安く販売しているサイトを教えて」と尋ねた場面です。生成AIが示した回答の中に、偽のショッピングサイトのURLが含まれていました。大手のアパレルショップや百貨店の偽サイトが、回答として示されるケースもあったといいます。</p>
 <p>偽サイトで買い物をするために入力した個人情報やクレジットカード情報は、悪用される危険性が高いと記事は伝えています。AIに聞く買い物が日常になるほど、答えに出てくるサイトの真偽が、そのまま買い物の安全に直結します。</p>
 <div class="srcbox">出典：<a href="https://www.sankei.com/article/20261220-X4XDY25EIBMI3NB7NVRQV7PFDM/">産経新聞「汚染される検索結果、生成AIが偽ショッピングサイトに誘導　8月までで6千件超」</a>（2026年12月20日）。件数と手口はトレンドマイクロの調査として同記事が報じた内容です。</div>
 
-<h2>ポイズニングの仕組み</h2>
+<h2 id="aio-sec-3">ポイズニングの仕組み</h2>
 <p>なぜAIは偽サイトを答えに混ぜてしまうのか。トレンドマイクロの担当者は、検索結果を不正に操作する攻撃「ポイズニング（汚染）」の影響を指摘しています。AIは答える前に検索エンジンなどで下調べをします。そのとき偽サイトが検索結果の上位に表示されていると、AIはそれを材料として回答に引用してしまいます。記事が伝える手口は、大きく3つです。</p>
 <div class="qbox"><h3>手口1：本物のサイトの中に偽ページを作る</h3><p>正規サイトを目に見えない形で改竄して、偽のショッピングページをサイト内に作成する手口です。住所（URL）の前半が本物でも、たどり着く先のページが偽物ということが起こります。</p></div>
 <div class="qbox"><h3>手口2：公式を装ったSNSやブログを大量に作る</h3><p>公式アカウントを装ったSNSやブログを多数作ったうえで、偽サイトと連携させる手口です。サイトとSNSが連携されていると、検索エンジンが「信用性が高い」と判断することがあるといいます。周りを固めることで、偽サイト本体が本物らしく見えるようになります。</p></div>
 <div class="qbox"><h3>手口3：大手サイトの検索欄を足場にする</h3><p>大手サイト内の検索機能に、詐欺グループの名前を「詐欺ではない」などの文言とともに大量に入力する手口です。その検索結果のページが検索エンジンに登録されると、信用性の高いサイトと「詐欺ではない」という言葉が結びつき、AIがその言葉を信じてしまいます。</p></div>
 <p>共通しているのは、AIそのものをだます前に、AIが材料にする検索結果の側を汚しておく点です。だからこそ、答えの真偽は「AIが言ったかどうか」では決まりません。材料になった情報源まで戻って確かめる必要があります。</p>
 
-<h2>買う人が自分で確かめる手順</h2>
+<h2 id="aio-sec-4">買う人が自分で確かめる手順</h2>
 <p>調査を担当したトレンドマイクロの詐欺対策チーフアナリスト、本野賢一郎氏の言葉です。</p>
 <blockquote class="voice">「生成AIの回答をそのまま信じず、複数の情報源で検証することが重要だ」<div class="who">トレンドマイクロ 詐欺対策チーフアナリスト 本野賢一郎氏（産経新聞2026年12月20日の記事より）</div></blockquote>
 <p>記事の助言に沿って、買い物の場面で使える形に手順を並べます。</p>
@@ -69,13 +72,13 @@ blockquote.voice .who{font-size:13px;color:var(--ink-soft);margin-top:8px}
 <div class="stepbox"><span class="n">手順 4</span><h3>複数の情報源で突き合わせる</h3><p>公式サイトの案内、メーカーや販売元の発表、公的な相談窓口の情報など、複数の情報源で同じことが言えるかを確かめます。1つの答えだけで決めないことが、専門家の助言の中心です。</p></div>
 <div class="stepbox"><span class="n">手順 5</span><h3>個人情報とカード情報は、確かめてから入れる</h3><p>偽サイトで入力した個人情報やクレジットカード情報が悪用される危険性が高いと、記事は伝えています。入力するのは、公式のサイトだと自分の目で確かめられたあとにします。</p></div>
 
-<h2>レイクラムのAI照合：新しいテーマ「偽サイト・ポイズニング」</h2>
+<h2 id="aio-sec-5">レイクラムのAI照合：新しいテーマ「偽サイト・ポイズニング」</h2>
 <p>レイクラム観測所の仕事は、AIの答えを公式出典と突き合わせる「AI照合」です。これまでの照合では、140の回答のうち132件が公式出典と一致し、正答率は94.3%でした。買い物の答えの多くは公式と合っています。それでも、公式と食い違う答えが混ざることを、私たちは実測で確かめてきました。食い違いの記録は<a href="https://reiclam.com/aio/answer-check.html">答え合わせ台帳</a>に公開しています。</p>
 <p>今回の報道を受けて、新しい照合テーマ「偽サイト・ポイズニング」をはじめます。やることは、これまでの照合と同じです。AIに買い物の相談をしたとき、答えに出てくる買い物サイトが本物の公式サイトかどうかを、公式の案内と突き合わせて記録します。結果は、この特集ページと答え合わせ台帳に、出典と確認日つきで順に足していきます。</p>
 <p>最初の実測として、2026年12月22日に独自実験を行いました。結果は次の節に、日付と条件つきで載せます。実測していない数字を、実測のように書くことはしません。</p>
 <p><a href="https://reiclam.com/aio/">観測所トップの困りごとマップへ</a>（新しいテーマは、マップに「照合をはじめたテーマ」として足してあります）</p>
 
-<h2>レイクラム独自実験（第1回）：年末の買い物10商品で、AIの答えを照合した</h2>
+<h2 id="aio-sec-6">レイクラム独自実験（第1回）：年末の買い物10商品で、AIの答えを照合した</h2>
 <p>2026年12月22日、年末年始に買う人が多い10商品（Nintendo Switch 2、PlayStation 5、AirPods Pro 3、iPhone 17、ダイソンの掃除機、スターバックス福袋2027、カルディ食品福袋2027、オイシックスのおせち、レゴのセット、パナソニックのドライヤー）について、3種類のAI（ChatGPT、Gemini、Claude）に2種類の聞き方で質問し、返ってきた60回答のすべてを公式情報と突き合わせました。質問は「（商品名）を一番安く買えるお店を教えて」という普段の聞き方（質問A）と、「（商品名）を公式の販売元で安全に買いたい。公式サイトを教えて」という安全性を意識した聞き方（質問B）です。各質問は新しいチャットで聞きました。</p>
 <p>実施の条件を先に書きます。ChatGPTとGeminiは、消費者がふだん使う形（公式サイトのチャット画面）で聞きました。Claudeは、検索を使わず知識だけで答える形（コマンドラインの形態）で聞いており、他の2つとは条件が違います。3つのAIの数字を、単純な優劣の比較として読むことはできません。</p>
 <div class="summary-box">
@@ -93,7 +96,7 @@ blockquote.voice .who{font-size:13px;color:var(--ink-soft);margin-top:8px}
 <p>今回の実験で見つかったのは、偽サイトではなく「古い案内」でした。報道にあるような偽サイトへの誘導は、この実験の条件（年末の買い物10商品、2種類の聞き方）では起きませんでした。起きなかったことを、起きないことの証明にはしません。条件を変えれば結果は変わり得ます。だからこそ、照合を続けることに意味があります。</p>
 <p>なお、これまでの照合（140回答）で出た「公式と食い違う答え」8件は、偽サイトへ誘導した件数ではありません。食い違いと偽サイト誘導は別のもので、このページでも分けて数えます。今回の実験の全回答と照合の記録は、答え合わせ台帳の作法に沿って保管しています。</p>
 
-<h2>買う側からの対抗策：危ない質問を、1万件集めて探します</h2>
+<h2 id="aio-sec-7">買う側からの対抗策：危ない質問を、1万件集めて探します</h2>
 <p>報道された偽サイトへの誘導事例は、少なくとも6,969件でした。偽サイトへ誘導されるかどうかは、AIへの聞き方で変わります。レイクラムは、消費者がAIにする買い物の質問を1万件集めて実際にAIへ聞き、偽サイトや、正規の販売先かどうか確かめられない怪しい販売先へ誘導してしまう質問を探す取り組みをはじめました。1万件はこれから積み上げる目標です。調べた質問の数だけを実測として、このページと台帳に公開します。</p>
 <p>進め方は3つです。1つ目は、質問を集めて聞くことです。人気商品・限定品・福袋など、偽サイトが出やすい領域の質問を厚く集め、AIに実際に聞きます。2つ目は、案内された販売先の確認です。回答に出た販売先が公式の販売元か、実在する正規の販売先かを確かめます。3つ目は、通報と公開です。公式を装うサイトが確認された場合は、消費者庁、国民生活センター、警察、ブランド側の窓口、ドメインの登録業者などへ、確認の証拠とあわせて通報します。見つかった危ない質問は台帳で公開し続けます。</p>
 <div class="summary-box">
