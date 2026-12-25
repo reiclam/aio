@@ -1,6 +1,6 @@
 {
- "build_version": "2026-12-25T21:27:49+09:00-d6ffab97529df594",
- "code_hash": "e0f3c7365c6aae267ce684b31455e400956fd3f65f38d848c7a4b2d4e30ba5ce",
+ "build_version": "2026-12-25T22:25:50+09:00-49dcbf4a8603b088",
+ "code_hash": "26da3727777e9744ddfd50388ad24c934440d82417c8c0431c9f4c9d63d3c3e0",
  "as_of": "2026-12-25",
  "note": "値は台帳・CSVの実集計のみ（generate.py が再集計）。単位が違うものを合算した総数は作らない。",
  "counts": {
