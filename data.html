@@ -1,0 +1,89 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>データの入口｜レイクラム観測所</title><meta name="description" content="広告代理店・報道・メーカー・国のご担当者へ。AIの答えと公式出典を照合した台帳・指数・観測の一覧と、形式・時点・手に入れ方をまとめた入口です。">
+<meta property="og:title" content="データの入口｜レイクラム観測所"><meta property="og:description" content="AI照合の台帳・指数・定点観測・世界の動向など、公開しているデータの一覧と形式、時点、手に入れ方。"><meta property="og:type" content="website"><meta property="og:image" content="https://reiclam.com/aio/assets/kv.jpg">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Q47YB1JE17"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-Q47YB1JE17',{anonymize_ip:true});</script>
+<style>
+:root{--ink:#222222;--sub:#5a5852;--line:#e3e1db;--bg:#FAF9F6;--accent:#1746A2;--accent2:#F0F0ED}
+*{box-sizing:border-box;border-radius:0!important}
+body{margin:0;font-family:"Noto Sans JP",-apple-system,"Hiragino Kaku Gothic ProN",sans-serif;color:var(--ink);background:var(--bg);line-height:1.9}
+a{color:var(--accent)}
+header{border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:10}
+header .in{max-width:1060px;margin:auto;padding:14px 20px 10px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.logo{font-weight:900;letter-spacing:.14em;font-size:19px}.logo span{color:var(--accent);letter-spacing:.02em;font-size:12.5px;margin-left:10px;font-weight:700}
+nav.main a{color:var(--ink);text-decoration:none;font-size:14.5px;margin-left:18px;font-weight:700}nav.main a:hover{color:var(--accent)}
+.subnav{max-width:1060px;margin:auto;padding:0 20px 10px;font-size:12.5px;color:var(--sub)}
+.subnav a{color:var(--sub);text-decoration:none;margin-right:14px}.subnav a:hover{color:var(--accent)}
+main{max-width:1060px;margin:auto;padding:0 20px 80px}
+.hero{padding:72px 0 24px}.hero h1{font-size:clamp(34px,6.4vw,58px);line-height:1.3;font-weight:900;letter-spacing:0;margin:0 0 28px}
+.hero .mission{font-size:clamp(19px,3vw,24px);font-weight:900;color:var(--accent);margin:26px 0 6px}
+.hero .lines{font-size:clamp(17px,2.6vw,21px);line-height:2.1}
+.kicker{color:var(--accent);font-weight:900;letter-spacing:.14em;font-size:13px}
+h2{font-size:clamp(25px,4vw,34px);font-weight:900;margin:72px 0 14px;line-height:1.4}
+h3{font-size:19px;font-weight:900;margin:26px 0 8px}
+.big{font-size:clamp(30px,5vw,44px);font-weight:900;line-height:1.25}
+.lead{font-size:clamp(16.5px,2.4vw,19.5px);max-width:820px}
+.serif{font-family:"Hiragino Mincho ProN","Yu Mincho",serif}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line);margin-top:20px;background:#fff}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border:1px solid var(--line);margin-top:20px;background:#fff}
+.cell{padding:22px;border-right:1px solid var(--line)}.cell:last-child{border-right:none}
+.num{font-size:38px;font-weight:900;line-height:1.1;color:var(--ink)}.num small{font-size:16px}
+.label{color:var(--sub);font-size:13px}
+table{width:100%;border-collapse:collapse;margin-top:16px;font-size:15px;background:#fff}th,td{border:1px solid var(--line);padding:11px 13px;text-align:left;vertical-align:top}th{background:var(--accent2)}
+.card{border:1px solid var(--line);padding:24px;margin-top:20px;background:#fff}
+.note{background:var(--accent2);padding:18px 20px;margin-top:20px}
+.small{color:var(--sub);font-size:13.5px}.pr{border:1px solid var(--line);padding:10px 14px;font-size:13.5px;background:#fff}
+.btn{display:inline-block;background:var(--accent);color:#fff;padding:14px 28px;font-weight:900;text-decoration:none;margin:14px 10px 0 0}
+.btn2{display:inline-block;background:transparent;color:var(--accent);border:2px solid var(--accent);padding:12px 26px;font-weight:900;text-decoration:none;margin-top:14px}
+.rooms{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:22px}
+.room{border:1px solid var(--line);background:#fff;padding:24px}
+.room .q{font-size:19px;font-weight:900;line-height:1.55;margin:0 0 10px}
+.room .b{color:var(--sub);font-size:14.5px;margin:0 0 12px}
+.cycle{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line);margin-top:20px;background:#fff}
+.step{padding:20px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.step .n{color:var(--accent);font-weight:900;font-size:13px;letter-spacing:.1em}
+.step .t{font-weight:900;font-size:17px;margin:4px 0 6px}
+.step .d{color:var(--sub);font-size:13.5px}
+.disc{border-left:3px solid var(--accent);padding:4px 0 4px 18px;margin-top:26px}
+.disc .d{color:var(--accent);font-weight:900;font-size:13px;letter-spacing:.06em}
+.disc .t{font-weight:900;font-size:18px;margin:2px 0 4px}
+img.photo{width:100%;height:auto;display:block}
+footer{border-top:1px solid var(--line)}footer .in{max-width:1060px;margin:auto;padding:22px 20px;color:var(--sub);font-size:13.5px}
+ol li,ul li{margin-bottom:8px}
+@media(max-width:760px){.grid,.grid2,.rooms,.cycle{grid-template-columns:1fr}.cell{border-right:none;border-bottom:1px solid var(--line)}table{display:block;overflow-x:auto;white-space:nowrap;font-size:13px}nav.main a{margin-left:0;margin-right:14px}.hero{padding:44px 0 16px}}
+.logoimg{height:23px;width:auto;vertical-align:-4px}.footlogo{width:200px;height:auto;display:block;margin-bottom:14px}</style>
+<meta property="og:url" content="https://reiclam.com/aio/data.html">
+<link rel="canonical" href="https://reiclam.com/aio/data.html"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://reiclam.com/aio/assets/kv.jpg"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet"><link rel="icon" href="assets/favicon.ico"><link rel="apple-touch-icon" href="assets/apple_touch_icon.png"><link rel="stylesheet" href="assets/observatory.css"></head><body class="aio-observatory"><header><div class="in"><div class="logo"><a href="https://reiclam.com/aio/" aria-label="トップページへ"><img class="logoimg" src="assets/logo_wordmark.png" alt="REICLAM"></a><span>買う人の側に、AIを。</span></div><nav class="main"><a href="index.html">買う人の入口</a><a href="data.html">データの入口</a><a href="dashboard.html">実測の公開</a><a href="profile.html">私たちについて</a></nav></div><div class="subnav"><b>【データのナビ】</b><a href="data.html">データの入口</a><a href="answer-check.html">答え合わせ台帳</a><a href="benchmark.html">AI別ベンチマーク</a><a href="observation.html">定点観測</a><a href="world-trends.html">世界の動向</a><a href="ledger.html">台帳規格</a><a href="dashboard.html">実測の公開</a><b>【買う人のナビ】</b><a href="index.html">トップ</a><a href="problem-map.html">困りごとマップ</a><a href="consumer-answers.html">買う人の答え</a></div></header>
+<main>
+<section class="hero"><p class="kicker">Data — For Agencies, Press, Makers and Government</p><h1>データの入口</h1>
+<p class="lead">広告代理店・報道・メーカー・国のご担当者へ。レイクラム観測所は、AIの答えと公式の案内を照合した記録を、台帳・指数・観測の形で公開しています。このページは、そのデータの一覧と、形式、時点、手に入れ方をまとめた入口です。</p>
+<p class="small">買い物でお困りの一般の方は、<a href="index.html">買う人の入口（トップ）</a>へどうぞ。</p></section>
+
+<h2>公開しているデータの一覧</h2>
+<p>各データの「開く」から、そのまま中身を読めます。数字には、測った日と分母を一緒に書くのが観測所の決まりです。</p>
+<table><tr><th>データ</th><th>内容</th><th>形式</th><th>時点・更新</th><th>開く</th></tr>
+<tr><td><strong>答え合わせ台帳 第1号</strong></td><td>サブスク解約の困りごと20問について、AIの答えと公式出典を照合した記録。確認済みの答え20問を含む</td><td>HTML台帳（CC BY 4.0）</td><td>2026年12月14日公開・12月21日更新</td><td><a href="answer-check.html">台帳を開く</a></td></tr>
+<tr><td><strong>AI答え合わせ指数 第1号</strong></td><td>AIの答えが公式出典とどれだけ一致したかの指数。140回答中132件が一致（94.3%）</td><td>HTML（指数と内訳）</td><td>2026年12月19日発行</td><td><a href="answer-check.html">台帳とあわせて開く</a></td></tr>
+<tr><td><strong>AI別ベンチマーク</strong></td><td>AIごとに、買い物の答えの当たり外れを比べた実測</td><td>HTML</td><td>2026年12月25日時点</td><td><a href="benchmark.html">開く</a></td></tr>
+<tr><td><strong>定点観測</strong></td><td>同じ質問を週次で測り直す観測ログ。測れなかった分は「欠測」として残す</td><td>HTML</td><td>週次（直近は2026年12月21日）</td><td><a href="observation.html">開く</a></td></tr>
+<tr><td><strong>危ない質問の台帳</strong></td><td>AIへの買い物の質問を集める収集台帳。1行を質問1件とする実測</td><td>HTML</td><td>2026年12月25日更新・収集継続中</td><td><a href="seller-check.html">開く</a></td></tr>
+<tr><td><strong>偽サイト特集（ポイズニング照合）</strong></td><td>AIの答えに出てくる買い物サイトが本物かどうかを、公式の案内と突き合わせる照合の特集</td><td>HTML</td><td>2026年12月22日に照合開始</td><td><a href="poisoning.html">開く</a></td></tr>
+<tr><td><strong>トレンド予報台帳</strong></td><td>「120日以内にテレビで紹介されるか」の予報29件の台帳（2026年12月19日時点）</td><td>HTML／CSV／JSON</td><td>予報は登録制、判定は期限ごと</td><td><a href="trend.html">台帳</a>／<a href="data/trend_forecast.csv">CSV</a>／<a href="data/trend_forecast.json">JSON</a></td></tr>
+<tr><td><strong>テレビ到達の逆引き台帳</strong></td><td>放送49件を遡って調べた、兆しの捕捉と取りこぼしの記録</td><td>HTML／CSV</td><td>2026年12月時点</td><td><a href="reverse.html">台帳</a>／<a href="data/trend_reverse.csv">CSV</a></td></tr>
+<tr><td><strong>困りごと地図のデータ</strong></td><td>国の相談データと対照した、15分野の買い物の困りごと台帳</td><td>HTML／CSV</td><td>2026年12月2日時点の対照</td><td><a href="problem-map.html">地図</a>／<a href="data/problem_map.csv">CSV</a></td></tr>
+<tr><td><strong>世界の動向</strong></td><td>世界のエージェントコマース（AIに買い物を任せる仕組み）の変化の観測表</td><td>HTML</td><td>毎日の観測を月別アーカイブに整理（2026年1月分から）</td><td><a href="world-trends.html">開く</a></td></tr>
+<tr><td><strong>台帳規格 v1.0</strong></td><td>台帳の形式の仕様。テンプレートと記入サンプルつき</td><td>HTML／CSV（テンプレート・サンプル）</td><td>v1.0</td><td><a href="ledger.html">規格</a>／<a href="ledger_template.csv">テンプレート</a>／<a href="ledger_sample_konose.csv">サンプル</a></td></tr>
+<tr><td><strong>あんしん診断基準</strong></td><td>買い物の判定手順を、AIが読める形で書いた基準書</td><td>HTML／テキスト</td><td>第1弾 2026年12月11日・第2弾（通信）12月16日</td><td><a href="standard.html">基準</a>／<a href="standard.txt">テキスト版</a></td></tr>
+<tr><td><strong>実測の公開（ダッシュボード）</strong></td><td>観測の土台になる実測数字の公開。確認できていない数字は「未確認」と書く</td><td>HTML</td><td>2026年12月23日更新</td><td><a href="dashboard.html">開く</a></td></tr>
+<tr><td><strong>助けになったか実測</strong></td><td>「助かった数」という物差しの定義と、その実測</td><td>HTML</td><td>2026年12月13日</td><td><a href="helped-measurement.html">開く</a></td></tr>
+<tr><td><strong>更新フィード（テーマ）</strong></td><td>公開テーマの更新を、機械が読める形で配るフィード</td><td>JSON</td><td>随時</td><td><a href="themes-feed.json">開く</a></td></tr>
+</table>
+
+<h2>形式について</h2>
+<p>公開の基本はHTMLの台帳です。機械で処理したい方向けに、CSVとJSONで出しているデータもあります（トレンド予報台帳、逆引き台帳、困りごと地図、更新フィード）。台帳の並びと項目の仕様は<a href="ledger.html">台帳規格 v1.0</a>にまとめています。</p>
+
+<h2>手に入れ方・問い合わせ</h2>
+<p>上の公開分は、このサイトでそのまま開けます。答え合わせ台帳 第1号は CC BY 4.0 で公開しており、出典（レイクラム観測所と台帳のURL）を明記すれば引用できます。</p>
+<p>まとまった形式での提供や、特定のテーマでの照合のご相談は、条件を個別にご案内します。価格はまだ決まっていないため、このページには書きません。</p>
+<p><a class="btn" href="https://www.reiclam.com/pages/contact">事業・データのご相談（コーポレートの窓口）</a><a class="btn2" href="mailto:info@reiclam.com">メール：info@reiclam.com</a></p>
+<p class="small">取材のご依頼も、同じ窓口で受け付けています。媒体名と企画の概要を添えてお送りください。</p>
+</main><footer><div class="in"><img class="footlogo" src="assets/logo_main.png" alt="レイクラム合同会社">運営：レイクラム合同会社｜ <a href="privacy.html">個人情報について</a> ｜ このサイトは実践の記録です。予測は「試算」と明記し、実測と混ぜません。</div></footer><script src="assets/observatory-date.js" defer></script></body></html>
