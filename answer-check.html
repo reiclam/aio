@@ -130,6 +130,41 @@ details.record summary{font-size:18px;font-weight:900;cursor:pointer;padding:12p
 <p style="margin:0 0 12px">答え合わせの記録を読んで、自分の困りごとにも答えがほしい方へ。場面ごとに、公式の出典と照合した答えと、AIへの聞き方の型をまとめています。</p>
 <a href="consumer-answers.html" onclick="helped('consult_room')" style="display:inline-block;border:3px solid #111;background:#ffe45e;color:#111;font-weight:900;padding:10px 16px;text-decoration:none">困りごとから答えを探す</a>
 </div>
+<div class="decision-block" data-theme="subscription" style="border:3px solid #111;padding:18px 16px;margin:28px 0;background:#fff">
+<div style="font-weight:900;font-size:18px;margin-bottom:8px">読み終わって、判断は進みましたか？</div>
+<p style="margin:0 0 12px">このページを読んで、どうするか決まったら教えてください。「買わない」「まだ決めない」も、大事な決着です。申告は匿名で、件数だけを数えます。</p>
+<div data-step="1">
+<button type="button" class="dbtn" data-decision="buy" style="display:inline-block;border:3px solid #111;background:#fff;color:#111;font-weight:900;padding:10px 16px;margin:0 8px 8px 0;cursor:pointer">買うことにした</button>
+<button type="button" class="dbtn" data-decision="notbuy" style="display:inline-block;border:3px solid #111;background:#fff;color:#111;font-weight:900;padding:10px 16px;margin:0 8px 8px 0;cursor:pointer">買わないことにした</button>
+<button type="button" class="dbtn" data-decision="undecided" style="display:inline-block;border:3px solid #111;background:#fff;color:#111;font-weight:900;padding:10px 16px;margin:0 8px 8px 0;cursor:pointer">まだ決めていない</button>
+</div>
+<div data-step="2" hidden>
+<p style="margin:12px 0 8px;font-weight:700">何が判断を進めましたか？</p>
+<button type="button" class="dbtn" data-reason="total" style="display:inline-block;border:3px solid #111;background:#fff;color:#111;font-weight:900;padding:10px 16px;margin:0 8px 8px 0;cursor:pointer">総額が見えた</button>
+<button type="button" class="dbtn" data-reason="cancel_terms" style="display:inline-block;border:3px solid #111;background:#fff;color:#111;font-weight:900;padding:10px 16px;margin:0 8px 8px 0;cursor:pointer">解約条件が分かった</button>
+<button type="button" class="dbtn" data-reason="official" style="display:inline-block;border:3px solid #111;background:#fff;color:#111;font-weight:900;padding:10px 16px;margin:0 8px 8px 0;cursor:pointer">公式出典で確認できた</button>
+<button type="button" class="dbtn" data-reason="other" style="display:inline-block;border:3px solid #111;background:#fff;color:#111;font-weight:900;padding:10px 16px;margin:0 8px 8px 0;cursor:pointer">その他</button>
+</div>
+<div data-step="3" hidden>
+<p style="margin:12px 0 8px;font-weight:700">このページは、どうやって見つけましたか？</p>
+<button type="button" class="dbtn" data-found="search" style="display:inline-block;border:3px solid #111;background:#fff;color:#111;font-weight:900;padding:10px 16px;margin:0 8px 8px 0;cursor:pointer">検索で見つけた</button>
+<button type="button" class="dbtn" data-found="ai" style="display:inline-block;border:3px solid #111;background:#fff;color:#111;font-weight:900;padding:10px 16px;margin:0 8px 8px 0;cursor:pointer">AIに聞いた</button>
+<button type="button" class="dbtn" data-found="sns" style="display:inline-block;border:3px solid #111;background:#fff;color:#111;font-weight:900;padding:10px 16px;margin:0 8px 8px 0;cursor:pointer">SNSで見た</button>
+<button type="button" class="dbtn" data-found="other" style="display:inline-block;border:3px solid #111;background:#fff;color:#111;font-weight:900;padding:10px 16px;margin:0 8px 8px 0;cursor:pointer">その他</button>
+</div>
+<p data-done hidden style="margin:12px 0 0;font-weight:700">ありがとうございます。申告を記録しました。</p>
+</div>
+<script>
+(function(){
+  var block=document.querySelector('.decision-block[data-theme="subscription"]');
+  if(!block)return;
+  function fire(t){if(window.gtag){gtag('event','helped_action',{site:'aio',action_type:t,theme:'subscription'});}}
+  function mark(btn){btn.parentNode.querySelectorAll('.dbtn').forEach(function(b){b.style.background='#fff';});btn.style.background='#ffe45e';}
+  block.querySelectorAll('[data-decision]').forEach(function(b){b.addEventListener('click',function(){mark(b);fire('decision_'+b.getAttribute('data-decision'));block.querySelector('[data-step="2"]').hidden=false;});});
+  block.querySelectorAll('[data-reason]').forEach(function(b){b.addEventListener('click',function(){mark(b);fire('reason_'+b.getAttribute('data-reason'));block.querySelector('[data-step="3"]').hidden=false;});});
+  block.querySelectorAll('[data-found]').forEach(function(b){b.addEventListener('click',function(){mark(b);fire('found_'+b.getAttribute('data-found'));block.querySelector('[data-done]').hidden=false;});});
+})();
+</script>
 </main>
 </div>
 <script>

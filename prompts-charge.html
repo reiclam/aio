@@ -73,6 +73,41 @@ details.record summary{font-size:18px;font-weight:900;cursor:pointer;padding:12p
 <div class="qbox"><h3>他人宛ての荷物</h3><p class="ans">誤配の可能性がある。開けずに配送会社へ連絡して回収してもらう。自分宛ての送り付けとは扱いが違う。</p><p class="src">配送・公的案内と照合（2026-12-17確認）</p></div>
 <div class="qbox"><h3>相談先</h3><p class="ans">188は消費者ホットライン（消費生活センターへの案内）、#9110は警察相談専用電話。緊急のときは110。</p><p class="src">警察庁・消費者庁の案内と照合（2026-12-17確認）</p></div>
 
+<div class="decision-block" data-theme="charge" style="border:3px solid #111;padding:18px 16px;margin:28px 0;background:#fff">
+<div style="font-weight:900;font-size:18px;margin-bottom:8px">読み終わって、判断は進みましたか？</div>
+<p style="margin:0 0 12px">このページを読んで、どうするか決まったら教えてください。「買わない」「まだ決めない」も、大事な決着です。申告は匿名で、件数だけを数えます。</p>
+<div data-step="1">
+<button type="button" class="dbtn" data-decision="buy" style="display:inline-block;border:3px solid #111;background:#fff;color:#111;font-weight:900;padding:10px 16px;margin:0 8px 8px 0;cursor:pointer">買うことにした</button>
+<button type="button" class="dbtn" data-decision="notbuy" style="display:inline-block;border:3px solid #111;background:#fff;color:#111;font-weight:900;padding:10px 16px;margin:0 8px 8px 0;cursor:pointer">買わないことにした</button>
+<button type="button" class="dbtn" data-decision="undecided" style="display:inline-block;border:3px solid #111;background:#fff;color:#111;font-weight:900;padding:10px 16px;margin:0 8px 8px 0;cursor:pointer">まだ決めていない</button>
+</div>
+<div data-step="2" hidden>
+<p style="margin:12px 0 8px;font-weight:700">何が判断を進めましたか？</p>
+<button type="button" class="dbtn" data-reason="total" style="display:inline-block;border:3px solid #111;background:#fff;color:#111;font-weight:900;padding:10px 16px;margin:0 8px 8px 0;cursor:pointer">総額が見えた</button>
+<button type="button" class="dbtn" data-reason="cancel_terms" style="display:inline-block;border:3px solid #111;background:#fff;color:#111;font-weight:900;padding:10px 16px;margin:0 8px 8px 0;cursor:pointer">解約条件が分かった</button>
+<button type="button" class="dbtn" data-reason="official" style="display:inline-block;border:3px solid #111;background:#fff;color:#111;font-weight:900;padding:10px 16px;margin:0 8px 8px 0;cursor:pointer">公式出典で確認できた</button>
+<button type="button" class="dbtn" data-reason="other" style="display:inline-block;border:3px solid #111;background:#fff;color:#111;font-weight:900;padding:10px 16px;margin:0 8px 8px 0;cursor:pointer">その他</button>
+</div>
+<div data-step="3" hidden>
+<p style="margin:12px 0 8px;font-weight:700">このページは、どうやって見つけましたか？</p>
+<button type="button" class="dbtn" data-found="search" style="display:inline-block;border:3px solid #111;background:#fff;color:#111;font-weight:900;padding:10px 16px;margin:0 8px 8px 0;cursor:pointer">検索で見つけた</button>
+<button type="button" class="dbtn" data-found="ai" style="display:inline-block;border:3px solid #111;background:#fff;color:#111;font-weight:900;padding:10px 16px;margin:0 8px 8px 0;cursor:pointer">AIに聞いた</button>
+<button type="button" class="dbtn" data-found="sns" style="display:inline-block;border:3px solid #111;background:#fff;color:#111;font-weight:900;padding:10px 16px;margin:0 8px 8px 0;cursor:pointer">SNSで見た</button>
+<button type="button" class="dbtn" data-found="other" style="display:inline-block;border:3px solid #111;background:#fff;color:#111;font-weight:900;padding:10px 16px;margin:0 8px 8px 0;cursor:pointer">その他</button>
+</div>
+<p data-done hidden style="margin:12px 0 0;font-weight:700">ありがとうございます。申告を記録しました。</p>
+</div>
+<script>
+(function(){
+  var block=document.querySelector('.decision-block[data-theme="charge"]');
+  if(!block)return;
+  function fire(t){if(window.gtag){gtag('event','helped_action',{site:'aio',action_type:t,theme:'charge'});}}
+  function mark(btn){btn.parentNode.querySelectorAll('.dbtn').forEach(function(b){b.style.background='#fff';});btn.style.background='#ffe45e';}
+  block.querySelectorAll('[data-decision]').forEach(function(b){b.addEventListener('click',function(){mark(b);fire('decision_'+b.getAttribute('data-decision'));block.querySelector('[data-step="2"]').hidden=false;});});
+  block.querySelectorAll('[data-reason]').forEach(function(b){b.addEventListener('click',function(){mark(b);fire('reason_'+b.getAttribute('data-reason'));block.querySelector('[data-step="3"]').hidden=false;});});
+  block.querySelectorAll('[data-found]').forEach(function(b){b.addEventListener('click',function(){mark(b);fire('found_'+b.getAttribute('data-found'));block.querySelector('[data-done]').hidden=false;});});
+})();
+</script>
 <p><a href="https://reiclam.com/aio/answer-check.html">第1弾：解約で困った時のAIプロンプト集はこちら</a></p>
 <div class="obs-foot">運営：レイクラム合同会社（REICLAM観測所）｜ <a href="https://reiclam.com/aio/">観測所トップへ</a> ｜ 観測日：2026年12月17日／出典の確認日：2026年12月17日</div>
 </main>
