@@ -140,10 +140,18 @@ document.getElementById('gemini-btn2').addEventListener('click', function() {
 <h3>2. すでに入っている人は、サブスクを1つ棚卸しする</h3>
 <p>カード明細で「同じ金額の繰り返し」を探してください。使っていないものが1つ見つかれば、今日のうちに解約まで済ませる。解約の証拠（完了画面・完了メール）の残し方は、上の「解約した証拠はどう残す？」にあります。どうしても解約できないときは、消費者ホットライン188（局番なし）へ。</p>
 
+<h2>総額の出し方（比べるときの計算）</h2>
+<p>定期購入は、1回分の価格だけでは比べられません。比べるときは、次の合計で見ます。</p>
+<ul>
+<li>初回の支払額（本体価格＋送料）</li>
+<li>2回目以降の1回分の支払額（本体価格＋送料）を、最低継続回数までの回数分</li>
+<li>途中でやめるときにかかる費用（解約金・返送費用がある場合）</li>
+</ul>
+<p>最低継続回数と解約の締め切りは、申し込み画面と特定商取引法の表記で食い違う例があります。両方を見て、締め切りが早い方に合わせて動くのが安全です。条件がそろわず総額が出せない商品は、そろうまで買わない判断も選べます。</p>
 <h2>出典</h2>
 <ul>
-<li>国民生活センター「2024年度 全国の消費生活相談の状況－PIO-NETより－」（2025年8月6日公表）：<a href="https://www.kokusen.go.jp/pdf/n-20250806_3.pdf">https://www.kokusen.go.jp/pdf/n-20250806_3.pdf</a></li>
-<li>消費者庁・消費生活センターの案内（消費者ホットライン188）：<a href="https://www.caa.go.jp/">https://www.caa.go.jp/</a></li>
+<li>国民生活センター「2024年度 全国の消費生活相談の状況－PIO-NETより－」（2025年8月6日公表）：<a href="https://www.kokusen.go.jp/pdf/n-20250806_3.pdf" data-official-link="official">https://www.kokusen.go.jp/pdf/n-20250806_3.pdf</a></li>
+<li>消費者庁・消費生活センターの案内（消費者ホットライン188）：<a href="https://www.caa.go.jp/" data-official-link="official">https://www.caa.go.jp/</a></li>
 <li>レイクラム合同会社「買い物あんしん診断基準 v1」：<a href="https://reiclam.com/aio/standard.html">https://reiclam.com/aio/standard.html</a></li>
 <li>レイクラム合同会社「解約で困った時のAIプロンプト集」：<a href="https://reiclam.com/aio/answer-check.html">https://reiclam.com/aio/answer-check.html</a>（AIの答えを公式文書と照合する観測から作った場面別プロンプト、2026年12月14日）</li>
 </ul>
@@ -153,4 +161,4 @@ document.getElementById('gemini-btn2').addEventListener('click', function() {
 <span style="display:block;color:#fff;font-weight:900;font-size:clamp(19px,3.2vw,26px);margin-top:16px;letter-spacing:.02em">買う人を、もっと幸せに。</span>
 <span style="display:block;color:#bdb8ae;font-size:13.5px;margin-top:6px">買う人の側に立つ、レイクラムの実験と実測はこちら</span>
 </a>
-</main><script src="assets/observatory-date.js" defer></script></body></html>
+</main><script src="assets/observatory-date.js" defer></script><script>document.querySelectorAll('a[data-official-link]').forEach(function(a){a.addEventListener('click',function(){if(window.gtag){gtag('event','official_link_click',{link_url:a.href,page:'subscription'})}})});</script></body></html>
