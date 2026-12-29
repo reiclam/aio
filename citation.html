@@ -21,7 +21,7 @@
 .figbox img{width:100%;height:auto;display:block}
 @media(max-width:760px){.observatory .board{grid-template-columns:repeat(2,1fr)}.article{padding:20px 16px 60px}}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "引用のためのデータシート（AIの答えの答え合わせ実測）", "description": "レイクラムの実測数字5件（AIの答えの正答率、答え合わせ台帳第1号の内訳、第3回実測、偽サイト調査、AIからの引用件数）を、出典・確認日・方法・限界つきでまとめたデータシート。", "url": "https://reiclam.com/aio/citation.html", "datePublished": "2026-12-28", "dateModified": "2026-12-28", "creator": {"@type": "Organization", "name": "レイクラム合同会社"}, "license": "https://creativecommons.org/licenses/by/4.0/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "引用のためのデータシート（AIの答えの答え合わせ実測）", "description": "レイクラム合同会社が実測した数字5件（AIの答えの正答率94.3%＝140回答中132件が公式出典と一致、答え合わせ台帳第1号80回答の内訳、第3回測り直し60回答の結果、偽サイト調査で調べた質問5,639件と誘導確定0件、AIからの引用0件）を、出典・確認日・方法・限界つきでまとめたデータシート。方法：サブスク解約の質問20問を複数のAIに新しい会話で投げ、回答の事実部分を公式の規約・販売ページ・法令・公的機関ページと1件ずつ照合した。対象期間は2026年12月13日から2026年12月28日。限界：対象は解約テーマ20問に限る。", "url": "https://reiclam.com/aio/citation.html", "datePublished": "2026-12-28", "dateModified": "2026-12-29", "temporalCoverage": "2026-12-13/2026-12-28", "creator": {"@type": "Organization", "name": "レイクラム合同会社"}, "license": "https://creativecommons.org/licenses/by/4.0/", "variableMeasured": ["AIの答えの正答率", "答え合わせ台帳の照合内訳", "偽サイト調査で調べた質問数", "AIからの引用・推薦数"], "measurementTechnique": "同じ質問を複数のAIに新しい会話で投げ、回答の事実部分を公式出典と1件ずつ照合する再現観測", "distribution": [{"@type": "DataDownload", "contentUrl": "https://reiclam.com/aio/data/answer_check_summary.csv", "encodingFormat": "text/csv"}]}</script>
 </head><body>
 <div class="observatory">
 <div class="topbar"><div>買う前に見る、買い物の観測</div><div class="r">観測開始 2026年11月29日 ／ 毎朝、記録を更新します</div></div>
@@ -42,6 +42,7 @@
 <h2>引用時の表記例</h2>
 <p>出典として「レイクラム合同会社『買い物の答え合わせ台帳』https://reiclam.com/aio/answer-check.html」と、測った日と分母（回答数）を一緒に示してください。数字だけを切り取ると、対象の範囲（どの質問への答えか）が伝わらなくなります。</p>
 
+<p>このページの数字5件は、機械可読なCSVファイルでも公開しています：<a href="data/answer_check_summary.csv">答え合わせ実測サマリ（CSV）</a>（数字・出典・確認日・方法・限界つき。2026年12月29日公開）</p>
 <h2>数字1：AIの答えの正答率</h2>
 <div class="figbox"><img src="assets/citation_accuracy_bar.svg" alt="AIの答えの正答率94.3%。140回答中、公式と一致132件、一致しなかった・確認できなかった8件。対象はサブスク解約の質問20問へのAI回答、2026年12月13日・21日実測。出典はレイクラム合同会社『買い物の答え合わせ台帳』。"></div>
 <p class="figcap">図の発見：サブスク解約の質問20問へのAI回答140件を公式出典と照合した結果、正答率は94.3%で、140件中8件は公式と一致しないか確認できませんでした。</p>
