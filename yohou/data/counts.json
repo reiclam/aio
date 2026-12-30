@@ -1,5 +1,5 @@
 {
- "build_version": "2026-12-30T07:24:52+09:00-f8f6ba91c5ff4a2b",
+ "build_version": "2026-12-30T11:26:26+09:00-1971dba65dc4598d",
  "code_hash": "5aff6dfe17191c08d2d4fe9035cdd098ec2c302ba068e05f92ea96791cd5172a",
  "as_of": "2026-12-30",
  "note": "値は台帳・CSVの実集計のみ（generate.py が再集計）。単位が違うものを合算した総数は作らない。",
@@ -329,7 +329,7 @@
   "solved_l2_total": {
    "label": "問題解決に近づいた件数（L2行動）",
    "unit": "件",
-   "value": 0,
+   "value": 1,
    "display": null,
    "source": "GA4イベント push_subscribed＋watch_added＋official_click の実集計（ga4_yohou_events.py。カレンダー購読は取得の入口がサイトに無いため含まない）"
   },
@@ -343,7 +343,7 @@
   "solved_l2_watch_added": {
    "label": "見張り登録（L2）",
    "unit": "件",
-   "value": 0,
+   "value": 1,
    "display": null,
    "source": "GA4イベント watch_added の実集計（ga4_yohou_events.py。配線は2026-12-13公開、それ以前は構造的に0件）"
   },
